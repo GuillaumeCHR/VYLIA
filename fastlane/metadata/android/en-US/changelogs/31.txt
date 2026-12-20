@@ -1,0 +1,1 @@
+Fairer score: permissions can now cost up to 60 points, the same as trackers (50 before). Only apps with many intrusive permissions go down, by 10 points at most. Lighter versions updated with the new scores.

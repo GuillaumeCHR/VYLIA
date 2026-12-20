@@ -15,7 +15,7 @@ comment fonctionnent les apps derrière l'écran : ce qu'une permission donne vr
 vos données partent chez des entreprises que vous ne connaissez pas. Chaque score est justifié, chaque permission et
 chaque traqueur a sa fiche sans jargon : on apprend à juger une app par soi-même, sans avoir peur.
 
-> Version actuelle : **0.11.2**, sur [Google Play](https://play.google.com/store/apps/details?id=com.vylia.privacy)
+> Version actuelle : **0.11.3**, sur [Google Play](https://play.google.com/store/apps/details?id=com.vylia.privacy)
 > ou en [APK](https://github.com/GuillaumeCHR/VYLIA/releases/latest) ·
 > site : [guillaumechr.github.io/vylia-site](https://guillaumechr.github.io/vylia-site/).
 > Identifiant : `com.vylia.privacy`. Android 8.0 (API 26) et plus. Anglais par défaut, français disponible dans
@@ -179,6 +179,7 @@ Prérequis : JDK 17 ou plus récent et le SDK Android avec la plateforme `androi
 ./gradlew :app:testDebugUnitTest    # tests unitaires (score, badges, lexiques, analyse des traqueurs…)
 ./gradlew :app:lintDebug            # lint Android
 ./gradlew :app:assembleRelease      # APK release minifié, signé si la clé locale est présente
+python3 tools/release/android_smoke.py   # avant chaque release : essai de cet APK sur Android 8 et Android 16
 ```
 
 La clé de signature release n'est jamais dans le dépôt : ses coordonnées sont lues dans

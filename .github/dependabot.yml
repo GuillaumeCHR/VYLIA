@@ -1,0 +1,11 @@
+# Mises à jour des dépendances, regroupées en une seule PR par mois. Les correctifs de sécurité arrivent dès leur parution.
+version: 2
+updates:
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    groups:
+      dependances:
+        patterns: ["*"]

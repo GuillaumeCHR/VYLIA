@@ -1,6 +1,6 @@
 # Les apps les plus téléchargées sur Google Play, notées par VYLIA
 
-Tableau ponctuel du 2026-11-09. Grille VYLIA 3.0 · d1404230, le même moteur de score que
+Tableau ponctuel du 2026-11-09. Grille VYLIA 3.0 · cddbb855, le même moteur de score que
 l'application.
 
 ## Quelles apps
@@ -21,7 +21,7 @@ Classement par score décroissant ; la colonne « Téléchargements » donne le 
 
 ## Résultats
 
-74 apps notées sur 74. Notes : A : 0, B : 5, C : 12, D : 30, E : 27. Traqueurs par app : médiane 11, maximum 36 ; 4 apps sans traqueur connu.
+74 apps notées sur 74. Notes : A : 0, B : 5, C : 11, D : 30, E : 28. Traqueurs par app : médiane 11, maximum 36 ; 4 apps sans traqueur connu.
 
 | # | App | Téléchargements | Catégorie | Note | Score /100 | Traqueurs | Permissions pénalisées | Rapport Exodus |
 |---:|---|---|---|:---:|---:|---|---:|---|
@@ -41,17 +41,17 @@ Classement par score décroissant ; la colonne « Téléchargements » donne le 
 | 14 | Pou | 500 M+ | Jeu | **C** | 53 | 4 : Fyber, Google AdMob, Unity3d Ads (+1) | 3 | [1.4.135, 2026-06-06](https://reports.exodus-privacy.eu.org/fr/reports/747712/) |
 | 15 | Prime Video | 500 M+ | Vidéo, musique | **C** | 53 | 3 : Amazon Advertisement, Metrics, Bugsnag | 5 | [3.0.477.1447, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795048/) |
 | 16 | Telegram | 1 Md+ | Messagerie | **C** | 50 | 0 | 10 | [13.2.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797778/) |
-| 17 | Zoom | 1 Md+ | Bureautique, stockage | **C** | 50 | 0 | 17 | [7.2.1.43844, 2026-10-08](https://reports.exodus-privacy.eu.org/fr/reports/787546/) |
-| 18 | Wish | 500 M+ | Achats | **D** | 49 | 7 : Google AdMob, Amplitude, Facebook Login (+4) | 1 | [24.37.10, 2025-11-06](https://reports.exodus-privacy.eu.org/fr/reports/670537/) (ancien) |
-| 19 | 8 Ball Pool | 500 M+ | Jeu | **D** | 40 | 33 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+30) | 0 | [56.33.0, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794239/) |
-| 20 | Among Us | 500 M+ | Jeu | **D** | 40 | 25 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+22) | 0 | [2026.11.3, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797699/) |
-| 21 | Candy Crush Saga | 1 Md+ | Jeu | **D** | 40 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+10) | 0 | [1.339.0.2, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795379/) |
-| 22 | Candy Crush Soda Saga | 500 M+ | Jeu | **D** | 40 | 14 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+11) | 0 | [1.329.3, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793421/) |
-| 23 | Fruit Ninja | 500 M+ | Jeu | **D** | 40 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 0 | [3.96.5, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753572/) |
-| 24 | Hill Climb Racing | 1 Md+ | Jeu | **D** | 40 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 0 | [1.72.2, 2026-10-10](https://reports.exodus-privacy.eu.org/fr/reports/788402/) |
-| 25 | Subway Surfers | 1 Md+ | Jeu | **D** | 40 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 0 | [3.71.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797578/) |
-| 26 | Temple Run | 500 M+ | Jeu | **D** | 40 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+16) | 0 | [1.41.0, 2026-08-28](https://reports.exodus-privacy.eu.org/fr/reports/773815/) |
-| 27 | Traffic Rider | 500 M+ | Jeu | **D** | 40 | 6 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Google AdMob (+3) | 0 | [2.11, 2026-02-07](https://reports.exodus-privacy.eu.org/fr/reports/705345/) |
+| 17 | Wish | 500 M+ | Achats | **D** | 49 | 7 : Google AdMob, Amplitude, Facebook Login (+4) | 1 | [24.37.10, 2025-11-06](https://reports.exodus-privacy.eu.org/fr/reports/670537/) (ancien) |
+| 18 | 8 Ball Pool | 500 M+ | Jeu | **D** | 40 | 33 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+30) | 0 | [56.33.0, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794239/) |
+| 19 | Among Us | 500 M+ | Jeu | **D** | 40 | 25 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+22) | 0 | [2026.11.3, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797699/) |
+| 20 | Candy Crush Saga | 1 Md+ | Jeu | **D** | 40 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+10) | 0 | [1.339.0.2, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795379/) |
+| 21 | Candy Crush Soda Saga | 500 M+ | Jeu | **D** | 40 | 14 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+11) | 0 | [1.329.3, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793421/) |
+| 22 | Fruit Ninja | 500 M+ | Jeu | **D** | 40 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 0 | [3.96.5, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753572/) |
+| 23 | Hill Climb Racing | 1 Md+ | Jeu | **D** | 40 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 0 | [1.72.2, 2026-10-10](https://reports.exodus-privacy.eu.org/fr/reports/788402/) |
+| 24 | Subway Surfers | 1 Md+ | Jeu | **D** | 40 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 0 | [3.71.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797578/) |
+| 25 | Temple Run | 500 M+ | Jeu | **D** | 40 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+16) | 0 | [1.41.0, 2026-08-28](https://reports.exodus-privacy.eu.org/fr/reports/773815/) |
+| 26 | Traffic Rider | 500 M+ | Jeu | **D** | 40 | 6 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Google AdMob (+3) | 0 | [2.11, 2026-02-07](https://reports.exodus-privacy.eu.org/fr/reports/705345/) |
+| 27 | Zoom | 1 Md+ | Bureautique, stockage | **D** | 40 | 0 | 17 | [7.2.1.43844, 2026-10-08](https://reports.exodus-privacy.eu.org/fr/reports/787546/) |
 | 28 | ChatGPT | 1 Md+ | Assistant IA | **D** | 39 | 2 : Segment, Sentry | 10 | [1.2026.300, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796819/) |
 | 29 | Magic Tiles 3 | 500 M+ | Jeu | **D** | 39 | 34 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+31) | 1 | [13.096.004, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794978/) |
 | 30 | Temple Run 2 | 500 M+ | Jeu | **D** | 39 | 18 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+15) | 1 | [1.135.1, 2026-08-28](https://reports.exodus-privacy.eu.org/fr/reports/773814/) |
@@ -62,35 +62,35 @@ Classement par score décroissant ; la colonne « Téléchargements » donne le 
 | 35 | My Talking Tom | 1 Md+ | Jeu | **D** | 36 | 29 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+26) | 1 | [26.3.2.8877, 2026-06-09](https://reports.exodus-privacy.eu.org/fr/reports/748502/) |
 | 36 | My Talking Tom 2 | 500 M+ | Jeu | **D** | 36 | 20 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+17) | 1 | [26.4.10.28786, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/790991/) |
 | 37 | Ludo King | 1 Md+ | Jeu | **D** | 35 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+14) | 2 | [10.6.0.416, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/793028/) |
-| 38 | Snapchat | 1 Md+ | Réseau social | **D** | 35 | 2 : Mapbox, Google Firebase Analytics | 13 | [14.31.0.56, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797476/) |
-| 39 | Flipboard | 500 M+ | Actualités | **D** | 34 | 10 : Amazon Advertisement, ComScore, Google AdMob (+7) | 2 | [4.3.41, 2026-04-06](https://reports.exodus-privacy.eu.org/fr/reports/725538/) |
-| 40 | InShot | 500 M+ | Photo, montage | **D** | 34 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+10) | 2 | [2.243.1555, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792803/) |
-| 41 | KineMaster | 500 M+ | Photo, montage | **D** | 34 | 9 : AppLovin (MAX and SparkLabs), Facebook Ads, Fyber (+6) | 2 | [8.2.14.37398.GP, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792806/) |
-| 42 | Minion Rush | 500 M+ | Jeu | **D** | 34 | 29 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+26) | 1 | [13.3.0, 2026-08-31](https://reports.exodus-privacy.eu.org/fr/reports/775262/) |
-| 43 | Talking Tom Cat | 500 M+ | Jeu | **D** | 34 | 28 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+25) | 2 | [5.1.3.3751, 2026-06-09](https://reports.exodus-privacy.eu.org/fr/reports/748519/) |
-| 44 | Talking Tom Gold Run | 500 M+ | Jeu | **D** | 34 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+24) | 1 | [26.4.3.19802, 2026-08-31](https://reports.exodus-privacy.eu.org/fr/reports/775318/) |
-| 45 | Geometry Dash Lite | 500 M+ | Jeu | **D** | 30 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+24) | 1 | [2.2.147, 2026-02-01](https://reports.exodus-privacy.eu.org/fr/reports/702933/) |
-| 46 | JioHotstar | 500 M+ | Vidéo, musique | **D** | 30 | 6 : Google AdMob, IAB Open Measurement, CleverTap (+3) | 5 | [26.06.22.4, 2026-07-10](https://reports.exodus-privacy.eu.org/fr/reports/758110/) |
-| 47 | My Talking Angela | 500 M+ | Jeu | **D** | 30 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+24) | 2 | [26.4.3.8845, 2026-09-02](https://reports.exodus-privacy.eu.org/fr/reports/775902/) |
-| 48 | B612 | 500 M+ | Photo, montage | **E** | 29 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 4 | [15.4.6, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796429/) |
-| 49 | LINE | 500 M+ | Messagerie | **E** | 28 | 6 : Google AdMob, IAB Open Measurement, Taboola (+3) | 10 | [26.17.1, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797579/) |
-| 50 | My Talking Tom Friends | 500 M+ | Jeu | **E** | 28 | 28 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+25) | 3 | [26.3.10.23322, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763659/) |
-| 51 | Zombie Tsunami | 500 M+ | Jeu | **E** | 28 | 21 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+18) | 2 | [4.7.3, 2026-09-20](https://reports.exodus-privacy.eu.org/fr/reports/781652/) |
-| 52 | Booking.com | 500 M+ | Voyage | **E** | 27 | 7 : Google AdMob, AppsFlyer, Facebook Flipper (+4) | 8 | [70.5, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796223/) |
-| 53 | VivaVideo | 500 M+ | Photo, montage | **E** | 26 | 15 : Facebook Ads, Google AdMob, Huawei Mobile Services (HMS) Core (+12) | 4 | [9.38.5, 2026-10-06](https://reports.exodus-privacy.eu.org/fr/reports/787004/) |
-| 54 | LinkedIn | 1 Md+ | Réseau social | **E** | 25 | 8 : Cedexis Radar, Facebook Login, Facebook Analytics (+5) | 9 | [4.1.1270, 2026-11-06](https://reports.exodus-privacy.eu.org/fr/reports/798001/) |
-| 55 | Amazon Shopping | 500 M+ | Achats | **E** | 24 | 3 : Amazon Advertisement, Google AdMob, Bugsnag | 11 | [32.19.0.100, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792618/) |
-| 56 | Uber | 500 M+ | Transport | **E** | 21 | 5 : IAB Open Measurement, Google Firebase Analytics, OpenTelemetry (OpenCensus, OpenTracing) (+2) | 14 | [4.655.10001, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797231/) |
-| 57 | Picsart | 1 Md+ | Photo, montage | **E** | 20 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 2 | [30.9.5, 2026-10-06](https://reports.exodus-privacy.eu.org/fr/reports/786899/) |
-| 58 | Pokémon GO | 500 M+ | Jeu | **E** | 17 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 9 | [0.435.1, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797738/) |
-| 59 | CapCut | 500 M+ | Photo, montage | **E** | 14 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+10) | 6 | [20.0.0, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795955/) |
-| 60 | Free Fire | 1 Md+ | Jeu | **E** | 14 | 7 : Pangle, Facebook Login, VKontakte SDK (+4) | 9 | [1.132.1, 2026-09-16](https://reports.exodus-privacy.eu.org/fr/reports/780092/) |
-| 61 | WPS Office | 500 M+ | Bureautique, stockage | **E** | 11 | 15 : Facebook Ads, Google AdMob, IAB Open Measurement (+12) | 7 | [26.10.2, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797385/) |
-| 62 | Flipkart | 500 M+ | Achats | **E** | 6 | 7 : Google AdMob, CleverTap, AppsFlyer (+4) | 11 | [9.16, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785286/) |
-| 63 | PUBG MOBILE | 500 M+ | Jeu | **E** | 1 | 12 : Google AdMob, Huawei Mobile Services (HMS) Core, Facebook Login (+9) | 8 | [4.6.0, 2026-09-09](https://reports.exodus-privacy.eu.org/fr/reports/777988/) |
-| 64 | AliExpress | 500 M+ | Achats | **E** | 0 | 7 : Huawei Mobile Services (HMS) Core, Pangle, Facebook Login (+4) | 11 | [8.180.1, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793837/) |
-| 65 | Bigo Live | 500 M+ | Réseau social | **E** | 0 | 8 : AppLovin (MAX and SparkLabs), Pangle, Facebook Login (+5) | 16 | [6.54.3, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790246/) |
-| 66 | Duolingo | 500 M+ | Éducation | **E** | 0 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 7 | [6.104.5, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797693/) |
+| 38 | Flipboard | 500 M+ | Actualités | **D** | 34 | 10 : Amazon Advertisement, ComScore, Google AdMob (+7) | 2 | [4.3.41, 2026-04-06](https://reports.exodus-privacy.eu.org/fr/reports/725538/) |
+| 39 | InShot | 500 M+ | Photo, montage | **D** | 34 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+10) | 2 | [2.243.1555, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792803/) |
+| 40 | KineMaster | 500 M+ | Photo, montage | **D** | 34 | 9 : AppLovin (MAX and SparkLabs), Facebook Ads, Fyber (+6) | 2 | [8.2.14.37398.GP, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792806/) |
+| 41 | Minion Rush | 500 M+ | Jeu | **D** | 34 | 29 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+26) | 1 | [13.3.0, 2026-08-31](https://reports.exodus-privacy.eu.org/fr/reports/775262/) |
+| 42 | Talking Tom Cat | 500 M+ | Jeu | **D** | 34 | 28 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+25) | 2 | [5.1.3.3751, 2026-06-09](https://reports.exodus-privacy.eu.org/fr/reports/748519/) |
+| 43 | Talking Tom Gold Run | 500 M+ | Jeu | **D** | 34 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+24) | 1 | [26.4.3.19802, 2026-08-31](https://reports.exodus-privacy.eu.org/fr/reports/775318/) |
+| 44 | Geometry Dash Lite | 500 M+ | Jeu | **D** | 30 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+24) | 1 | [2.2.147, 2026-02-01](https://reports.exodus-privacy.eu.org/fr/reports/702933/) |
+| 45 | JioHotstar | 500 M+ | Vidéo, musique | **D** | 30 | 6 : Google AdMob, IAB Open Measurement, CleverTap (+3) | 5 | [26.06.22.4, 2026-07-10](https://reports.exodus-privacy.eu.org/fr/reports/758110/) |
+| 46 | My Talking Angela | 500 M+ | Jeu | **D** | 30 | 27 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+24) | 2 | [26.4.3.8845, 2026-09-02](https://reports.exodus-privacy.eu.org/fr/reports/775902/) |
+| 47 | B612 | 500 M+ | Photo, montage | **E** | 29 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 4 | [15.4.6, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796429/) |
+| 48 | LINE | 500 M+ | Messagerie | **E** | 28 | 6 : Google AdMob, IAB Open Measurement, Taboola (+3) | 10 | [26.17.1, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797579/) |
+| 49 | My Talking Tom Friends | 500 M+ | Jeu | **E** | 28 | 28 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+25) | 3 | [26.3.10.23322, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763659/) |
+| 50 | Zombie Tsunami | 500 M+ | Jeu | **E** | 28 | 21 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+18) | 2 | [4.7.3, 2026-09-20](https://reports.exodus-privacy.eu.org/fr/reports/781652/) |
+| 51 | Booking.com | 500 M+ | Voyage | **E** | 27 | 7 : Google AdMob, AppsFlyer, Facebook Flipper (+4) | 8 | [70.5, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796223/) |
+| 52 | VivaVideo | 500 M+ | Photo, montage | **E** | 26 | 15 : Facebook Ads, Google AdMob, Huawei Mobile Services (HMS) Core (+12) | 4 | [9.38.5, 2026-10-06](https://reports.exodus-privacy.eu.org/fr/reports/787004/) |
+| 53 | LinkedIn | 1 Md+ | Réseau social | **E** | 25 | 8 : Cedexis Radar, Facebook Login, Facebook Analytics (+5) | 9 | [4.1.1270, 2026-11-06](https://reports.exodus-privacy.eu.org/fr/reports/798001/) |
+| 54 | Snapchat | 1 Md+ | Réseau social | **E** | 25 | 2 : Mapbox, Google Firebase Analytics | 13 | [14.31.0.56, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797476/) |
+| 55 | Picsart | 1 Md+ | Photo, montage | **E** | 20 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 2 | [30.9.5, 2026-10-06](https://reports.exodus-privacy.eu.org/fr/reports/786899/) |
+| 56 | Uber | 500 M+ | Transport | **E** | 17 | 5 : IAB Open Measurement, Google Firebase Analytics, OpenTelemetry (OpenCensus, OpenTracing) (+2) | 14 | [4.655.10001, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797231/) |
+| 57 | Amazon Shopping | 500 M+ | Achats | **E** | 14 | 3 : Amazon Advertisement, Google AdMob, Bugsnag | 11 | [32.19.0.100, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792618/) |
+| 58 | CapCut | 500 M+ | Photo, montage | **E** | 14 | 13 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+10) | 6 | [20.0.0, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795955/) |
+| 59 | Free Fire | 1 Md+ | Jeu | **E** | 14 | 7 : Pangle, Facebook Login, VKontakte SDK (+4) | 9 | [1.132.1, 2026-09-16](https://reports.exodus-privacy.eu.org/fr/reports/780092/) |
+| 60 | WPS Office | 500 M+ | Bureautique, stockage | **E** | 11 | 15 : Facebook Ads, Google AdMob, IAB Open Measurement (+12) | 7 | [26.10.2, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797385/) |
+| 61 | Pokémon GO | 500 M+ | Jeu | **E** | 7 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 9 | [0.435.1, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797738/) |
+| 62 | PUBG MOBILE | 500 M+ | Jeu | **E** | 1 | 12 : Google AdMob, Huawei Mobile Services (HMS) Core, Facebook Login (+9) | 8 | [4.6.0, 2026-09-09](https://reports.exodus-privacy.eu.org/fr/reports/777988/) |
+| 63 | AliExpress | 500 M+ | Achats | **E** | 0 | 7 : Huawei Mobile Services (HMS) Core, Pangle, Facebook Login (+4) | 11 | [8.180.1, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793837/) |
+| 64 | Bigo Live | 500 M+ | Réseau social | **E** | 0 | 8 : AppLovin (MAX and SparkLabs), Pangle, Facebook Login (+5) | 16 | [6.54.3, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790246/) |
+| 65 | Duolingo | 500 M+ | Éducation | **E** | 0 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 7 | [6.104.5, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797693/) |
+| 66 | Flipkart | 500 M+ | Achats | **E** | 0 | 7 : Google AdMob, CleverTap, AppsFlyer (+4) | 11 | [9.16, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785286/) |
 | 67 | imo | 1 Md+ | Messagerie | **E** | 0 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Fyber (+9) | 13 | [2026.10.1021, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796539/) |
 | 68 | Likee | 500 M+ | Réseau social | **E** | 0 | 22 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+19) | 13 | [5.65.2, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791970/) |
 | 69 | Mobile Legends: Bang Bang | 500 M+ | Jeu | **E** | 0 | 8 : Google AdMob, Pangle, Facebook Login (+5) | 12 | [2.2.16.12322, 2026-09-16](https://reports.exodus-privacy.eu.org/fr/reports/780229/) |
@@ -102,7 +102,7 @@ Classement par score décroissant ; la colonne « Téléchargements » donne le 
 
 ## Apps préinstallées sur certains téléphones
 
-18 apps notées sur 18. Notes : A : 0, B : 7, C : 3, D : 3, E : 5. Traqueurs par app : médiane 3.5, maximum 22 ; 1 app sans traqueur connu.
+18 apps notées sur 18. Notes : A : 0, B : 7, C : 2, D : 4, E : 5. Traqueurs par app : médiane 3.5, maximum 22 ; 1 app sans traqueur connu.
 
 | # | App | Téléchargements | Catégorie | Note | Score /100 | Traqueurs | Permissions pénalisées | Rapport Exodus |
 |---:|---|---|---|:---:|---:|---|---:|---|
@@ -114,12 +114,12 @@ Classement par score décroissant ; la colonne « Téléchargements » donne le 
 | 6 | Microsoft OneDrive | 1 Md+ | Bureautique, stockage | **B** | 76 | 2 : OpenTelemetry (OpenCensus, OpenTracing), Microsoft Visual Studio App Center Crashes | 6 | [7.64.2, 2026-10-11](https://reports.exodus-privacy.eu.org/fr/reports/788557/) |
 | 7 | Microsoft OneNote | 500 M+ | Bureautique, stockage | **B** | 73 | 3 : OpenTelemetry (OpenCensus, OpenTracing), HockeyApp, Microsoft Visual Studio App Center Crashes | 6 | [16.0.20430.20038, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792928/) |
 | 8 | Microsoft SwiftKey | 1 Md+ | Clavier | **C** | 68 | 4 : Adjust, Google Analytics, Google Tag Manager (+1) | 3 | [9.13.18.4, 2026-10-21](https://reports.exodus-privacy.eu.org/fr/reports/792130/) |
-| 9 | Facebook Lite | 1 Md+ | Réseau social | **C** | 50 | 0 | 17 | [536.0.0.11.107, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797509/) |
-| 10 | X | 1 Md+ | Réseau social | **C** | 50 | 3 : Google AdMob, Google Firebase Analytics, Google CrashLytics | 10 | [12.41.0-prod.01, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798017/) |
+| 9 | X | 1 Md+ | Réseau social | **C** | 50 | 3 : Google AdMob, Google Firebase Analytics, Google CrashLytics | 10 | [12.41.0-prod.01, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798017/) |
+| 10 | Facebook Lite | 1 Md+ | Réseau social | **D** | 40 | 0 | 17 | [536.0.0.11.107, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797509/) |
 | 11 | Microsoft Outlook | 500 M+ | E-mail | **D** | 38 | 4 : AppNexus, Facebook Ads, OpenTelemetry (OpenCensus, OpenTracing) (+1) | 7 | [5.2642.0, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796188/) |
 | 12 | Adobe Acrobat Reader | 500 M+ | Bureautique, stockage | **D** | 32 | 9 : Google AdMob, Adobe Experience Cloud, Facebook Login (+6) | 3 | [26.10.1.51189, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796811/) |
 | 13 | TikTok | 1 Md+ | Réseau social | **D** | 30 | 7 : IAB Open Measurement, Pangle, Facebook Login (+4) | 7 | [36.5.4, 2024-09-17](https://reports.exodus-privacy.eu.org/fr/reports/500248/) (ancien) |
-| 14 | Instagram | 5 Md+ | Réseau social | **E** | 29 | 4 : Facebook Login, Facebook Flipper, Facebook Notifications (+1) | 16 | [454.0.0.54.77, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797405/) |
+| 14 | Instagram | 5 Md+ | Réseau social | **E** | 19 | 4 : Facebook Login, Facebook Flipper, Facebook Notifications (+1) | 16 | [454.0.0.54.77, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797405/) |
 | 15 | Opera Mini | 500 M+ | Navigateur | **E** | 1 | 7 : Facebook Ads, Google AdMob, LeanPlum (+4) | 9 | [99.7.2254.2684, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791812/) |
 | 16 | Facebook | 10 Md+ | Réseau social | **E** | 0 | 8 : Facebook Ads, Facebook Places, Mapbox (+5) | 15 | [585.0.0.47.54, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796245/) |
 | 17 | SHAREit | 1 Md+ | Utilitaire | **E** | 0 | 20 : AppLovin (MAX and SparkLabs), AppMonet, ChartBoost (+17) | 15 | [6.27.58_ww, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/791064/) |
@@ -179,7 +179,7 @@ recherche Google Play, éditeur vérifié sur la fiche. Quand la grille de l'app
 été déduite de sa catégorie Google Play et ajoutée à la grille de l'app : le téléphone la note avec la même catégorie.
 La colonne « Classement » donne la place en France (FR) et aux États-Unis (US).
 
-226 apps notées sur 276. Notes : A : 15, B : 27, C : 44, D : 61, E : 79. Traqueurs par app : médiane 7, maximum 33 ; 11 apps sans traqueur connu.
+226 apps notées sur 276. Notes : A : 15, B : 27, C : 43, D : 59, E : 82. Traqueurs par app : médiane 7, maximum 33 ; 11 apps sans traqueur connu.
 
 | # | App | Classement | Catégorie | Note | Score /100 | Traqueurs | Permissions pénalisées | Rapport Exodus |
 |---:|---|---|---|:---:|---:|---|---:|---|
@@ -204,18 +204,18 @@ La colonne « Classement » donne la place en France (FR) et aux États-Unis (US
 | 19 | Hellowork | FR 24 | Autre | **B** | 83 | 4 : AppsFlyer, Google Firebase Analytics, Google CrashLytics (+1) | 1 | [9.8.0, 2025-04-10](https://reports.exodus-privacy.eu.org/fr/reports/590764/) (ancien) |
 | 20 | Adobe Premiere | FR 16 | Photo, montage | **B** | 82 | 2 : Adobe Experience Cloud, Sentry | 2 | [26.5.0, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797238/) |
 | 21 | CouponBirds | FR 59 | Achats | **B** | 82 | 4 : Facebook Login, Facebook Share, Google Firebase Analytics (+1) | 0 | [1.5.6, 2026-09-27](https://reports.exodus-privacy.eu.org/fr/reports/783936/) |
-| 22 | Propel EBT & SNAP Benefits | US 156 | Paiement | **B** | 81 | 3 : AppsFlyer, Google Firebase Analytics, Sentry | 2 | [6.13.0, 2024-04-30](https://reports.exodus-privacy.eu.org/fr/reports/442025/) (ancien) |
-| 23 | Temu | FR 70 · US 11 | Achats | **B** | 81 | 3 : Facebook Login, Adjust, Google Firebase Analytics | 1 | [4.95.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797890/) |
-| 24 | Auchan.fr | FR 193 | Achats | **B** | 80 | 3 : Google Firebase Analytics, Urbanairship, Google CrashLytics | 2 | [14.48.0, 2026-06-06](https://reports.exodus-privacy.eu.org/fr/reports/747552/) |
-| 25 | Mon espace santé | FR 9 | Santé, démarches | **B** | 80 | 4 : ATInternet, Google Firebase Analytics, TagCommander (Commanders Act.) (+1) | 1 | [1.44.0, 2026-09-25](https://reports.exodus-privacy.eu.org/fr/reports/783330/) |
-| 26 | Reddit | US 57 | Réseau social | **B** | 80 | 3 : AppsFlyer, Google Firebase Analytics, Google CrashLytics | 1 | [2026.44.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797884/) |
-| 27 | Nintendo Switch App | FR 140 · US 160 | Vidéo, musique | **B** | 79 | 2 : Google Firebase Analytics, Google CrashLytics | 4 | [3.6.0, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797024/) |
-| 28 | Yuka | FR 143 | Achats | **B** | 79 | 4 : Facebook Login, Google Firebase Analytics, Scandit (+1) | 1 | [5.7, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790336/) |
-| 29 | Wero | FR 35 | Paiement | **B** | 78 | 2 : Adjust, Matomo (Piwik) | 3 | [1.0.43, 2026-10-19](https://reports.exodus-privacy.eu.org/fr/reports/791536/) |
-| 30 | Doctolib | FR 25 | Santé, démarches | **B** | 76 | 3 : Adjust, Sentry, Didomi | 6 | [5.16.2, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795009/) |
-| 31 | Testerup | US 150 | Paiement | **B** | 76 | 4 : Facebook Login, AppsFlyer, Google Analytics (+1) | 2 | [1.9.92, 2023-07-31](https://reports.exodus-privacy.eu.org/fr/reports/373410/) (ancien) |
-| 32 | Free TV | FR 189 | Vidéo, musique | **B** | 75 | 5 : Google AdMob, Google Firebase Analytics, Nielsen (+2) | 0 | [3.15.0, 2026-09-09](https://reports.exodus-privacy.eu.org/fr/reports/778109/) |
-| 33 | Mon Espace France Travail | FR 173 | Bureautique, stockage | **B** | 75 | 3 : Dynatrace, Urbanairship, Google CrashLytics | 3 | [8.8.2, 2026-07-26](https://reports.exodus-privacy.eu.org/fr/reports/762778/) |
+| 22 | Mon Espace France Travail | FR 173 | Services publics | **B** | 81 | 3 : Dynatrace, Urbanairship, Google CrashLytics | 3 | [8.8.2, 2026-07-26](https://reports.exodus-privacy.eu.org/fr/reports/762778/) |
+| 23 | Propel EBT & SNAP Benefits | US 156 | Paiement | **B** | 81 | 3 : AppsFlyer, Google Firebase Analytics, Sentry | 2 | [6.13.0, 2024-04-30](https://reports.exodus-privacy.eu.org/fr/reports/442025/) (ancien) |
+| 24 | Temu | FR 70 · US 11 | Achats | **B** | 81 | 3 : Facebook Login, Adjust, Google Firebase Analytics | 1 | [4.95.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797890/) |
+| 25 | Auchan.fr | FR 193 | Achats | **B** | 80 | 3 : Google Firebase Analytics, Urbanairship, Google CrashLytics | 2 | [14.48.0, 2026-06-06](https://reports.exodus-privacy.eu.org/fr/reports/747552/) |
+| 26 | Mon espace santé | FR 9 | Santé, démarches | **B** | 80 | 4 : ATInternet, Google Firebase Analytics, TagCommander (Commanders Act.) (+1) | 1 | [1.44.0, 2026-09-25](https://reports.exodus-privacy.eu.org/fr/reports/783330/) |
+| 27 | Reddit | US 57 | Réseau social | **B** | 80 | 3 : AppsFlyer, Google Firebase Analytics, Google CrashLytics | 1 | [2026.44.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797884/) |
+| 28 | Nintendo Switch App | FR 140 · US 160 | Vidéo, musique | **B** | 79 | 2 : Google Firebase Analytics, Google CrashLytics | 4 | [3.6.0, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797024/) |
+| 29 | Yuka | FR 143 | Achats | **B** | 79 | 4 : Facebook Login, Google Firebase Analytics, Scandit (+1) | 1 | [5.7, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790336/) |
+| 30 | Wero | FR 35 | Paiement | **B** | 78 | 2 : Adjust, Matomo (Piwik) | 3 | [1.0.43, 2026-10-19](https://reports.exodus-privacy.eu.org/fr/reports/791536/) |
+| 31 | Doctolib | FR 25 | Santé, démarches | **B** | 76 | 3 : Adjust, Sentry, Didomi | 6 | [5.16.2, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795009/) |
+| 32 | Testerup | US 150 | Paiement | **B** | 76 | 4 : Facebook Login, AppsFlyer, Google Analytics (+1) | 2 | [1.9.92, 2023-07-31](https://reports.exodus-privacy.eu.org/fr/reports/373410/) (ancien) |
+| 33 | Free TV | FR 189 | Vidéo, musique | **B** | 75 | 5 : Google AdMob, Google Firebase Analytics, Nielsen (+2) | 0 | [3.15.0, 2026-09-09](https://reports.exodus-privacy.eu.org/fr/reports/778109/) |
 | 34 | Atlas | US 134 | Paiement | **B** | 74 | 3 : Google Firebase Analytics, Pusher, Google CrashLytics | 4 | [0.9.11, 2023-02-28](https://reports.exodus-privacy.eu.org/fr/reports/336182/) (ancien) |
 | 35 | Shop | FR 13 · US 40 | Achats | **B** | 74 | 2 : Google Firebase Analytics, Bugsnag | 2 | [3.11.0, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/791159/) |
 | 36 | Disney+ | FR 119 · US 62 | Vidéo, musique | **B** | 73 | 2 : Conviva, Google Firebase Analytics | 2 | [26.19.0+rc3-2026.10.20, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792734/) |
@@ -268,141 +268,141 @@ La colonne « Classement » donne la place en France (FR) et aux États-Unis (US
 | 83 | GoWish | US 16 | Achats | **C** | 51 | 4 : Amplitude, AppsFlyer, Google Firebase Analytics (+1) | 5 | [9.2.4, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/796023/) |
 | 84 | Avast VPN | FR 96 | Messagerie | **C** | 50 | 4 : Facebook Login, Google Firebase Analytics, Singular (+1) | 3 | [7.2.14686, 2026-05-13](https://reports.exodus-privacy.eu.org/fr/reports/739368/) |
 | 85 | Chase Mobile | US 167 | Paiement | **C** | 50 | 3 : Adobe Experience Cloud, Split, Bugsnag | 5 | [4.796, 2026-10-13](https://reports.exodus-privacy.eu.org/fr/reports/789470/) |
-| 86 | ShareKaro | US 181 | Utilitaire | **C** | 50 | 0 | 12 | [2.1.99, 2022-07-23](https://reports.exodus-privacy.eu.org/fr/reports/273097/) (ancien) |
-| 87 | NYTimes | US 144 | Actualités | **D** | 49 | 8 : ComScore, Google AdMob, AppsFlyer (+5) | 0 | [11.77.0, 2026-06-05](https://reports.exodus-privacy.eu.org/fr/reports/747314/) |
-| 88 | Planity | FR 133 | Autre | **D** | 49 | 5 : Facebook Login, Facebook Analytics, Facebook Share (+2) | 5 | [6.5.2, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753413/) |
-| 89 | Threads | US 67 | Réseau social | **D** | 49 | 4 : Facebook Login, Facebook Flipper, Facebook Notifications (+1) | 8 | [454.0.0.54.79, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797589/) |
-| 90 | EDF & MOI | FR 99 | Utilitaire | **D** | 48 | 9 : Batch, ABTasty, AppsFlyer (+6) | 1 | [16.13, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790283/) |
-| 91 | Microsoft Teams | FR 50 · US 91 | Bureautique, stockage | **D** | 48 | 2 : OpenTelemetry (OpenCensus, OpenTracing), Microsoft Visual Studio App Center Crashes | 14 | [1416/1.0.0.2026202302, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797427/) |
-| 92 | Affirm | US 171 | Achats | **D** | 47 | 6 : AltBeacon, Salesforce Marketing Cloud, Branch (+3) | 2 | [3.265.9, 2024-07-26](https://reports.exodus-privacy.eu.org/fr/reports/476543/) (ancien) |
-| 93 | Clean Up Phone Storage | FR 69 | Utilitaire | **D** | 47 | 6 : Facebook Login, AppsFlyer, Facebook Analytics (+3) | 3 | [1.0.7, 2026-09-29](https://reports.exodus-privacy.eu.org/fr/reports/784787/) |
-| 94 | eBay online shopping & selling | US 111 | Achats | **D** | 45 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 3 | [6.278.0.2, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793745/) |
-| 95 | FDJ® | FR 57 | Autre | **D** | 45 | 6 : Batch, Adjust, Eulerian (+3) | 4 | [26.8.4.28602, 2026-07-12](https://reports.exodus-privacy.eu.org/fr/reports/758551/) |
-| 96 | Meta AI | FR 31 · US 168 | Assistant IA | **D** | 45 | 1 : Facebook Flipper | 17 | [296.1.0.25.165, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794955/) |
-| 97 | Starbucks | US 159 | Achats | **D** | 44 | 8 : Apptentive, Apptimize, Branch (+5) | 2 | [6.72.1, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450120/) (ancien) |
-| 98 | Leclerc DRIVE Courses en ligne | FR 164 | Achats | **D** | 43 | 9 : Batch, Facebook Login, AppsFlyer (+6) | 3 | [29.4.0, 2026-09-26](https://reports.exodus-privacy.eu.org/fr/reports/783439/) |
-| 99 | Microsoft Edge | US 138 | Navigateur | **D** | 43 | 6 : Huawei Mobile Services (HMS) Core, Adjust, Microsoft Visual Studio App Center Analytics (+3) | 9 | [155.0.4283.61, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795358/) |
-| 100 | My Intratone | FR 199 | Utilitaire | **D** | 43 | 2 : Google Firebase Analytics, Google CrashLytics | 12 | [4.6.4, 2026-07-17](https://reports.exodus-privacy.eu.org/fr/reports/760118/) |
-| 101 | Ring | US 196 | Autre | **D** | 43 | 2 : Google Firebase Analytics, Bugsnag | 11 | [3.115.0, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791839/) |
-| 102 | Baobab | FR 174 | Éducation | **D** | 41 | 7 : Huawei Mobile Services (HMS) Core, Facebook Login, Branch (+4) | 2 | [1.0.759, 2025-09-14](https://reports.exodus-privacy.eu.org/fr/reports/650094/) (ancien) |
-| 103 | BURGER KING France | FR 168 | Achats | **D** | 41 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 5 | [15.7.0, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785531/) |
-| 104 | VIZIO | US 101 | Vidéo, musique | **D** | 41 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 6 | [4.1.1.rc-1.20241007.22.release, 2024-11-05](https://reports.exodus-privacy.eu.org/fr/reports/521153/) (ancien) |
-| 105 | Gas Prices & Fuel Finder | FR 134 | Navigation | **D** | 40 | 9 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+6) | 0 | [2.1.50, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797418/) |
-| 106 | TF1+ | FR 60 | Vidéo, musique | **D** | 40 | 12 : FreeWheel, Google AdMob, Facebook Login (+9) | 0 | [23.6.1, 2026-07-19](https://reports.exodus-privacy.eu.org/fr/reports/760629/) |
-| 107 | Paramount+ | US 72 | Vidéo, musique | **D** | 39 | 9 : Braze (formerly Appboy), ComScore, Google AdMob (+6) | 1 | [15.0.23, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450113/) (ancien) |
-| 108 | Pluto TV | US 83 | Vidéo, musique | **D** | 39 | 8 : ComScore, Google AdMob, Adobe Experience Cloud (+5) | 1 | [17.3.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796844/) |
-| 109 | Cash App | US 17 | Paiement | **D** | 38 | 3 : AppsFlyer, Google Firebase Analytics, Bugsnag | 7 | [5.16.1, 2025-09-15](https://reports.exodus-privacy.eu.org/fr/reports/650375/) (ancien) |
-| 110 | Deezer | FR 116 | Vidéo, musique | **D** | 38 | 11 : Google AdMob, Smart, Segment (+8) | 2 | [9.0.26.3, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797711/) |
-| 111 | Lidl Plus | FR 46 | Achats | **D** | 38 | 8 : Huawei Mobile Services (HMS) Core, AltBeacon, Salesforce Marketing Cloud (+5) | 2 | [17.12.5, 2026-10-21](https://reports.exodus-privacy.eu.org/fr/reports/792067/) |
-| 112 | Loopit | US 197 | Vidéo, musique | **D** | 38 | 6 : ThinkingData Analytics, AppsFlyer, Branch (+3) | 8 | [1.2.26, 2026-03-27](https://reports.exodus-privacy.eu.org/fr/reports/721985/) |
-| 113 | LSC Smart Connect | FR 192 | Utilitaire | **D** | 38 | 1 : Pangle | 11 | [2.0.7, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794519/) |
-| 114 | Revolut | FR 37 | Paiement | **D** | 38 | 3 : AppsFlyer, Google Firebase Analytics, Google CrashLytics | 12 | [10.154.1, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797455/) |
-| 115 | Theme Widgets | FR 194 | Utilitaire | **D** | 38 | 10 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+7) | 1 | [1.1.4, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794300/) |
-| 116 | Toasty | FR 184 | Achats | **D** | 38 | 3 : AppsFlyer, Google Firebase Analytics, Sentry | 8 | [14.0.2, 2026-09-10](https://reports.exodus-privacy.eu.org/fr/reports/778333/) |
-| 117 | Artmate | US 152 | Photo, montage | **D** | 37 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 1 | [1.1.16, 2026-03-28](https://reports.exodus-privacy.eu.org/fr/reports/722318/) |
-| 118 | Mon E.Leclerc | FR 38 | Achats | **D** | 37 | 11 : Batch, Facebook Places, Facebook Login (+8) | 1 | [10.9.2, 2026-08-21](https://reports.exodus-privacy.eu.org/fr/reports/771537/) |
-| 119 | Vinted | FR 12 · US 10 | Achats | **D** | 37 | 26 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+23) | 1 | [26.43.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797904/) |
-| 120 | Alibaba.com | FR 200 · US 151 | Achats | **D** | 36 | 5 : Facebook Login, Facebook Analytics, Facebook Share (+2) | 8 | [26.35.2, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/790932/) |
-| 121 | McDo+ | FR 169 | Achats | **D** | 36 | 5 : Adjust, Google Firebase Analytics, Google Tag Manager (+2) | 4 | [5.54.0, 2026-10-05](https://reports.exodus-privacy.eu.org/fr/reports/786715/) |
-| 122 | Mondial Relay suivi de colis | FR 17 | Achats | **D** | 36 | 8 : Synerise, Batch, Adjust (+5) | 2 | [1.30.0 (1300003), 2026-10-22](https://reports.exodus-privacy.eu.org/fr/reports/792523/) |
-| 123 | zeta | US 46 | Assistant IA | **D** | 36 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 2 | [3.47.1, 2026-09-06](https://reports.exodus-privacy.eu.org/fr/reports/777194/) |
-| 124 | BoursoBank | FR 84 | Paiement | **D** | 35 | 5 : Adjust, Google Firebase Analytics, Google CrashLytics (+2) | 11 | [7.79.1, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793690/) |
-| 125 | PDF ProX | FR 18 | Bureautique, stockage | **D** | 35 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+14) | 1 | [1.9.9-Office, 2026-09-27](https://reports.exodus-privacy.eu.org/fr/reports/784012/) |
-| 126 | PDF Reader | FR 15 · US 148 | Bureautique, stockage | **D** | 35 | 10 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+7) | 1 | [2.1.7, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787303/) |
-| 127 | PDFMaster | FR 8 | Bureautique, stockage | **D** | 35 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+16) | 1 | [1.2.0, 2026-10-21](https://reports.exodus-privacy.eu.org/fr/reports/792093/) |
-| 128 | Too Good To Go | FR 78 | Achats | **D** | 35 | 8 : AltBeacon, Amplitude, Salesforce Marketing Cloud (+5) | 3 | [26.10.10, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797063/) |
-| 129 | VibeShort | US 135 | Vidéo, musique | **D** | 35 | 21 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+18) | 1 | [2.30.0, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787429/) |
-| 130 | VPN | US 198 | Utilitaire | **D** | 35 | 17 : AppLovin (MAX and SparkLabs), Appodeal Stack, BidMachine (+14) | 1 | [2.33.1, 2026-10-12](https://reports.exodus-privacy.eu.org/fr/reports/788976/) |
-| 131 | WePlay | FR 121 | Vidéo, musique | **D** | 35 | 7 : Facebook Login, ThinkingData Analytics, AppsFlyer (+4) | 5 | [6.4.2, 2026-08-30](https://reports.exodus-privacy.eu.org/fr/reports/774656/) |
-| 132 | Bonial | FR 114 | Achats | **D** | 34 | 6 : Huawei Mobile Services (HMS) Core, Radar, Adjust (+3) | 2 | [26.36.0, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793843/) |
-| 133 | Microsoft Authenticator | FR 55 · US 79 | Sécurité | **D** | 34 | 5 : Google Analytics, Google Firebase Analytics, Microsoft Visual Studio App Center Analytics (+2) | 4 | [6.2611.7348, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798016/) |
-| 134 | Text Free | US 200 | Messagerie | **D** | 34 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+14) | 2 | [13.18, 2026-06-09](https://reports.exodus-privacy.eu.org/fr/reports/748342/) |
-| 135 | Guardio | US 194 | Utilitaire | **D** | 33 | 4 : AppsFlyer, Google Firebase Analytics, MixPanel (+1) | 7 | [2026.104.0, 2026-10-14](https://reports.exodus-privacy.eu.org/fr/reports/789638/) |
-| 136 | Ma Banque | FR 66 | Paiement | **D** | 32 | 8 : ATInternet, AppsFlyer, Dynatrace (+5) | 5 | [55.0.0, 2026-09-29](https://reports.exodus-privacy.eu.org/fr/reports/784808/) |
-| 137 | Dollar General-Digital Coupons | US 183 | Achats | **D** | 31 | 11 : Google AdMob, Adobe Experience Cloud, AltBeacon (+8) | 4 | [15.3.18, 2024-08-25](https://reports.exodus-privacy.eu.org/fr/reports/490601/) (ancien) |
-| 138 | Hulu | US 176 | Vidéo, musique | **D** | 31 | 9 : IAB Open Measurement, Moat, AppsFlyer (+6) | 1 | [5.9.1+15066-google, 2024-11-12](https://reports.exodus-privacy.eu.org/fr/reports/524066/) (ancien) |
-| 139 | Klarna | FR 198 | Paiement | **D** | 31 | 5 : AppsFlyer, Google Firebase Analytics, fullstory (+2) | 7 | [26.43.379, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796081/) |
-| 140 | onX Hunt | US 123 | Autre | **D** | 31 | 9 : Facebook Login, Branch, Facebook Analytics (+6) | 6 | [24.52.0, 2025-01-16](https://reports.exodus-privacy.eu.org/fr/reports/550594/) (ancien) |
-| 141 | Polarsteps | FR 94 | Voyage | **D** | 31 | 5 : AppsFlyer, Google Firebase Analytics, MixPanel (+2) | 5 | [10.18.1, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796046/) |
-| 142 | SNCF Connect | FR 72 | Transport | **D** | 31 | 6 : Google AdMob, Batch, Adjust (+3) | 7 | [20261022.0.0, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796547/) |
-| 143 | Strava | FR 176 | FITNESS | **D** | 31 | 7 : Facebook Login, Branch, Facebook Analytics (+4) | 7 | [486.11, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794872/) |
-| 144 | Wendy’s | US 191 | Achats | **D** | 31 | 13 : AltBeacon, Pilgrim by Foursquare, Salesforce Marketing Cloud (+10) | 4 | [10.3.2, 2024-01-30](https://reports.exodus-privacy.eu.org/fr/reports/408169/) (ancien) |
-| 145 | Boulanger | FR 82 | Achats | **D** | 30 | 8 : Batch, Facebook Login, AppsFlyer (+5) | 4 | [26.6.5, 2026-05-11](https://reports.exodus-privacy.eu.org/fr/reports/738708/) |
-| 146 | Pandora | US 115 | Vidéo, musique | **D** | 30 | 9 : AdsWizz, ComScore, Google AdMob (+6) | 2 | [2604.1, 2026-05-13](https://reports.exodus-privacy.eu.org/fr/reports/739276/) |
-| 147 | Peacock TV | US 29 | Vidéo, musique | **D** | 30 | 10 : Braze (formerly Appboy), ComScore, IAB Open Measurement (+7) | 3 | [5.5.32, 2024-05-25](https://reports.exodus-privacy.eu.org/fr/reports/451903/) (ancien) |
-| 148 | AI Hit Music Maker | FR 146 | Vidéo, musique | **E** | 29 | 16 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+13) | 3 | [35.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796849/) |
-| 149 | HBO Max | FR 117 · US 88 | Vidéo, musique | **E** | 29 | 8 : ComScore, Google AdMob, IAB Open Measurement (+5) | 1 | [7.12.1.2, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785538/) |
-| 150 | ADP Mobile Solutions | US 146 | Bureautique, stockage | **E** | 28 | 6 : Google Analytics, Google Firebase Analytics, Google Tag Manager (+3) | 7 | [26.22.2, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753635/) |
-| 151 | Basic-Fit | FR 197 | FITNESS | **E** | 28 | 7 : Google AdMob, AltBeacon, Salesforce Marketing Cloud (+4) | 5 | [1.98.1, 2026-09-22](https://reports.exodus-privacy.eu.org/fr/reports/782313/) |
-| 152 | Decathlon Sports Shop | FR 160 | Achats | **E** | 28 | 9 : AltBeacon, Batch, Salesforce Marketing Cloud (+6) | 4 | [10.19.1, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792733/) |
-| 153 | Bolt | FR 104 | Transport | **E** | 27 | 9 : Facebook Login, Facebook Analytics, Facebook Flipper (+6) | 9 | [CA.232.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797673/) |
-| 154 | FlickReels | FR 186 · US 90 | Vidéo, musique | **E** | 27 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 2 | [2.3.9.0, 2026-09-20](https://reports.exodus-privacy.eu.org/fr/reports/781643/) |
-| 155 | Sam's Club | US 114 | Achats | **E** | 27 | 8 : Google AdMob, Adobe Experience Cloud, Bazaarvoice (+5) | 2 | [24.12.40, 2024-12-22](https://reports.exodus-privacy.eu.org/fr/reports/540630/) (ancien) |
-| 156 | Freecash | FR 145 · US 35 | Jeu | **E** | 26 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 3 | [1.268.0, 2026-10-13](https://reports.exodus-privacy.eu.org/fr/reports/789465/) |
+| 86 | NYTimes | US 144 | Actualités | **D** | 49 | 8 : ComScore, Google AdMob, AppsFlyer (+5) | 0 | [11.77.0, 2026-06-05](https://reports.exodus-privacy.eu.org/fr/reports/747314/) |
+| 87 | Planity | FR 133 | Autre | **D** | 49 | 5 : Facebook Login, Facebook Analytics, Facebook Share (+2) | 5 | [6.5.2, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753413/) |
+| 88 | Threads | US 67 | Réseau social | **D** | 49 | 4 : Facebook Login, Facebook Flipper, Facebook Notifications (+1) | 8 | [454.0.0.54.79, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797589/) |
+| 89 | EDF & MOI | FR 99 | Utilitaire | **D** | 48 | 9 : Batch, ABTasty, AppsFlyer (+6) | 1 | [16.13, 2026-10-16](https://reports.exodus-privacy.eu.org/fr/reports/790283/) |
+| 90 | Microsoft Teams | FR 50 · US 91 | Bureautique, stockage | **D** | 48 | 2 : OpenTelemetry (OpenCensus, OpenTracing), Microsoft Visual Studio App Center Crashes | 14 | [1416/1.0.0.2026202302, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797427/) |
+| 91 | Affirm | US 171 | Achats | **D** | 47 | 6 : AltBeacon, Salesforce Marketing Cloud, Branch (+3) | 2 | [3.265.9, 2024-07-26](https://reports.exodus-privacy.eu.org/fr/reports/476543/) (ancien) |
+| 92 | Clean Up Phone Storage | FR 69 | Utilitaire | **D** | 47 | 6 : Facebook Login, AppsFlyer, Facebook Analytics (+3) | 3 | [1.0.7, 2026-09-29](https://reports.exodus-privacy.eu.org/fr/reports/784787/) |
+| 93 | eBay online shopping & selling | US 111 | Achats | **D** | 45 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 3 | [6.278.0.2, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793745/) |
+| 94 | FDJ® | FR 57 | Autre | **D** | 45 | 6 : Batch, Adjust, Eulerian (+3) | 4 | [26.8.4.28602, 2026-07-12](https://reports.exodus-privacy.eu.org/fr/reports/758551/) |
+| 95 | Starbucks | US 159 | Achats | **D** | 44 | 8 : Apptentive, Apptimize, Branch (+5) | 2 | [6.72.1, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450120/) (ancien) |
+| 96 | Leclerc DRIVE Courses en ligne | FR 164 | Achats | **D** | 43 | 9 : Batch, Facebook Login, AppsFlyer (+6) | 3 | [29.4.0, 2026-09-26](https://reports.exodus-privacy.eu.org/fr/reports/783439/) |
+| 97 | Microsoft Edge | US 138 | Navigateur | **D** | 43 | 6 : Huawei Mobile Services (HMS) Core, Adjust, Microsoft Visual Studio App Center Analytics (+3) | 9 | [155.0.4283.61, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795358/) |
+| 98 | Baobab | FR 174 | Éducation | **D** | 41 | 7 : Huawei Mobile Services (HMS) Core, Facebook Login, Branch (+4) | 2 | [1.0.759, 2025-09-14](https://reports.exodus-privacy.eu.org/fr/reports/650094/) (ancien) |
+| 99 | BURGER KING France | FR 168 | Achats | **D** | 41 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 5 | [15.7.0, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785531/) |
+| 100 | VIZIO | US 101 | Vidéo, musique | **D** | 41 | 7 : Facebook Login, AppsFlyer, Facebook Analytics (+4) | 6 | [4.1.1.rc-1.20241007.22.release, 2024-11-05](https://reports.exodus-privacy.eu.org/fr/reports/521153/) (ancien) |
+| 101 | Gas Prices & Fuel Finder | FR 134 | Navigation | **D** | 40 | 9 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+6) | 0 | [2.1.50, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797418/) |
+| 102 | ShareKaro | US 181 | Utilitaire | **D** | 40 | 0 | 12 | [2.1.99, 2022-07-23](https://reports.exodus-privacy.eu.org/fr/reports/273097/) (ancien) |
+| 103 | TF1+ | FR 60 | Vidéo, musique | **D** | 40 | 12 : FreeWheel, Google AdMob, Facebook Login (+9) | 0 | [23.6.1, 2026-07-19](https://reports.exodus-privacy.eu.org/fr/reports/760629/) |
+| 104 | Paramount+ | US 72 | Vidéo, musique | **D** | 39 | 9 : Braze (formerly Appboy), ComScore, Google AdMob (+6) | 1 | [15.0.23, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450113/) (ancien) |
+| 105 | Pluto TV | US 83 | Vidéo, musique | **D** | 39 | 8 : ComScore, Google AdMob, Adobe Experience Cloud (+5) | 1 | [17.3.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796844/) |
+| 106 | Deezer | FR 116 | Vidéo, musique | **D** | 38 | 11 : Google AdMob, Smart, Segment (+8) | 2 | [9.0.26.3, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797711/) |
+| 107 | Lidl Plus | FR 46 | Achats | **D** | 38 | 8 : Huawei Mobile Services (HMS) Core, AltBeacon, Salesforce Marketing Cloud (+5) | 2 | [17.12.5, 2026-10-21](https://reports.exodus-privacy.eu.org/fr/reports/792067/) |
+| 108 | Loopit | US 197 | Vidéo, musique | **D** | 38 | 6 : ThinkingData Analytics, AppsFlyer, Branch (+3) | 8 | [1.2.26, 2026-03-27](https://reports.exodus-privacy.eu.org/fr/reports/721985/) |
+| 109 | Theme Widgets | FR 194 | Utilitaire | **D** | 38 | 10 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+7) | 1 | [1.1.4, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794300/) |
+| 110 | Artmate | US 152 | Photo, montage | **D** | 37 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 1 | [1.1.16, 2026-03-28](https://reports.exodus-privacy.eu.org/fr/reports/722318/) |
+| 111 | Mon E.Leclerc | FR 38 | Achats | **D** | 37 | 11 : Batch, Facebook Places, Facebook Login (+8) | 1 | [10.9.2, 2026-08-21](https://reports.exodus-privacy.eu.org/fr/reports/771537/) |
+| 112 | Vinted | FR 12 · US 10 | Achats | **D** | 37 | 26 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+23) | 1 | [26.43.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797904/) |
+| 113 | Alibaba.com | FR 200 · US 151 | Achats | **D** | 36 | 5 : Facebook Login, Facebook Analytics, Facebook Share (+2) | 8 | [26.35.2, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/790932/) |
+| 114 | McDo+ | FR 169 | Achats | **D** | 36 | 5 : Adjust, Google Firebase Analytics, Google Tag Manager (+2) | 4 | [5.54.0, 2026-10-05](https://reports.exodus-privacy.eu.org/fr/reports/786715/) |
+| 115 | Mondial Relay suivi de colis | FR 17 | Achats | **D** | 36 | 8 : Synerise, Batch, Adjust (+5) | 2 | [1.30.0 (1300003), 2026-10-22](https://reports.exodus-privacy.eu.org/fr/reports/792523/) |
+| 116 | zeta | US 46 | Assistant IA | **D** | 36 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 2 | [3.47.1, 2026-09-06](https://reports.exodus-privacy.eu.org/fr/reports/777194/) |
+| 117 | LSC Smart Connect | FR 192 | Utilitaire | **D** | 35 | 1 : Pangle | 11 | [2.0.7, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794519/) |
+| 118 | Meta AI | FR 31 · US 168 | Assistant IA | **D** | 35 | 1 : Facebook Flipper | 17 | [296.1.0.25.165, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794955/) |
+| 119 | PDF ProX | FR 18 | Bureautique, stockage | **D** | 35 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+14) | 1 | [1.9.9-Office, 2026-09-27](https://reports.exodus-privacy.eu.org/fr/reports/784012/) |
+| 120 | PDF Reader | FR 15 · US 148 | Bureautique, stockage | **D** | 35 | 10 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+7) | 1 | [2.1.7, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787303/) |
+| 121 | PDFMaster | FR 8 | Bureautique, stockage | **D** | 35 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+16) | 1 | [1.2.0, 2026-10-21](https://reports.exodus-privacy.eu.org/fr/reports/792093/) |
+| 122 | Too Good To Go | FR 78 | Achats | **D** | 35 | 8 : AltBeacon, Amplitude, Salesforce Marketing Cloud (+5) | 3 | [26.10.10, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/797063/) |
+| 123 | VibeShort | US 135 | Vidéo, musique | **D** | 35 | 21 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+18) | 1 | [2.30.0, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787429/) |
+| 124 | VPN | US 198 | Utilitaire | **D** | 35 | 17 : AppLovin (MAX and SparkLabs), Appodeal Stack, BidMachine (+14) | 1 | [2.33.1, 2026-10-12](https://reports.exodus-privacy.eu.org/fr/reports/788976/) |
+| 125 | WePlay | FR 121 | Vidéo, musique | **D** | 35 | 7 : Facebook Login, ThinkingData Analytics, AppsFlyer (+4) | 5 | [6.4.2, 2026-08-30](https://reports.exodus-privacy.eu.org/fr/reports/774656/) |
+| 126 | Bonial | FR 114 | Achats | **D** | 34 | 6 : Huawei Mobile Services (HMS) Core, Radar, Adjust (+3) | 2 | [26.36.0, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793843/) |
+| 127 | Microsoft Authenticator | FR 55 · US 79 | Sécurité | **D** | 34 | 5 : Google Analytics, Google Firebase Analytics, Microsoft Visual Studio App Center Analytics (+2) | 4 | [6.2611.7348, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798016/) |
+| 128 | Text Free | US 200 | Messagerie | **D** | 34 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+14) | 2 | [13.18, 2026-06-09](https://reports.exodus-privacy.eu.org/fr/reports/748342/) |
+| 129 | My Intratone | FR 199 | Utilitaire | **D** | 33 | 2 : Google Firebase Analytics, Google CrashLytics | 12 | [4.6.4, 2026-07-17](https://reports.exodus-privacy.eu.org/fr/reports/760118/) |
+| 130 | Ring | US 196 | Autre | **D** | 33 | 2 : Google Firebase Analytics, Bugsnag | 11 | [3.115.0, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791839/) |
+| 131 | Ma Banque | FR 66 | Paiement | **D** | 32 | 8 : ATInternet, AppsFlyer, Dynatrace (+5) | 5 | [55.0.0, 2026-09-29](https://reports.exodus-privacy.eu.org/fr/reports/784808/) |
+| 132 | Revolut | FR 37 | Paiement | **D** | 32 | 3 : AppsFlyer, Google Firebase Analytics, Google CrashLytics | 12 | [10.154.1, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797455/) |
+| 133 | Toasty | FR 184 | Achats | **D** | 32 | 3 : AppsFlyer, Google Firebase Analytics, Sentry | 8 | [14.0.2, 2026-09-10](https://reports.exodus-privacy.eu.org/fr/reports/778333/) |
+| 134 | BoursoBank | FR 84 | Paiement | **D** | 31 | 5 : Adjust, Google Firebase Analytics, Google CrashLytics (+2) | 11 | [7.79.1, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793690/) |
+| 135 | Dollar General-Digital Coupons | US 183 | Achats | **D** | 31 | 11 : Google AdMob, Adobe Experience Cloud, AltBeacon (+8) | 4 | [15.3.18, 2024-08-25](https://reports.exodus-privacy.eu.org/fr/reports/490601/) (ancien) |
+| 136 | Hulu | US 176 | Vidéo, musique | **D** | 31 | 9 : IAB Open Measurement, Moat, AppsFlyer (+6) | 1 | [5.9.1+15066-google, 2024-11-12](https://reports.exodus-privacy.eu.org/fr/reports/524066/) (ancien) |
+| 137 | Klarna | FR 198 | Paiement | **D** | 31 | 5 : AppsFlyer, Google Firebase Analytics, fullstory (+2) | 7 | [26.43.379, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796081/) |
+| 138 | onX Hunt | US 123 | Autre | **D** | 31 | 9 : Facebook Login, Branch, Facebook Analytics (+6) | 6 | [24.52.0, 2025-01-16](https://reports.exodus-privacy.eu.org/fr/reports/550594/) (ancien) |
+| 139 | SNCF Connect | FR 72 | Transport | **D** | 31 | 6 : Google AdMob, Batch, Adjust (+3) | 7 | [20261022.0.0, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796547/) |
+| 140 | Strava | FR 176 | FITNESS | **D** | 31 | 7 : Facebook Login, Branch, Facebook Analytics (+4) | 7 | [486.11, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794872/) |
+| 141 | Wendy’s | US 191 | Achats | **D** | 31 | 13 : AltBeacon, Pilgrim by Foursquare, Salesforce Marketing Cloud (+10) | 4 | [10.3.2, 2024-01-30](https://reports.exodus-privacy.eu.org/fr/reports/408169/) (ancien) |
+| 142 | Boulanger | FR 82 | Achats | **D** | 30 | 8 : Batch, Facebook Login, AppsFlyer (+5) | 4 | [26.6.5, 2026-05-11](https://reports.exodus-privacy.eu.org/fr/reports/738708/) |
+| 143 | Pandora | US 115 | Vidéo, musique | **D** | 30 | 9 : AdsWizz, ComScore, Google AdMob (+6) | 2 | [2604.1, 2026-05-13](https://reports.exodus-privacy.eu.org/fr/reports/739276/) |
+| 144 | Peacock TV | US 29 | Vidéo, musique | **D** | 30 | 10 : Braze (formerly Appboy), ComScore, IAB Open Measurement (+7) | 3 | [5.5.32, 2024-05-25](https://reports.exodus-privacy.eu.org/fr/reports/451903/) (ancien) |
+| 145 | AI Hit Music Maker | FR 146 | Vidéo, musique | **E** | 29 | 16 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+13) | 3 | [35.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796849/) |
+| 146 | HBO Max | FR 117 · US 88 | Vidéo, musique | **E** | 29 | 8 : ComScore, Google AdMob, IAB Open Measurement (+5) | 1 | [7.12.1.2, 2026-10-01](https://reports.exodus-privacy.eu.org/fr/reports/785538/) |
+| 147 | Polarsteps | FR 94 | Voyage | **E** | 29 | 5 : AppsFlyer, Google Firebase Analytics, MixPanel (+2) | 5 | [10.18.1, 2026-10-31](https://reports.exodus-privacy.eu.org/fr/reports/796046/) |
+| 148 | ADP Mobile Solutions | US 146 | Bureautique, stockage | **E** | 28 | 6 : Google Analytics, Google Firebase Analytics, Google Tag Manager (+3) | 7 | [26.22.2, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753635/) |
+| 149 | Basic-Fit | FR 197 | FITNESS | **E** | 28 | 7 : Google AdMob, AltBeacon, Salesforce Marketing Cloud (+4) | 5 | [1.98.1, 2026-09-22](https://reports.exodus-privacy.eu.org/fr/reports/782313/) |
+| 150 | Cash App | US 17 | Paiement | **E** | 28 | 3 : AppsFlyer, Google Firebase Analytics, Bugsnag | 7 | [5.16.1, 2025-09-15](https://reports.exodus-privacy.eu.org/fr/reports/650375/) (ancien) |
+| 151 | Decathlon Sports Shop | FR 160 | Achats | **E** | 28 | 9 : AltBeacon, Batch, Salesforce Marketing Cloud (+6) | 4 | [10.19.1, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792733/) |
+| 152 | Bolt | FR 104 | Transport | **E** | 27 | 9 : Facebook Login, Facebook Analytics, Facebook Flipper (+6) | 9 | [CA.232.0, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797673/) |
+| 153 | FlickReels | FR 186 · US 90 | Vidéo, musique | **E** | 27 | 23 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+20) | 2 | [2.3.9.0, 2026-09-20](https://reports.exodus-privacy.eu.org/fr/reports/781643/) |
+| 154 | Sam's Club | US 114 | Achats | **E** | 27 | 8 : Google AdMob, Adobe Experience Cloud, Bazaarvoice (+5) | 2 | [24.12.40, 2024-12-22](https://reports.exodus-privacy.eu.org/fr/reports/540630/) (ancien) |
+| 155 | Freecash | FR 145 · US 35 | Jeu | **E** | 26 | 19 : Amazon Advertisement, AppLovin (MAX and SparkLabs), ChartBoost (+16) | 3 | [1.268.0, 2026-10-13](https://reports.exodus-privacy.eu.org/fr/reports/789465/) |
+| 156 | Guardio | US 194 | Utilitaire | **E** | 26 | 4 : AppsFlyer, Google Firebase Analytics, MixPanel (+1) | 7 | [2026.104.0, 2026-10-14](https://reports.exodus-privacy.eu.org/fr/reports/789638/) |
 | 157 | HP | FR 149 | Bureautique, stockage | **E** | 26 | 7 : Branch, Google Analytics, Google Firebase Analytics (+4) | 5 | [26.4.2.6958, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797691/) |
 | 158 | Pocket FM | FR 100 · US 113 | Vidéo, musique | **E** | 26 | 31 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+28) | 2 | [9.11.7, 2026-09-23](https://reports.exodus-privacy.eu.org/fr/reports/782563/) |
 | 159 | McDonald's | US 44 | Achats | **E** | 25 | 12 : Adobe Experience Cloud, Facebook Login, Amazon Mobile Analytics (Amplify) (+9) | 3 | [9.102.2, 2024-11-24](https://reports.exodus-privacy.eu.org/fr/reports/529325/) (ancien) |
 | 160 | FreeDrama | US 21 | Vidéo, musique | **E** | 24 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+14) | 3 | [6.1.8, 2026-11-01](https://reports.exodus-privacy.eu.org/fr/reports/796450/) |
-| 161 | Joybuy-Don't Just Buy! | FR 139 | Achats | **E** | 24 | 5 : Facebook Login, AppsFlyer, Facebook Analytics (+2) | 11 | [1.0.97, 2026-08-25](https://reports.exodus-privacy.eu.org/fr/reports/772959/) |
-| 162 | Costco Wholesale | US 104 | Achats | **E** | 23 | 5 : Adobe Experience Cloud, Google Analytics, Google Firebase Analytics (+2) | 5 | [25.2.2, 2025-03-07](https://reports.exodus-privacy.eu.org/fr/reports/569507/) (ancien) |
-| 163 | DramaWave | FR 26 · US 92 | Vidéo, musique | **E** | 23 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [2.0.51, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795052/) |
-| 164 | FreeReels | FR 95 · US 9 | Vidéo, musique | **E** | 23 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [2.4.50, 2026-09-01](https://reports.exodus-privacy.eu.org/fr/reports/775770/) |
-| 165 | SumUp Business | FR 92 | Paiement | **E** | 23 | 6 : AppsFlyer, Google Firebase Analytics, MixPanel (+3) | 13 | [2.184.0, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780918/) |
-| 166 | Venmo | US 53 | Paiement | **E** | 23 | 7 : Amplitude, Adjust, Branch (+4) | 8 | [10.57.0, 2025-01-29](https://reports.exodus-privacy.eu.org/fr/reports/555530/) (ancien) |
-| 167 | Île-de-France Mobilités | FR 67 | Transport | **E** | 23 | 5 : Batch, Google Firebase Analytics, Matomo (Piwik) (+2) | 8 | [10.0.10-4315, 2026-10-03](https://reports.exodus-privacy.eu.org/fr/reports/786007/) |
-| 168 | Bonjour RATP | FR 162 | Navigation | **E** | 20 | 9 : Facebook Ads, Google AdMob, AltBeacon (+6) | 5 | [9.17.0, 2026-10-03](https://reports.exodus-privacy.eu.org/fr/reports/786008/) |
-| 169 | Hacoo | FR 137 | Autre | **E** | 20 | 9 : Facebook Login, Snapchat Login Kit, AppsFlyer (+6) | 6 | [3.9.6, 2025-07-02](https://reports.exodus-privacy.eu.org/fr/reports/619305/) (ancien) |
-| 170 | GoodShort | US 110 | Vidéo, musique | **E** | 19 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 4 | [2.8.4.2084, 2026-03-17](https://reports.exodus-privacy.eu.org/fr/reports/718536/) |
-| 171 | Lyft | US 80 | Navigation | **E** | 19 | 5 : IAB Open Measurement, AltBeacon, Google Firebase Analytics (+2) | 11 | [2026.39.31.1791466624, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791778/) |
-| 172 | PDF Reader | US 106 | Utilitaire | **E** | 19 | 18 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+15) | 4 | [1.9.7, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/789933/) |
-| 173 | AntiVirus Clean Master-Cleaner | FR 90 · US 97 | Utilitaire | **E** | 18 | 19 : AppLovin (MAX and SparkLabs), AppMonet, Facebook Ads (+16) | 3 | [1.1.0.0, 2026-03-26](https://reports.exodus-privacy.eu.org/fr/reports/721721/) |
-| 174 | PDF Flow | FR 111 | Utilitaire | **E** | 18 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+14) | 3 | [1.0.6, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/789932/) |
-| 175 | PDF Reader | US 118 | Utilitaire | **E** | 18 | 26 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+23) | 3 | [1.0.1, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780821/) |
-| 176 | Depop | US 52 | Achats | **E** | 17 | 7 : Facebook Login, Branch, Facebook Share (+4) | 6 | [2.413, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793850/) |
-| 177 | DramaBox | FR 81 · US 18 | Vidéo, musique | **E** | 17 | 32 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+29) | 4 | [7.0.0, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794512/) |
-| 178 | QR Scanner | FR 155 | Utilitaire | **E** | 17 | 14 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+11) | 3 | [1.5.0, 2026-01-14](https://reports.exodus-privacy.eu.org/fr/reports/696472/) |
-| 179 | Tubi | US 26 | Vidéo, musique | **E** | 17 | 11 : Google AdMob, Analytics by NPAW (Youbora Suite), Adjust (+8) | 3 | [10.28.0, 2026-07-15](https://reports.exodus-privacy.eu.org/fr/reports/759550/) |
-| 180 | BURGER KING® App | US 199 | Achats | **E** | 15 | 9 : Amplitude, Facebook Login, Branch (+6) | 5 | [7.19.1, 2024-04-12](https://reports.exodus-privacy.eu.org/fr/reports/430075/) (ancien) |
-| 181 | Phone Clean Fix | FR 42 · US 66 | Utilitaire | **E** | 15 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 3 | [1.0.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796896/) |
-| 182 | Progressive | US 174 | Paiement | **E** | 15 | 4 : AltBeacon, Appdynamics, Salesforce Marketing Cloud (+1) | 9 | [3.98, 2024-05-11](https://reports.exodus-privacy.eu.org/fr/reports/446941/) (ancien) |
-| 183 | WEBTOON | US 193 | Actualités | **E** | 15 | 33 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+30) | 4 | [26.101.0, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794650/) |
-| 184 | leboncoin | FR 33 | Achats | **E** | 14 | 9 : Amazon Advertisement, Google AdMob, Prebid Mobile (+6) | 3 | [100.128.1, 2026-10-11](https://reports.exodus-privacy.eu.org/fr/reports/788662/) |
-| 185 | ReelShort | FR 44 · US 31 | Vidéo, musique | **E** | 13 | 20 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+17) | 4 | [4.2.20, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793621/) |
-| 186 | Services | FR 61 | Voyage | **E** | 12 | 9 : AltBeacon, Salesforce Marketing Cloud, ATInternet (+6) | 7 | [12.26.1, 2026-09-28](https://reports.exodus-privacy.eu.org/fr/reports/784415/) |
-| 187 | Smart Clean Pro | FR 56 | Utilitaire | **E** | 12 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 5 | [1.1.5, 2026-05-20](https://reports.exodus-privacy.eu.org/fr/reports/741698/) |
-| 188 | Whatnot | FR 21 · US 32 | Achats | **E** | 12 | 7 : Segment, Facebook Login, AppsFlyer (+4) | 8 | [26.27.0, 2026-07-01](https://reports.exodus-privacy.eu.org/fr/reports/755505/) |
-| 189 | Daily Cleaner | US 172 | Utilitaire | **E** | 11 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 5 | [1.0.1, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763658/) |
-| 190 | ABPV－America’s best pics, vids | US 192 | Vidéo, musique | **E** | 10 | 24 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+21) | 3 | [10.2.12, 2024-08-12](https://reports.exodus-privacy.eu.org/fr/reports/484226/) (ancien) |
-| 191 | Airbnb | FR 126 | Voyage | **E** | 10 | 7 : Display, Facebook Login, Facebook Share (+4) | 10 | [26.44, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798033/) |
-| 192 | Bible For Women-Holy Bible KJV | US 158 | Actualités | **E** | 10 | 10 : Facebook Ads, Google AdMob, Prebid Mobile (+7) | 7 | [0.6.7.2, 2026-01-25](https://reports.exodus-privacy.eu.org/fr/reports/700331/) |
-| 193 | Bible Offline-KJV Holy Bible | US 78 | Actualités | **E** | 10 | 14 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+11) | 7 | [6.5.0, 2026-08-02](https://reports.exodus-privacy.eu.org/fr/reports/764924/) |
-| 194 | Etsy | US 169 | Achats | **E** | 10 | 10 : Google AdMob, Facebook Login, AppsFlyer (+7) | 4 | [8.0.0, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793826/) |
-| 195 | File Cleaner-Storage Cleaner | FR 129 | Utilitaire | **E** | 10 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [1.0.4, 2025-10-27](https://reports.exodus-privacy.eu.org/fr/reports/666652/) (ancien) |
-| 196 | Mix Cleaner | FR 187 | Utilitaire | **E** | 10 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 4 | [1.1.5, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763676/) |
-| 197 | JustPlay | US 63 | Vidéo, musique | **E** | 9 | 29 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+26) | 4 | [1.0.95-ALL_COUNTRIES-NO_LOGS.RELEASE_e67dc4522, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753525/) |
-| 198 | Life360 | US 41 | Navigation | **E** | 9 | 27 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+24) | 10 | [26.42.0, 2026-11-06](https://reports.exodus-privacy.eu.org/fr/reports/797973/) |
-| 199 | Domino's Pizza USA | US 161 | Achats | **E** | 8 | 7 : AltBeacon, Salesforce Marketing Cloud, Branch (+4) | 5 | [11.4.1, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450096/) (ancien) |
-| 200 | Nomad Education Brevet Bac Sup | FR 165 | Éducation | **E** | 8 | 11 : Google AdMob, Amplitude, Batch (+8) | 2 | [9.8.1, 2026-01-27](https://reports.exodus-privacy.eu.org/fr/reports/701147/) |
-| 201 | Chime | US 73 | Paiement | **E** | 7 | 8 : Huawei Mobile Services (HMS) Core, Segment, AppsFlyer (+5) | 4 | [5.221.0, 2024-05-18](https://reports.exodus-privacy.eu.org/fr/reports/449370/) (ancien) |
-| 202 | Cleanup | US 61 | Utilitaire | **E** | 7 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 4 | [1.4.6, 2026-10-10](https://reports.exodus-privacy.eu.org/fr/reports/788183/) |
-| 203 | Carrefour & sa carte Club | FR 73 | Achats | **E** | 6 | 8 : Google AdMob, AppsFlyer, Google Firebase Analytics (+5) | 8 | [23.8.0, 2026-09-28](https://reports.exodus-privacy.eu.org/fr/reports/784401/) |
-| 204 | Fetch | US 103 | Achats | **E** | 6 | 8 : Adjoe, IAB Open Measurement, Button (+5) | 5 | [3.78.0, 2025-01-10](https://reports.exodus-privacy.eu.org/fr/reports/547896/) (ancien) |
-| 205 | Settings Home | US 5 | Utilitaire | **E** | 6 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 6 | [1.6.2, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/790168/) |
-| 206 | ESPN | US 186 | Autre | **E** | 3 | 11 : ComScore, Google AdMob, IAB Open Measurement (+8) | 8 | [8.26.0, 2026-09-30](https://reports.exodus-privacy.eu.org/fr/reports/785062/) |
-| 207 | Lowe's | US 131 | Achats | **E** | 2 | 11 : Google AdMob, AltBeacon, Audience Studio (Krux) (+8) | 4 | [24.10.4, 2024-12-23](https://reports.exodus-privacy.eu.org/fr/reports/541394/) (ancien) |
-| 208 | Call Blocker | FR 156 | Messagerie | **E** | 1 | 12 : Amazon Advertisement, AppLovin (MAX and SparkLabs), CallDorado (+9) | 6 | [2.7.0.1652, 2026-01-26](https://reports.exodus-privacy.eu.org/fr/reports/700589/) |
-| 209 | Macy's | US 182 | Achats | **E** | 1 | 7 : Google AdMob, Adobe Experience Cloud, Amplitude (+4) | 6 | [12.21.0, 2024-12-16](https://reports.exodus-privacy.eu.org/fr/reports/538547/) (ancien) |
-| 210 | NetShort | FR 86 · US 19 | Vidéo, musique | **E** | 1 | 24 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+21) | 8 | [2.3.4, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791877/) |
-| 211 | AHEALTH | US 96 | FITNESS | **E** | 0 | 29 : AdFit (Daum), Adjoe, Amazon Advertisement (+26) | 10 | [2.5.0, 2026-10-12](https://reports.exodus-privacy.eu.org/fr/reports/788769/) |
-| 212 | Avast One | FR 181 | Utilitaire | **E** | 0 | 8 : Facebook Ads, Google AdMob, IAB Open Measurement (+5) | 18 | [26.18.0.260925870, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787495/) |
-| 213 | Best Buy | US 119 | Achats | **E** | 0 | 8 : Google AdMob, AltBeacon, Salesforce Marketing Cloud (+5) | 9 | [24.11.10, 2024-12-01](https://reports.exodus-privacy.eu.org/fr/reports/532519/) (ancien) |
-| 214 | CVS Health | US 93 | Santé, démarches | **E** | 0 | 8 : Braze (formerly Appboy), Google AdMob, Adobe Experience Cloud (+5) | 7 | [25.3.10, 2025-03-20](https://reports.exodus-privacy.eu.org/fr/reports/574700/) (ancien) |
-| 215 | DoorDash | US 36 | Achats | **E** | 0 | 12 : Amplitude, Segment, Facebook Login (+9) | 10 | [15.298.4, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793403/) |
-| 216 | DoorDash | US 68 | Bureautique, stockage | **E** | 0 | 12 : Amplitude, Segment, Facebook Login (+9) | 7 | [8.15.8, 2025-02-20](https://reports.exodus-privacy.eu.org/fr/reports/563481/) (ancien) |
-| 217 | Easy Homescreen | US 74 | Utilitaire | **E** | 0 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 13 | [1.10.24, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780831/) |
-| 218 | Ge Browser | US 121 | Utilitaire | **E** | 0 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 8 | [1.3.0, 2026-09-12](https://reports.exodus-privacy.eu.org/fr/reports/779073/) |
-| 219 | Joko | Cash back & coupons | FR 136 | Achats | **E** | 0 | 9 : Huawei Mobile Services (HMS) Core, Segment, UXCam (+6) | 8 | [5.0.33, 2026-05-05](https://reports.exodus-privacy.eu.org/fr/reports/736500/) |
-| 220 | Macadam, The Step Counter. | FR 161 | FITNESS | **E** | 0 | 33 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+30) | 11 | [7.8.0, 2026-05-13](https://reports.exodus-privacy.eu.org/fr/reports/739497/) |
+| 161 | DramaWave | FR 26 · US 92 | Vidéo, musique | **E** | 23 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [2.0.51, 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795052/) |
+| 162 | FreeReels | FR 95 · US 9 | Vidéo, musique | **E** | 23 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [2.4.50, 2026-09-01](https://reports.exodus-privacy.eu.org/fr/reports/775770/) |
+| 163 | Venmo | US 53 | Paiement | **E** | 23 | 7 : Amplitude, Adjust, Branch (+4) | 8 | [10.57.0, 2025-01-29](https://reports.exodus-privacy.eu.org/fr/reports/555530/) (ancien) |
+| 164 | Bonjour RATP | FR 162 | Navigation | **E** | 20 | 9 : Facebook Ads, Google AdMob, AltBeacon (+6) | 5 | [9.17.0, 2026-10-03](https://reports.exodus-privacy.eu.org/fr/reports/786008/) |
+| 165 | Hacoo | FR 137 | Autre | **E** | 20 | 9 : Facebook Login, Snapchat Login Kit, AppsFlyer (+6) | 6 | [3.9.6, 2025-07-02](https://reports.exodus-privacy.eu.org/fr/reports/619305/) (ancien) |
+| 166 | Costco Wholesale | US 104 | Achats | **E** | 19 | 5 : Adobe Experience Cloud, Google Analytics, Google Firebase Analytics (+2) | 5 | [25.2.2, 2025-03-07](https://reports.exodus-privacy.eu.org/fr/reports/569507/) (ancien) |
+| 167 | GoodShort | US 110 | Vidéo, musique | **E** | 19 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+28) | 4 | [2.8.4.2084, 2026-03-17](https://reports.exodus-privacy.eu.org/fr/reports/718536/) |
+| 168 | Lyft | US 80 | Navigation | **E** | 19 | 5 : IAB Open Measurement, AltBeacon, Google Firebase Analytics (+2) | 11 | [2026.39.31.1791466624, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791778/) |
+| 169 | PDF Reader | US 106 | Utilitaire | **E** | 19 | 18 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+15) | 4 | [1.9.7, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/789933/) |
+| 170 | AntiVirus Clean Master-Cleaner | FR 90 · US 97 | Utilitaire | **E** | 18 | 19 : AppLovin (MAX and SparkLabs), AppMonet, Facebook Ads (+16) | 3 | [1.1.0.0, 2026-03-26](https://reports.exodus-privacy.eu.org/fr/reports/721721/) |
+| 171 | PDF Flow | FR 111 | Utilitaire | **E** | 18 | 17 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+14) | 3 | [1.0.6, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/789932/) |
+| 172 | PDF Reader | US 118 | Utilitaire | **E** | 18 | 26 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+23) | 3 | [1.0.1, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780821/) |
+| 173 | DramaBox | FR 81 · US 18 | Vidéo, musique | **E** | 17 | 32 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+29) | 4 | [7.0.0, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794512/) |
+| 174 | QR Scanner | FR 155 | Utilitaire | **E** | 17 | 14 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+11) | 3 | [1.5.0, 2026-01-14](https://reports.exodus-privacy.eu.org/fr/reports/696472/) |
+| 175 | Tubi | US 26 | Vidéo, musique | **E** | 17 | 11 : Google AdMob, Analytics by NPAW (Youbora Suite), Adjust (+8) | 3 | [10.28.0, 2026-07-15](https://reports.exodus-privacy.eu.org/fr/reports/759550/) |
+| 176 | BURGER KING® App | US 199 | Achats | **E** | 15 | 9 : Amplitude, Facebook Login, Branch (+6) | 5 | [7.19.1, 2024-04-12](https://reports.exodus-privacy.eu.org/fr/reports/430075/) (ancien) |
+| 177 | Phone Clean Fix | FR 42 · US 66 | Utilitaire | **E** | 15 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 3 | [1.0.0, 2026-11-02](https://reports.exodus-privacy.eu.org/fr/reports/796896/) |
+| 178 | WEBTOON | US 193 | Actualités | **E** | 15 | 33 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+30) | 4 | [26.101.0, 2026-10-27](https://reports.exodus-privacy.eu.org/fr/reports/794650/) |
+| 179 | Joybuy-Don't Just Buy! | FR 139 | Achats | **E** | 14 | 5 : Facebook Login, AppsFlyer, Facebook Analytics (+2) | 11 | [1.0.97, 2026-08-25](https://reports.exodus-privacy.eu.org/fr/reports/772959/) |
+| 180 | leboncoin | FR 33 | Achats | **E** | 14 | 9 : Amazon Advertisement, Google AdMob, Prebid Mobile (+6) | 3 | [100.128.1, 2026-10-11](https://reports.exodus-privacy.eu.org/fr/reports/788662/) |
+| 181 | Depop | US 52 | Achats | **E** | 13 | 7 : Facebook Login, Branch, Facebook Share (+4) | 6 | [2.413, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793850/) |
+| 182 | ReelShort | FR 44 · US 31 | Vidéo, musique | **E** | 13 | 20 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+17) | 4 | [4.2.20, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793621/) |
+| 183 | SumUp Business | FR 92 | Paiement | **E** | 13 | 6 : AppsFlyer, Google Firebase Analytics, MixPanel (+3) | 13 | [2.184.0, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780918/) |
+| 184 | Île-de-France Mobilités | FR 67 | Transport | **E** | 13 | 5 : Batch, Google Firebase Analytics, Matomo (Piwik) (+2) | 8 | [10.0.10-4315, 2026-10-03](https://reports.exodus-privacy.eu.org/fr/reports/786007/) |
+| 185 | Services | FR 61 | Voyage | **E** | 12 | 9 : AltBeacon, Salesforce Marketing Cloud, ATInternet (+6) | 7 | [12.26.1, 2026-09-28](https://reports.exodus-privacy.eu.org/fr/reports/784415/) |
+| 186 | Smart Clean Pro | FR 56 | Utilitaire | **E** | 12 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 5 | [1.1.5, 2026-05-20](https://reports.exodus-privacy.eu.org/fr/reports/741698/) |
+| 187 | Daily Cleaner | US 172 | Utilitaire | **E** | 11 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 5 | [1.0.1, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763658/) |
+| 188 | ABPV－America’s best pics, vids | US 192 | Vidéo, musique | **E** | 10 | 24 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+21) | 3 | [10.2.12, 2024-08-12](https://reports.exodus-privacy.eu.org/fr/reports/484226/) (ancien) |
+| 189 | Bible For Women-Holy Bible KJV | US 158 | Actualités | **E** | 10 | 10 : Facebook Ads, Google AdMob, Prebid Mobile (+7) | 7 | [0.6.7.2, 2026-01-25](https://reports.exodus-privacy.eu.org/fr/reports/700331/) |
+| 190 | Bible Offline-KJV Holy Bible | US 78 | Actualités | **E** | 10 | 14 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+11) | 7 | [6.5.0, 2026-08-02](https://reports.exodus-privacy.eu.org/fr/reports/764924/) |
+| 191 | Etsy | US 169 | Achats | **E** | 10 | 10 : Google AdMob, Facebook Login, AppsFlyer (+7) | 4 | [8.0.0, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793826/) |
+| 192 | File Cleaner-Storage Cleaner | FR 129 | Utilitaire | **E** | 10 | 15 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Facebook Ads (+12) | 4 | [1.0.4, 2025-10-27](https://reports.exodus-privacy.eu.org/fr/reports/666652/) (ancien) |
+| 193 | Mix Cleaner | FR 187 | Utilitaire | **E** | 10 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 4 | [1.1.5, 2026-07-29](https://reports.exodus-privacy.eu.org/fr/reports/763676/) |
+| 194 | JustPlay | US 63 | Vidéo, musique | **E** | 9 | 29 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+26) | 4 | [1.0.95-ALL_COUNTRIES-NO_LOGS.RELEASE_e67dc4522, 2026-06-25](https://reports.exodus-privacy.eu.org/fr/reports/753525/) |
+| 195 | Life360 | US 41 | Navigation | **E** | 9 | 27 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+24) | 10 | [26.42.0, 2026-11-06](https://reports.exodus-privacy.eu.org/fr/reports/797973/) |
+| 196 | Nomad Education Brevet Bac Sup | FR 165 | Éducation | **E** | 8 | 11 : Google AdMob, Amplitude, Batch (+8) | 2 | [9.8.1, 2026-01-27](https://reports.exodus-privacy.eu.org/fr/reports/701147/) |
+| 197 | Chime | US 73 | Paiement | **E** | 7 | 8 : Huawei Mobile Services (HMS) Core, Segment, AppsFlyer (+5) | 4 | [5.221.0, 2024-05-18](https://reports.exodus-privacy.eu.org/fr/reports/449370/) (ancien) |
+| 198 | Cleanup | US 61 | Utilitaire | **E** | 7 | 30 : Amazon Advertisement, AppLovin (MAX and SparkLabs), Appodeal Stack (+27) | 4 | [1.4.6, 2026-10-10](https://reports.exodus-privacy.eu.org/fr/reports/788183/) |
+| 199 | Fetch | US 103 | Achats | **E** | 6 | 8 : Adjoe, IAB Open Measurement, Button (+5) | 5 | [3.78.0, 2025-01-10](https://reports.exodus-privacy.eu.org/fr/reports/547896/) (ancien) |
+| 200 | Settings Home | US 5 | Utilitaire | **E** | 6 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 6 | [1.6.2, 2026-10-15](https://reports.exodus-privacy.eu.org/fr/reports/790168/) |
+| 201 | Progressive | US 174 | Paiement | **E** | 5 | 4 : AltBeacon, Appdynamics, Salesforce Marketing Cloud (+1) | 9 | [3.98, 2024-05-11](https://reports.exodus-privacy.eu.org/fr/reports/446941/) (ancien) |
+| 202 | ESPN | US 186 | Autre | **E** | 3 | 11 : ComScore, Google AdMob, IAB Open Measurement (+8) | 8 | [8.26.0, 2026-09-30](https://reports.exodus-privacy.eu.org/fr/reports/785062/) |
+| 203 | Whatnot | FR 21 · US 32 | Achats | **E** | 3 | 7 : Segment, Facebook Login, AppsFlyer (+4) | 8 | [26.27.0, 2026-07-01](https://reports.exodus-privacy.eu.org/fr/reports/755505/) |
+| 204 | Lowe's | US 131 | Achats | **E** | 2 | 11 : Google AdMob, AltBeacon, Audience Studio (Krux) (+8) | 4 | [24.10.4, 2024-12-23](https://reports.exodus-privacy.eu.org/fr/reports/541394/) (ancien) |
+| 205 | Call Blocker | FR 156 | Messagerie | **E** | 1 | 12 : Amazon Advertisement, AppLovin (MAX and SparkLabs), CallDorado (+9) | 6 | [2.7.0.1652, 2026-01-26](https://reports.exodus-privacy.eu.org/fr/reports/700589/) |
+| 206 | NetShort | FR 86 · US 19 | Vidéo, musique | **E** | 1 | 24 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+21) | 8 | [2.3.4, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791877/) |
+| 207 | AHEALTH | US 96 | FITNESS | **E** | 0 | 29 : AdFit (Daum), Adjoe, Amazon Advertisement (+26) | 10 | [2.5.0, 2026-10-12](https://reports.exodus-privacy.eu.org/fr/reports/788769/) |
+| 208 | Airbnb | FR 126 | Voyage | **E** | 0 | 7 : Display, Facebook Login, Facebook Share (+4) | 10 | [26.44, 2026-11-07](https://reports.exodus-privacy.eu.org/fr/reports/798033/) |
+| 209 | Avast One | FR 181 | Utilitaire | **E** | 0 | 8 : Facebook Ads, Google AdMob, IAB Open Measurement (+5) | 18 | [26.18.0.260925870, 2026-10-07](https://reports.exodus-privacy.eu.org/fr/reports/787495/) |
+| 210 | Best Buy | US 119 | Achats | **E** | 0 | 8 : Google AdMob, AltBeacon, Salesforce Marketing Cloud (+5) | 9 | [24.11.10, 2024-12-01](https://reports.exodus-privacy.eu.org/fr/reports/532519/) (ancien) |
+| 211 | Carrefour & sa carte Club | FR 73 | Achats | **E** | 0 | 8 : Google AdMob, AppsFlyer, Google Firebase Analytics (+5) | 8 | [23.8.0, 2026-09-28](https://reports.exodus-privacy.eu.org/fr/reports/784401/) |
+| 212 | CVS Health | US 93 | Santé, démarches | **E** | 0 | 8 : Braze (formerly Appboy), Google AdMob, Adobe Experience Cloud (+5) | 7 | [25.3.10, 2025-03-20](https://reports.exodus-privacy.eu.org/fr/reports/574700/) (ancien) |
+| 213 | Domino's Pizza USA | US 161 | Achats | **E** | 0 | 7 : AltBeacon, Salesforce Marketing Cloud, Branch (+4) | 5 | [11.4.1, 2024-05-20](https://reports.exodus-privacy.eu.org/fr/reports/450096/) (ancien) |
+| 214 | DoorDash | US 36 | Achats | **E** | 0 | 12 : Amplitude, Segment, Facebook Login (+9) | 10 | [15.298.4, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793403/) |
+| 215 | DoorDash | US 68 | Bureautique, stockage | **E** | 0 | 12 : Amplitude, Segment, Facebook Login (+9) | 7 | [8.15.8, 2025-02-20](https://reports.exodus-privacy.eu.org/fr/reports/563481/) (ancien) |
+| 216 | Easy Homescreen | US 74 | Utilitaire | **E** | 0 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 13 | [1.10.24, 2026-09-18](https://reports.exodus-privacy.eu.org/fr/reports/780831/) |
+| 217 | Ge Browser | US 121 | Utilitaire | **E** | 0 | 12 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+9) | 8 | [1.3.0, 2026-09-12](https://reports.exodus-privacy.eu.org/fr/reports/779073/) |
+| 218 | Joko | Cash back & coupons | FR 136 | Achats | **E** | 0 | 9 : Huawei Mobile Services (HMS) Core, Segment, UXCam (+6) | 8 | [5.0.33, 2026-05-05](https://reports.exodus-privacy.eu.org/fr/reports/736500/) |
+| 219 | Macadam, The Step Counter. | FR 161 | FITNESS | **E** | 0 | 33 : Adjoe, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+30) | 11 | [7.8.0, 2026-05-13](https://reports.exodus-privacy.eu.org/fr/reports/739497/) |
+| 220 | Macy's | US 182 | Achats | **E** | 0 | 7 : Google AdMob, Adobe Experience Cloud, Amplitude (+4) | 6 | [12.21.0, 2024-12-16](https://reports.exodus-privacy.eu.org/fr/reports/538547/) (ancien) |
 | 221 | NewsBreak | US 109 | Actualités | **E** | 0 | 11 : Amazon Advertisement, Facebook Ads, Google AdMob (+8) | 5 | [24.36.0, 2024-09-07](https://reports.exodus-privacy.eu.org/fr/reports/495944/) (ancien) |
 | 222 | Quick Clean Space | FR 79 | Utilitaire | **E** | 0 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+28) | 6 | [1.1, 2026-10-11](https://reports.exodus-privacy.eu.org/fr/reports/788484/) |
 | 223 | Smart Clean Tools | FR 182 | Utilitaire | **E** | 0 | 31 : Amazon Advertisement, AppLovin (MAX and SparkLabs), AppMonet (+28) | 6 | [1.4, 2026-09-26](https://reports.exodus-privacy.eu.org/fr/reports/783443/) |
@@ -469,17 +469,17 @@ système qui ne sont pas sur Google Play n'ont pas de rapport.
 
 | Constructeur | Apps | Notées | Score médian | A | B | C | D | E |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Google | 44 | 44 | 76.5 | 20 | 5 | 12 | 6 | 1 |
-| Samsung | 18 | 8 | 50 | 0 | 0 | 6 | 2 | 0 |
+| Google | 44 | 44 | 76.5 | 20 | 5 | 7 | 10 | 2 |
+| Samsung | 18 | 8 | 40 | 0 | 0 | 3 | 4 | 1 |
 | Xiaomi | 10 | 9 | 28 | 2 | 1 | 0 | 0 | 6 |
-| Huawei | 2 | 2 | 38 | 0 | 0 | 0 | 2 | 0 |
+| Huawei | 2 | 2 | 28 | 0 | 0 | 0 | 0 | 2 |
 | Motorola | 6 | 0 | – | 0 | 0 | 0 | 0 | 0 |
-| vivo | 2 | 1 | 45 | 0 | 0 | 0 | 1 | 0 |
+| vivo | 2 | 1 | 35 | 0 | 0 | 0 | 1 | 0 |
 | Oppo | 1 | 1 | 16 | 0 | 0 | 0 | 0 | 1 |
-| Transsion | 3 | 3 | 19 | 0 | 0 | 0 | 1 | 2 |
-| Apple | 3 | 3 | 76 | 1 | 1 | 1 | 0 | 0 |
+| Transsion | 3 | 3 | 9 | 0 | 0 | 0 | 1 | 2 |
+| Apple | 3 | 3 | 76 | 1 | 1 | 0 | 1 | 0 |
 
-71 apps notées sur 89. Notes : A : 23, B : 7, C : 19, D : 12, E : 10. Traqueurs par app : médiane 1, maximum 27 ; 32 apps sans traqueur connu.
+71 apps notées sur 89. Notes : A : 23, B : 7, C : 10, D : 17, E : 14. Traqueurs par app : médiane 1, maximum 27 ; 32 apps sans traqueur connu.
 
 | # | App | Constructeur | Catégorie | Note | Score /100 | Traqueurs | Permissions pénalisées | Rapport Exodus |
 |---:|---|---|---|:---:|---:|---|---:|---|
@@ -522,34 +522,34 @@ système qui ne sont pas sur Google Play n'ont pas de rapport.
 | 37 | Files by Google | Google | Utilitaire | **C** | 54 | 1 : Google Firebase Analytics | 7 | [1.13003.1002253400.1-release, 2026-10-29](https://reports.exodus-privacy.eu.org/fr/reports/795678/) |
 | 38 | Google Messages | Google | Messagerie | **C** | 54 | 0 | 8 | [messages.android_20261022_03_RC00.phone_dynamic, 2026-11-06](https://reports.exodus-privacy.eu.org/fr/reports/797997/) |
 | 39 | Google Wallet | Google | Paiement | **C** | 51 | 2 : Google Analytics, Google Firebase Analytics | 6 | [26.43.1009867093, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797460/) |
-| 40 | Android System Intelligence | Google | Utilitaire | **C** | 50 | 0 | 14 | [V.41.playstore.pixel9.843410720, 2026-01-29](https://reports.exodus-privacy.eu.org/fr/reports/701813/) |
-| 41 | Bien-être numérique | Google | Utilitaire | **C** | 50 | 0 | 7 | [1.49.1016940727 (886727), 2026-11-09](https://reports.exodus-privacy.eu.org/fr/reports/798173/) |
-| 42 | Carrier Services | Google | Messagerie | **C** | 50 | 0 | 5 | [carrierservices.android_20250826_00_RC00.phone, 2025-09-29](https://reports.exodus-privacy.eu.org/fr/reports/655730/) (ancien) |
-| 43 | Contacts (Google) | Google | Messagerie | **C** | 50 | 0 | 5 | [4.90.16.998876676, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791649/) |
-| 44 | Galaxy Wearable | Samsung | WEARABLE_COMPANION | **C** | 50 | 0 | 20 | [2.2.72.26092361, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794518/) |
-| 45 | Gmail | Google | E-mail | **C** | 50 | 0 | 12 | [2026.10.26.1012468012.Release, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797475/) |
-| 46 | Migrer vers iOS | Apple | Utilitaire | **C** | 50 | 0 | 11 | [4.0.5, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792986/) |
-| 47 | Smart Switch | Samsung | Utilitaire | **C** | 50 | 0 | 21 | [3.7.74.7, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/796968/) |
-| 48 | SmartThings | Samsung | Utilitaire | **C** | 50 | 0 | 20 | [1.8.52.23, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/790981/) |
-| 49 | Téléphone de Google | Google | Messagerie | **C** | 50 | 0 | 12 | [244.0.1001930441-pixel, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795965/) |
-| 50 | Carlcare | Transsion | Utilitaire | **D** | 46 | 2 : Google Firebase Analytics, Google CrashLytics | 6 | [V6.5.6, 2026-06-22](https://reports.exodus-privacy.eu.org/fr/reports/752793/) |
-| 51 | Android Auto | Google | VEHICLE | **D** | 45 | 1 : Google Analytics | 14 | [17.9.664044-release, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/793146/) |
-| 52 | EasyShare | vivo | Utilitaire | **D** | 45 | 1 : Google Firebase Analytics | 20 | [7.1.1.7_ex_gp, 2026-05-26](https://reports.exodus-privacy.eu.org/fr/reports/744029/) |
-| 53 | Google | Google | Navigateur | **D** | 45 | 1 : Google Firebase Analytics | 25 | [17.72.17.sa.arm64, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797580/) |
-| 54 | Google Photos | Google | Photo, montage | **D** | 45 | 1 : Google Firebase Analytics | 10 | [8.0.0.1011730683, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797512/) |
-| 55 | Localiser (Find Hub) | Google | Sécurité | **D** | 45 | 1 : Google Analytics | 6 | [3.1.787-06, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795912/) |
-| 56 | Samsung Health | Samsung | FITNESS | **D** | 45 | 1 : OpenTelemetry (OpenCensus, OpenTracing) | 13 | [7.1.0.053, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794520/) |
-| 57 | YouTube | Google | Vidéo, musique | **D** | 45 | 1 : Google Firebase Analytics | 11 | [21.44.534, 2026-11-08](https://reports.exodus-privacy.eu.org/fr/reports/798068/) |
-| 58 | Huawei Backup | Huawei | Utilitaire | **D** | 38 | 1 : Huawei Mobile Services (HMS) Core | 13 | [10.1.1.570, 2021-09-20](https://reports.exodus-privacy.eu.org/fr/reports/201395/) (ancien) |
-| 59 | Phone Clone | Huawei | Utilitaire | **D** | 38 | 1 : Huawei Mobile Services (HMS) Core | 17 | [11.0.0.300, 2021-09-20](https://reports.exodus-privacy.eu.org/fr/reports/201394/) (ancien) |
-| 60 | Google Go | Google | Navigateur | **D** | 33 | 2 : Google AdMob, Google Firebase Analytics | 14 | [3.142.952204578.release, 2026-08-14](https://reports.exodus-privacy.eu.org/fr/reports/768985/) |
-| 61 | Samsung Members | Samsung | Utilitaire | **D** | 30 | 3 : Adobe Experience Cloud, Google Analytics, Google Tag Manager | 11 | [2.4.91.13, 2022-04-04](https://reports.exodus-privacy.eu.org/fr/reports/246367/) (ancien) |
-| 62 | Mi Video | Xiaomi | Vidéo, musique | **E** | 29 | 23 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+20) | 5 | [2026101200(MiVideo-GP), 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795429/) |
-| 63 | Gestionnaire de fichiers (Xiaomi) | Xiaomi | Utilitaire | **E** | 28 | 5 : Facebook Ads, Google AdMob, IAB Open Measurement (+2) | 6 | [V1-210601, 2024-06-21](https://reports.exodus-privacy.eu.org/fr/reports/461946/) (ancien) |
-| 64 | Services Google Play | Google | Utilitaire | **E** | 23 | 4 : Google AdMob, Google Analytics, Google Firebase Analytics (+1) | 31 | [26.43.30 (260400-1006944126), 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797379/) |
-| 65 | Mi Music | Xiaomi | Vidéo, musique | **E** | 19 | 27 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+24) | 6 | [9.42.01.100920i, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793857/) |
-| 66 | Phone Master | Transsion | Utilitaire | **E** | 19 | 4 : Facebook Ads, Google AdMob, Google Firebase Analytics (+1) | 13 | [5.8.1.00001, 2023-12-25](https://reports.exodus-privacy.eu.org/fr/reports/397782/) (ancien) |
-| 67 | HeyTap Pictorial | Oppo | Utilitaire | **E** | 16 | 8 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+5) | 5 | [13.3.1_expp, 2026-01-07](https://reports.exodus-privacy.eu.org/fr/reports/693758/) |
+| 40 | Gmail | Google | E-mail | **C** | 50 | 0 | 12 | [2026.10.26.1012468012.Release, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797475/) |
+| 41 | Carlcare | Transsion | Utilitaire | **D** | 46 | 2 : Google Firebase Analytics, Google CrashLytics | 6 | [V6.5.6, 2026-06-22](https://reports.exodus-privacy.eu.org/fr/reports/752793/) |
+| 42 | Carrier Services | Google | Messagerie | **D** | 46 | 0 | 5 | [carrierservices.android_20250826_00_RC00.phone, 2025-09-29](https://reports.exodus-privacy.eu.org/fr/reports/655730/) (ancien) |
+| 43 | Contacts (Google) | Google | Messagerie | **D** | 45 | 0 | 5 | [4.90.16.998876676, 2026-10-20](https://reports.exodus-privacy.eu.org/fr/reports/791649/) |
+| 44 | Android System Intelligence | Google | Utilitaire | **D** | 40 | 0 | 14 | [V.41.playstore.pixel9.843410720, 2026-01-29](https://reports.exodus-privacy.eu.org/fr/reports/701813/) |
+| 45 | Bien-être numérique | Google | Utilitaire | **D** | 40 | 0 | 7 | [1.49.1016940727 (886727), 2026-11-09](https://reports.exodus-privacy.eu.org/fr/reports/798173/) |
+| 46 | Galaxy Wearable | Samsung | WEARABLE_COMPANION | **D** | 40 | 0 | 20 | [2.2.72.26092361, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794518/) |
+| 47 | Migrer vers iOS | Apple | Utilitaire | **D** | 40 | 0 | 11 | [4.0.5, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/792986/) |
+| 48 | Smart Switch | Samsung | Utilitaire | **D** | 40 | 0 | 21 | [3.7.74.7, 2026-11-03](https://reports.exodus-privacy.eu.org/fr/reports/796968/) |
+| 49 | SmartThings | Samsung | Utilitaire | **D** | 40 | 0 | 20 | [1.8.52.23, 2026-10-18](https://reports.exodus-privacy.eu.org/fr/reports/790981/) |
+| 50 | Téléphone de Google | Google | Messagerie | **D** | 40 | 0 | 12 | [244.0.1001930441-pixel, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795965/) |
+| 51 | Google Photos | Google | Photo, montage | **D** | 39 | 1 : Google Firebase Analytics | 10 | [8.0.0.1011730683, 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797512/) |
+| 52 | Android Auto | Google | VEHICLE | **D** | 35 | 1 : Google Analytics | 14 | [17.9.664044-release, 2026-10-23](https://reports.exodus-privacy.eu.org/fr/reports/793146/) |
+| 53 | EasyShare | vivo | Utilitaire | **D** | 35 | 1 : Google Firebase Analytics | 20 | [7.1.1.7_ex_gp, 2026-05-26](https://reports.exodus-privacy.eu.org/fr/reports/744029/) |
+| 54 | Google | Google | Navigateur | **D** | 35 | 1 : Google Firebase Analytics | 25 | [17.72.17.sa.arm64, 2026-11-05](https://reports.exodus-privacy.eu.org/fr/reports/797580/) |
+| 55 | Localiser (Find Hub) | Google | Sécurité | **D** | 35 | 1 : Google Analytics | 6 | [3.1.787-06, 2026-10-30](https://reports.exodus-privacy.eu.org/fr/reports/795912/) |
+| 56 | Samsung Health | Samsung | FITNESS | **D** | 35 | 1 : OpenTelemetry (OpenCensus, OpenTracing) | 13 | [7.1.0.053, 2026-10-26](https://reports.exodus-privacy.eu.org/fr/reports/794520/) |
+| 57 | YouTube | Google | Vidéo, musique | **D** | 35 | 1 : Google Firebase Analytics | 11 | [21.44.534, 2026-11-08](https://reports.exodus-privacy.eu.org/fr/reports/798068/) |
+| 58 | Mi Video | Xiaomi | Vidéo, musique | **E** | 29 | 23 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+20) | 5 | [2026101200(MiVideo-GP), 2026-10-28](https://reports.exodus-privacy.eu.org/fr/reports/795429/) |
+| 59 | Gestionnaire de fichiers (Xiaomi) | Xiaomi | Utilitaire | **E** | 28 | 5 : Facebook Ads, Google AdMob, IAB Open Measurement (+2) | 6 | [V1-210601, 2024-06-21](https://reports.exodus-privacy.eu.org/fr/reports/461946/) (ancien) |
+| 60 | Huawei Backup | Huawei | Utilitaire | **E** | 28 | 1 : Huawei Mobile Services (HMS) Core | 13 | [10.1.1.570, 2021-09-20](https://reports.exodus-privacy.eu.org/fr/reports/201395/) (ancien) |
+| 61 | Phone Clone | Huawei | Utilitaire | **E** | 28 | 1 : Huawei Mobile Services (HMS) Core | 17 | [11.0.0.300, 2021-09-20](https://reports.exodus-privacy.eu.org/fr/reports/201394/) (ancien) |
+| 62 | Google Go | Google | Navigateur | **E** | 23 | 2 : Google AdMob, Google Firebase Analytics | 14 | [3.142.952204578.release, 2026-08-14](https://reports.exodus-privacy.eu.org/fr/reports/768985/) |
+| 63 | Samsung Members | Samsung | Utilitaire | **E** | 20 | 3 : Adobe Experience Cloud, Google Analytics, Google Tag Manager | 11 | [2.4.91.13, 2022-04-04](https://reports.exodus-privacy.eu.org/fr/reports/246367/) (ancien) |
+| 64 | Mi Music | Xiaomi | Vidéo, musique | **E** | 19 | 27 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+24) | 6 | [9.42.01.100920i, 2026-10-25](https://reports.exodus-privacy.eu.org/fr/reports/793857/) |
+| 65 | HeyTap Pictorial | Oppo | Utilitaire | **E** | 16 | 8 : AppLovin (MAX and SparkLabs), Facebook Ads, Google AdMob (+5) | 5 | [13.3.1_expp, 2026-01-07](https://reports.exodus-privacy.eu.org/fr/reports/693758/) |
+| 66 | Services Google Play | Google | Utilitaire | **E** | 13 | 4 : Google AdMob, Google Analytics, Google Firebase Analytics (+1) | 31 | [26.43.30 (260400-1006944126), 2026-11-04](https://reports.exodus-privacy.eu.org/fr/reports/797379/) |
+| 67 | Phone Master | Transsion | Utilitaire | **E** | 9 | 4 : Facebook Ads, Google AdMob, Google Firebase Analytics (+1) | 13 | [5.8.1.00001, 2023-12-25](https://reports.exodus-privacy.eu.org/fr/reports/397782/) (ancien) |
 | 68 | App Vault | Xiaomi | Utilitaire | **E** | 0 | 7 : Google AdMob, IAB Open Measurement, Pangle (+4) | 12 | [13.67.2, 2026-05-06](https://reports.exodus-privacy.eu.org/fr/reports/736859/) |
 | 69 | Mi Browser | Xiaomi | Navigateur | **E** | 0 | 21 : AdColony, Amazon Advertisement, AppLovin (MAX and SparkLabs) (+18) | 13 | [14.65.0-gn, 2026-10-24](https://reports.exodus-privacy.eu.org/fr/reports/793447/) |
 | 70 | Phoenix Browser | Transsion | Navigateur | **E** | 0 | 8 : Facebook Ads, Google AdMob, Facebook Login (+5) | 14 | [22.5.1.6785, 2026-10-22](https://reports.exodus-privacy.eu.org/fr/reports/792367/) |

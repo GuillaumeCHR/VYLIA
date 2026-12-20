@@ -21,48 +21,74 @@ class TrackerMatcher(signatures: List<TrackerSignature>) {
     private val trackers: List<Tracker> = signatures.map { it.tracker }
     private val trackerIndexById: Map<Int, Int> = trackers.withIndex().associate { (index, tracker) -> tracker.id to index }
 
-    // Automate : transitions par nœud, lien d'échec, traqueurs reconnus en arrivant sur le nœud.
-    private val transitions = mutableListOf(HashMap<Char, Int>())
-    private val failure: IntArray
-    private val outputs: Array<IntArray>
+    // Automate complet sur les octets UTF-8 : une lecture de tableau par octet, sans parcourir de lien d'échec.
+    // Le scan lit des millions de noms : une table de hachage par nœud y coûtait un cinquième du processeur.
+    /** Symbole de chaque octet ; 0 pour ceux qu'aucune signature n'emploie. */
+    private val symbols = IntArray(256)
+    private val symbolCount: Int
+    /** Nœud suivant, à l'indice `nœud * symbolCount + symbole`. */
+    private val next: IntArray
+    /** Traqueurs reconnus en arrivant sur un nœud, `null` pour la plupart. */
+    private val outputs: Array<IntArray?>
     private val regexAlternatives = mutableListOf<Pair<Regex, Int>>()
 
     init {
-        val nodeOutputs = mutableListOf(mutableSetOf<Int>())
+        val literals = mutableListOf<Pair<ByteArray, Int>>()
         signatures.forEachIndexed { trackerIndex, signature ->
             for (alternative in splitTopLevel(signature.codeSignature.pattern)) {
-                if (alternative.isEmpty()) continue
-                if (alternative.any { it in REGEX_METACHARACTERS }) {
-                    regexAlternatives.add(Regex(alternative) to trackerIndex)
-                    continue
+                when {
+                    alternative.isEmpty() -> Unit
+                    alternative.any { it in REGEX_METACHARACTERS } -> regexAlternatives.add(Regex(alternative) to trackerIndex)
+                    else -> literals.add(alternative.encodeToByteArray() to trackerIndex)
                 }
-                var node = 0
-                for (char in alternative) {
-                    node = transitions[node].getOrPut(char) {
-                        transitions.add(HashMap())
-                        nodeOutputs.add(mutableSetOf())
-                        transitions.lastIndex
-                    }
-                }
-                nodeOutputs[node].add(trackerIndex)
             }
         }
 
-        // Liens d'échec en largeur ; chaque nœud hérite des sorties de son lien d'échec.
-        failure = IntArray(transitions.size)
+        var lastSymbol = 0
+        for ((literal, _) in literals) for (byte in literal) {
+            if (symbols[byte.toInt() and 0xFF] == 0) symbols[byte.toInt() and 0xFF] = ++lastSymbol
+        }
+        symbolCount = lastSymbol + 1
+        // Classes internes : `Foo$Bar` → `Foo.Bar`, comme le `.` des regex Exodus les accepte.
+        symbols['$'.code] = symbols['.'.code]
+
+        // Arbre des signatures. 0 = pas d'enfant : la racine n'est l'enfant de personne.
+        val table = IntArray((literals.sumOf { it.first.size } + 1) * symbolCount)
+        val nodeOutputs = mutableListOf(mutableSetOf<Int>())
+        for ((literal, trackerIndex) in literals) {
+            var node = 0
+            for (byte in literal) {
+                val edge = node * symbolCount + symbols[byte.toInt() and 0xFF]
+                if (table[edge] == 0) {
+                    table[edge] = nodeOutputs.size
+                    nodeOutputs.add(mutableSetOf())
+                }
+                node = table[edge]
+            }
+            nodeOutputs[node].add(trackerIndex)
+        }
+
+        // En largeur : chaque nœud hérite des sorties de son lien d'échec, et de ses transitions là où il n'a pas d'enfant.
+        val failure = IntArray(nodeOutputs.size)
         val queue = ArrayDeque<Int>()
-        transitions[0].values.forEach(queue::addLast)
+        for (symbol in 0 until symbolCount) if (table[symbol] != 0) queue.addLast(table[symbol])
         while (queue.isNotEmpty()) {
             val node = queue.removeFirst()
-            for ((char, child) in transitions[node]) {
-                var fallback = failure[node]
-                while (fallback != 0 && char !in transitions[fallback]) fallback = failure[fallback]
-                failure[child] = transitions[fallback][char]?.takeIf { it != child } ?: 0
-                nodeOutputs[child].addAll(nodeOutputs[failure[child]])
-                queue.addLast(child)
+            for (symbol in 0 until symbolCount) {
+                val edge = node * symbolCount + symbol
+                val fallback = table[failure[node] * symbolCount + symbol]
+                val child = table[edge]
+                if (child == 0) {
+                    table[edge] = fallback
+                } else {
+                    failure[child] = fallback
+                    nodeOutputs[child].addAll(nodeOutputs[fallback])
+                    queue.addLast(child)
+                }
             }
         }
-        outputs = Array(nodeOutputs.size) { nodeOutputs[it].toIntArray() }
+        next = table.copyOf(nodeOutputs.size * symbolCount)
+        outputs = Array(nodeOutputs.size) { node -> nodeOutputs[node].takeIf { it.isNotEmpty() }?.toIntArray() }
     }
 
     /**
@@ -81,15 +107,19 @@ class TrackerMatcher(signatures: List<TrackerSignature>) {
     inner class Scan {
         private val found = BooleanArray(trackers.size)
 
-        fun accept(className: String) {
-            // Classes internes : `Foo$Bar` → `Foo.Bar`, comme le `.` des regex Exodus les accepte.
+        fun accept(className: String) = className.encodeToByteArray().let { accept(it, it.size) }
+
+        /** Nom de classe en UTF-8, dans les [length] premiers octets de [name] (tampon réutilisable par l'appelant). */
+        fun accept(name: ByteArray, length: Int) {
             var node = 0
-            for (raw in className) {
-                val char = if (raw == '$') '.' else raw
-                while (node != 0 && char !in transitions[node]) node = failure[node]
-                node = transitions[node][char] ?: 0
-                for (trackerIndex in outputs[node]) found[trackerIndex] = true
+            for (i in 0 until length) {
+                node = next[node * symbolCount + symbols[name[i].toInt() and 0xFF]]
+                outputs[node]?.let { for (trackerIndex in it) found[trackerIndex] = true }
             }
+            if (regexAlternatives.isNotEmpty()) acceptRegex(name.decodeToString(0, length))
+        }
+
+        private fun acceptRegex(className: String) {
             for ((regex, trackerIndex) in regexAlternatives) {
                 if (!found[trackerIndex] && regex.containsMatchIn(className)) found[trackerIndex] = true
             }

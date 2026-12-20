@@ -27,10 +27,15 @@ object DexClassNameReader {
     private const val CLASS_DEF_ITEM_SIZE = 32
 
     /** Noms de classes au format Java (`com.foo.Bar`). */
-    fun readClassNames(dex: ByteArray): List<String> = buildList { forEachClassName(ByteBuffer.wrap(dex)) { add(it) } }
+    fun readClassNames(dex: ByteArray): List<String> = buildList {
+        forEachClassName(ByteBuffer.wrap(dex)) { name, length -> add(name.decodeToString(0, length)) }
+    }
 
-    /** Parcourt les classes définies sans les accumuler. Lève [IllegalArgumentException] si le DEX est invalide. */
-    fun forEachClassName(dex: ByteBuffer, action: (String) -> Unit) {
+    /**
+     * Parcourt les classes définies sans les accumuler : [action] reçoit un tampon UTF-8, réécrit à chaque classe, et la
+     * longueur du nom. Lève [IllegalArgumentException] si le DEX est invalide.
+     */
+    fun forEachClassName(dex: ByteBuffer, action: (name: ByteArray, length: Int) -> Unit) {
         val buffer = dex.duplicate().order(ByteOrder.LITTLE_ENDIAN)
         require(isDex(buffer)) { "Fichier DEX invalide" }
         val stringIdsSize = buffer.getInt(STRING_IDS_SIZE)
@@ -43,12 +48,13 @@ object DexClassNameReader {
         requireSection(buffer, typeIdsOff, typeIdsSize, 4)
         requireSection(buffer, classDefsOff, classDefsSize, CLASS_DEF_ITEM_SIZE)
 
+        val name = NameBuffer()
         repeat(classDefsSize) { index ->
             val typeIdx = buffer.getInt(classDefsOff + index * CLASS_DEF_ITEM_SIZE)
             require(typeIdx in 0 until typeIdsSize) { "type_idx hors bornes" }
             val stringIdx = buffer.getInt(typeIdsOff + typeIdx * 4)
             require(stringIdx in 0 until stringIdsSize) { "string_idx hors bornes" }
-            action(descriptorToClassName(readMutf8(buffer, buffer.getInt(stringIdsOff + stringIdx * 4))))
+            name.read(buffer, buffer.getInt(stringIdsOff + stringIdx * 4), action)
         }
     }
 
@@ -62,19 +68,28 @@ object DexClassNameReader {
         }
     }
 
-    /** `string_data_item` : longueur ULEB128 (en unités UTF-16, ignorée) puis octets MUTF-8 terminés par 0. */
-    private fun readMutf8(dex: ByteBuffer, offset: Int): String {
-        var position = offset
-        while (dex.get(position).toInt() and 0x80 != 0) position++
-        position++
-        val start = position
-        while (dex.get(position) != 0.toByte()) position++
-        val bytes = ByteArray(position - start)
-        for (i in bytes.indices) bytes[i] = dex.get(start + i)
-        // Le MUTF-8 ne diffère de l'UTF-8 que pour U+0000 et les caractères hors BMP, absents des noms de paquets.
-        return String(bytes, Charsets.UTF_8)
-    }
+    /**
+     * `string_data_item` : longueur ULEB128 (en unités UTF-16, ignorée) puis octets MUTF-8 terminés par 0.
+     * Le MUTF-8 ne diffère de l'UTF-8 que pour U+0000 et les caractères hors BMP, absents des noms de paquets.
+     */
+    private class NameBuffer {
+        private var bytes = ByteArray(256)
 
-    private fun descriptorToClassName(descriptor: String): String =
-        descriptor.removePrefix("L").removeSuffix(";").replace('/', '.')
+        /** Lit le descripteur `Lcom/foo/Bar;` placé à [offset] et transmet `com.foo.Bar`. */
+        inline fun read(dex: ByteBuffer, offset: Int, action: (ByteArray, Int) -> Unit) {
+            var position = offset
+            while (dex.get(position) < 0) position++
+            position++
+            if (dex.get(position) == 'L'.code.toByte()) position++
+            var length = 0
+            while (true) {
+                val byte = dex.get(position++)
+                if (byte == 0.toByte()) break
+                if (length == bytes.size) bytes = bytes.copyOf(length * 2)
+                bytes[length++] = if (byte == '/'.code.toByte()) '.'.code.toByte() else byte
+            }
+            if (length > 0 && bytes[length - 1] == ';'.code.toByte()) length--
+            action(bytes, length)
+        }
+    }
 }

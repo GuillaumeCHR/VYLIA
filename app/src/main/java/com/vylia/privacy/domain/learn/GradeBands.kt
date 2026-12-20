@@ -9,7 +9,7 @@ import kotlin.math.floor
  * Tranche de score d'une note, avec ce que la formule impose pour y tomber.
  *
  * Les pénalités étant plafonnées, descendre sous un score donné exige un minimum de chaque source :
- * par exemple, les permissions seules (plafond 50) ne peuvent pas faire passer une app sous 50.
+ * par exemple, les permissions seules (plafond 60) ne peuvent pas faire passer une app sous 40.
  */
 data class GradeBand(
     val grade: String,

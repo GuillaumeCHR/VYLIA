@@ -18,7 +18,7 @@ class LighterVariantsTest {
     private val scorer = PrivacyScorer(TestFixtures.rules)
     private val embedded = LighterVariants.parse(File("src/main/assets/lighter_variants.json").readText())
 
-    private fun app(pkg: String, trackers: Int): AuditedApp = scorer.scoreApp(
+    private fun app(pkg: String, trackers: Int, permissions: Set<String> = emptySet()): AuditedApp = scorer.scoreApp(
         InstalledApp(
             label = pkg.substringAfterLast('.'),
             packageName = pkg,
@@ -35,8 +35,8 @@ class LighterVariantsTest {
             lastUpdateTime = 0L,
             targetSdk = 35,
             appInfoCategory = "SOCIAL",
-            declaredPermissions = emptySet(),
-            grantedPermissions = emptySet(),
+            declaredPermissions = permissions,
+            grantedPermissions = permissions,
             requestedPermissions = emptyList(),
             permissions = emptyList(),
         ),
@@ -58,7 +58,12 @@ class LighterVariantsTest {
 
     @Test
     fun `proposee pour l app d origine mal notee, la plus mal notee d abord`() {
-        val facebook = app("com.facebook.katana", trackers = 8)
+        // Les traqueurs seuls s'arrêtent à 60 points, soit 40 : la note de Facebook Lite. Les permissions font la différence.
+        val facebook = app(
+            "com.facebook.katana",
+            trackers = 8,
+            permissions = setOf("ACCESS_FINE_LOCATION", "READ_CONTACTS"),
+        )
         val tiktok = app("com.ss.android.ugc.trill", trackers = 3)
         val suggestions = embedded.suggestions(listOf(tiktok, facebook, app("org.example.other", 5)))
         assertEquals(listOf("com.facebook.katana", "com.ss.android.ugc.trill"), suggestions.map { it.app.app.packageName })
@@ -69,7 +74,7 @@ class LighterVariantsTest {
     fun `pas proposee si deja installee ou si l app est deja mieux notee`() {
         val facebook = app("com.facebook.katana", trackers = 8)
         assertTrue(embedded.suggestions(listOf(facebook, app("com.facebook.lite", 0))).isEmpty())
-        // Sans traqueur ni permission, l'app d'origine vaut 100 : mieux que Facebook Lite (50).
+        // Sans traqueur ni permission, l'app d'origine vaut 100 : mieux que Facebook Lite (40).
         assertTrue(embedded.suggestions(listOf(app("com.facebook.katana", trackers = 0))).isEmpty())
     }
 

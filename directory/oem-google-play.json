@@ -3,7 +3,7 @@
     "license": "ODbL-1.0",
     "attribution": "Contient des informations d'Exodus Privacy (https://exodus-privacy.eu.org), disponibles sous Open Database License (ODbL 1.0).",
     "generated": "2026-11-09",
-    "rules_version": "3.0 · d1404230",
+    "rules_version": "3.0 · cddbb855",
     "apps": [
         {
             "package": "com.android.chrome",
@@ -247,10 +247,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -404,10 +404,10 @@
             "category": "SECURITY_AUTH",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -1429,10 +1429,10 @@
             "category": "PHOTO_VIDEO",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 39,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 55.8,
                 "trackers": 5
             },
             "permissions": [
@@ -1551,12 +1551,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "PERM_DORMANT",
                     "label": "Sait se faire oublier",
                     "icon": "ic_badge_moon",
@@ -1578,10 +1572,10 @@
             "category": "BROWSER",
             "countries": [],
             "status": "SCORED",
-            "score": 33,
-            "grade": "D",
+            "score": 23,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 17
             },
             "permissions": [
@@ -2099,10 +2093,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 59.8,
                 "trackers": 0
             },
             "permissions": [
@@ -2167,12 +2161,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -2348,10 +2336,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -2617,10 +2605,10 @@
             "category": "MESSAGING",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 45,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 55.4,
                 "trackers": 0
             },
             "permissions": [
@@ -2691,12 +2679,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -2807,10 +2789,10 @@
             "category": "MESSAGING",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -2986,7 +2968,7 @@
             "score": 50,
             "grade": "C",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 50.4,
                 "trackers": 0
             },
             "permissions": [
@@ -3096,12 +3078,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "TRK_ORGANIC",
                     "label": "Bio",
                     "icon": "ic_badge_leaf",
@@ -3135,10 +3111,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 23,
+            "score": 13,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 27
             },
             "permissions": [
@@ -3452,10 +3428,10 @@
             "category": "BROWSER",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -3685,10 +3661,10 @@
             "category": "MESSAGING",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 46,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 54.4,
                 "trackers": 0
             },
             "permissions": [
@@ -3765,12 +3741,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -4078,10 +4048,10 @@
             "category": "VEHICLE",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -4445,10 +4415,10 @@
             "category": "MEDIA_PLAYER",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -4847,10 +4817,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
-            "grade": "D",
+            "score": 28,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 12
             },
             "permissions": [
@@ -5022,10 +4992,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
-            "grade": "D",
+            "score": 28,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 12
             },
             "permissions": [
@@ -5648,7 +5618,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 50
             },
             "permissions": [
@@ -6699,10 +6669,10 @@
             "category": "WEARABLE_COMPANION",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -6926,10 +6896,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -7138,10 +7108,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 30,
-            "grade": "D",
+            "score": 20,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 20
             },
             "permissions": [
@@ -7562,10 +7532,10 @@
             "category": "FITNESS",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -7848,10 +7818,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -8219,7 +8189,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 57.8,
                 "trackers": 52
             },
             "permissions": [
@@ -8388,12 +8358,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "TRK_SANDWICH",
                     "label": "Homme-sandwich",
                     "icon": "ic_badge_megaphone",
@@ -8421,10 +8385,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 19,
+            "score": 9,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 31
             },
             "permissions": [
@@ -8582,10 +8546,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -8859,7 +8823,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [

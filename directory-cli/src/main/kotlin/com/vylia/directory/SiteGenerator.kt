@@ -163,7 +163,7 @@ $rows
 <p>Chaque semaine, l'annuaire lit le dernier rapport d'<a href="https://reports.exodus-privacy.eu.org/">Exodus Privacy</a>
 de chaque app : les permissions qu'elle déclare et les traqueurs trouvés dans son code. Il les note avec le moteur et la
 grille de l'app VYLIA (règles ${esc(directory.rulesVersion)}), les mêmes que sur votre téléphone : on part de 100, on retire
-les permissions (50 points au plus) et les traqueurs (60 points au plus). Une permission est jugée selon la catégorie
+les permissions (60 points au plus) et les traqueurs (60 points au plus). Une permission est jugée selon la catégorie
 de l'app : le GPS ne coûte rien à une app de navigation, il coûte cher à un jeu.</p>
 <h2>Une note d'exposition maximale</h2>
 <p>Hors du téléphone, on ne sait pas ce que vous avez accordé. L'annuaire considère donc que <strong>toutes les

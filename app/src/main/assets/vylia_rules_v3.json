@@ -3,7 +3,7 @@
   "last_update": "2026-11-21",
   "scoring": {
     "base": 100,
-    "permission_cap": 50,
+    "permission_cap": 60,
     "tracker_cap": 60,
     "context_multipliers": {
       "allowed": 0.0,

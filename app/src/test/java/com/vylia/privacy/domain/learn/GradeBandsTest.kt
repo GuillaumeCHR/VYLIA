@@ -15,20 +15,18 @@ class GradeBandsTest {
     }
 
     @Test
-    fun `au-dessus de 50 aucune exigence, les permissions seules peuvent y mener`() {
-        listOf("A", "B", "C").forEach {
+    fun `au-dessus de 30 aucune exigence, une seule source peut y mener`() {
+        // D : pénalité > 50,5, sous le plafond de 60 des permissions comme des traqueurs.
+        listOf("A", "B", "C", "D").forEach {
             assertEquals(it, null, bands.getValue(it).permissionPenaltyAbove)
             assertEquals(it, null, bands.getValue(it).trackerPenaltyAbove)
         }
     }
 
     @Test
-    fun `sous 50 les traqueurs pesent forcement, sous 30 les deux se cumulent`() {
-        // D : pénalité > 50,5 avec des permissions plafonnées à 50 → au moins un point de traqueurs.
-        assertEquals(null, bands.getValue("D").permissionPenaltyAbove)
-        assertEquals(0, bands.getValue("D").trackerPenaltyAbove)
-        // E : pénalité > 70,5 → permissions > 10,5 (traqueurs plafonnés à 60) et traqueurs > 20,5.
+    fun `sous 30 les deux se cumulent, a parts egales`() {
+        // E : pénalité > 70,5 → plus de 10,5 de chaque source, l'autre étant plafonnée à 60.
         assertEquals(10, bands.getValue("E").permissionPenaltyAbove)
-        assertEquals(20, bands.getValue("E").trackerPenaltyAbove)
+        assertEquals(10, bands.getValue("E").trackerPenaltyAbove)
     }
 }

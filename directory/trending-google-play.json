@@ -3,7 +3,7 @@
     "license": "ODbL-1.0",
     "attribution": "Contient des informations d'Exodus Privacy (https://exodus-privacy.eu.org), disponibles sous Open Database License (ODbL 1.0).",
     "generated": "2026-11-09",
-    "rules_version": "3.0 · d1404230",
+    "rules_version": "3.0 · cddbb855",
     "apps": [
         {
             "package": "ai.x.grok",
@@ -1378,10 +1378,10 @@
             "category": "TRAVEL_LEISURE",
             "countries": [],
             "status": "SCORED",
-            "score": 10,
+            "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 40
             },
             "permissions": [
@@ -2904,10 +2904,10 @@
             "category": "TRANSPORT",
             "countries": [],
             "status": "SCORED",
-            "score": 23,
+            "score": 13,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 27
             },
             "permissions": [
@@ -3164,7 +3164,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [
@@ -4638,10 +4638,10 @@
             "category": "FINANCE_ACCOUNTS",
             "countries": [],
             "status": "SCORED",
-            "score": 35,
+            "score": 31,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 54.2,
                 "trackers": 15
             },
             "permissions": [
@@ -4777,12 +4777,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -5172,10 +5166,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 6,
+            "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 44
             },
             "permissions": [
@@ -6309,10 +6303,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 43,
+            "score": 33,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 7
             },
             "permissions": [
@@ -6465,10 +6459,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 23,
+            "score": 19,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 53.8,
                 "trackers": 27
             },
             "permissions": [
@@ -6574,12 +6568,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -7037,7 +7025,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [
@@ -7468,10 +7456,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 17,
+            "score": 13,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 54.2,
                 "trackers": 33
             },
             "permissions": [
@@ -7611,12 +7599,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -8024,10 +8006,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 8,
+            "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 57.8,
                 "trackers": 42
             },
             "permissions": [
@@ -8140,12 +8122,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "TRK_SANDWICH",
                     "label": "Homme-sandwich",
                     "icon": "ic_badge_megaphone",
@@ -8182,7 +8158,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 52.8,
                 "trackers": 60
             },
             "permissions": [
@@ -8376,12 +8352,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -9792,7 +9762,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [
@@ -10926,10 +10896,10 @@
             "category": "AI_ASSISTANT",
             "countries": [],
             "status": "SCORED",
-            "score": 45,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 5
             },
             "permissions": [
@@ -13571,10 +13541,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 24,
+            "score": 14,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 26
             },
             "permissions": [
@@ -14108,10 +14078,10 @@
             "category": "FINANCE_ACCOUNTS",
             "countries": [],
             "status": "SCORED",
-            "score": 23,
+            "score": 13,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 27
             },
             "permissions": [
@@ -15177,10 +15147,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
+            "score": 35,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 53.4,
                 "trackers": 12
             },
             "permissions": [
@@ -15278,12 +15248,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -15517,7 +15481,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 52.4,
                 "trackers": 60
             },
             "permissions": [
@@ -15916,12 +15880,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "TRK_AD_NETWORK",
                     "label": "Régie publicitaire",
                     "icon": "ic_badge_tower",
@@ -15961,10 +15919,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 1,
+            "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 57.2,
                 "trackers": 49
             },
             "permissions": [
@@ -16099,12 +16057,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -20695,10 +20647,10 @@
             "category": "FINANCE_ACCOUNTS",
             "countries": [],
             "status": "SCORED",
-            "score": 15,
+            "score": 5,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 35
             },
             "permissions": [
@@ -21308,10 +21260,10 @@
             "category": "TRAVEL_LEISURE",
             "countries": [],
             "status": "SCORED",
-            "score": 31,
-            "grade": "D",
+            "score": 29,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 52.0,
                 "trackers": 19
             },
             "permissions": [
@@ -21436,12 +21388,6 @@
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
                     "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
                 }
             ],
             "target_sdk_known": false,
@@ -21456,27 +21402,21 @@
         {
             "package": "com.poleemploi.poleemploietmoi",
             "name": "Mon Espace France Travail",
-            "category": "PRODUCTIVITY_CLOUD",
+            "category": "PUBLIC_SERVICES",
             "countries": [],
             "status": "SCORED",
-            "score": 75,
+            "score": 81,
             "grade": "B",
             "penalties": {
-                "permissions": 13.4,
+                "permissions": 6.8,
                 "trackers": 12
             },
             "permissions": [
                 {
                     "name": "ACCESS_FINE_LOCATION",
-                    "context": "UNEXPECTED",
-                    "penalty": 8.0,
-                    "counted": 8.0
-                },
-                {
-                    "name": "WRITE_CALENDAR",
-                    "context": "UNEXPECTED",
-                    "penalty": 3.0,
-                    "counted": 3.0
+                    "context": "TOLERATED",
+                    "penalty": 3.2,
+                    "counted": 3.2
                 },
                 {
                     "name": "READ_CALENDAR",
@@ -21485,9 +21425,15 @@
                     "counted": 2.4
                 },
                 {
+                    "name": "WRITE_CALENDAR",
+                    "context": "TOLERATED",
+                    "penalty": 1.2,
+                    "counted": 1.2
+                },
+                {
                     "name": "ACCESS_COARSE_LOCATION",
-                    "context": "UNEXPECTED",
-                    "penalty": 3.0,
+                    "context": "TOLERATED",
+                    "penalty": 1.2,
                     "counted": 0.0
                 },
                 {
@@ -21530,12 +21476,6 @@
                 }
             ],
             "badges": [
-                {
-                    "id": "PERM_NOSY",
-                    "label": "Fouineuse",
-                    "icon": "ic_badge_nosy",
-                    "polarity": "negative"
-                },
                 {
                     "id": "PERM_DORMANT",
                     "label": "Sait se faire oublier",
@@ -22626,10 +22566,10 @@
             "category": "FINANCE_ACCOUNTS",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
+            "score": 32,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 56.2,
                 "trackers": 12
             },
             "permissions": [
@@ -22761,12 +22701,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -22955,10 +22889,10 @@
             "category": "DEFAULT",
             "countries": [],
             "status": "SCORED",
-            "score": 43,
+            "score": 33,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 7
             },
             "permissions": [
@@ -24359,10 +24293,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 50,
-            "grade": "C",
+            "score": 40,
+            "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 0
             },
             "permissions": [
@@ -24942,10 +24876,10 @@
             "category": "FINANCE_ACCOUNTS",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
-            "grade": "D",
+            "score": 28,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 59.6,
                 "trackers": 12
             },
             "permissions": [
@@ -25047,12 +24981,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 }
             ],
@@ -26743,7 +26671,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 59.8,
                 "trackers": 53
             },
             "permissions": [
@@ -26911,12 +26839,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -27954,7 +27876,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 55.6,
                 "trackers": 60
             },
             "permissions": [
@@ -28348,12 +28270,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -30227,7 +30143,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [
@@ -30806,10 +30722,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 38,
+            "score": 32,
             "grade": "D",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 55.8,
                 "trackers": 12
             },
             "permissions": [
@@ -30912,12 +30828,6 @@
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
                     "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
                 }
             ],
             "target_sdk_known": false,
@@ -30935,10 +30845,10 @@
             "category": "ECOMMERCE",
             "countries": [],
             "status": "SCORED",
-            "score": 12,
+            "score": 3,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 58.8,
                 "trackers": 38
             },
             "permissions": [
@@ -31079,12 +30989,6 @@
                     "id": "PERM_OUTLAW",
                     "label": "Sortie de route",
                     "icon": "ic_badge_detour",
-                    "polarity": "negative"
-                },
-                {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
                     "polarity": "negative"
                 },
                 {
@@ -32342,7 +32246,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [
@@ -35378,10 +35282,10 @@
             "category": "UTILITY",
             "countries": [],
             "status": "SCORED",
-            "score": 33,
-            "grade": "D",
+            "score": 26,
+            "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 57.2,
                 "trackers": 17
             },
             "permissions": [
@@ -35476,12 +35380,6 @@
                     "polarity": "negative"
                 },
                 {
-                    "id": "PERM_GLUTTON",
-                    "label": "Goinfre",
-                    "icon": "ic_badge_glutton",
-                    "polarity": "negative"
-                },
-                {
                     "id": "PERM_DORMANT",
                     "label": "Sait se faire oublier",
                     "icon": "ic_badge_moon",
@@ -35517,7 +35415,7 @@
             "score": 0,
             "grade": "E",
             "penalties": {
-                "permissions": 50.0,
+                "permissions": 60.0,
                 "trackers": 60
             },
             "permissions": [

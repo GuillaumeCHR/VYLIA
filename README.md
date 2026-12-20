@@ -35,7 +35,7 @@ embarquent des traqueurs. L'ensemble forme votre **surface d'exposition**. VYLIA
 dans l'ordre de la barre du bas :
 
 1. **Scanner** : un score par app, de 0 à 100, et une note de A à E. On part de 100, on retire les permissions
-   (50 points au plus) et les traqueurs (60 points au plus). Bouclier actif, le score compte ce qui sort encore du
+   (60 points au plus) et les traqueurs (60 points au plus). Bouclier actif, le score compte ce qui sort encore du
    téléphone : un traqueur bloqué ne pèse plus que pour une part de son poids (voir [plus bas](#une-grille-de-score-transparente)).
    Trois vues : par risque, par catégorie, par badge ; des cartes compactes ou détaillées ; un toucher sur l'icône
    ouvre la fiche Android de l'app. En mode Avancé, trois filtres : vos apps, les apps **préinstallées** (par niveau de

@@ -11,15 +11,14 @@ Every app you install can reach part of your life: location, contacts, microphon
 
 Understand, in simple words
 • VYLIA explains how apps work behind the screen: what a permission really gives access to, what a tracker is, how your data travels to companies you have never heard of.
-• A lexicon of the permissions and the trackers, written without jargon, for everyone, whatever your age or your knowledge of technology.
+• A lexicon of the permissions and the trackers, written without jargon.
 • Every score comes with its reasons, so you learn to judge an app by yourself.
-• Good practices are highlighted as much as abuses: the aim is to understand, not to frighten.
+• Good practices count as much as abuses.
 
 An exposure risk score for each app
 • Each installed app gets a score from 0 to 100 and a grade from A to E, based on the permissions it asks for and the trackers it embeds.
-• Permissions are judged by what the app is for: GPS costs nothing to a navigation app, but a lot to a game. 28 categories (navigation, messaging, banking, games, health…) say what each one justifies, tolerates or forbids.
+• Permissions are judged by what the app is for: GPS costs nothing to a navigation app, but a lot to a game. 29 categories (navigation, messaging, banking, games, health…) say what each one justifies, tolerates or forbids.
 • Trackers are found in each app's code, on the phone, using the public Exodus Privacy database.
-• Badges qualify good practices as much as points to watch.
 
 Stalkerware and spyware detection
 • Known stalkerware, the apps installed in secret to spy on someone, is recognised with the public database of the non-profit Echap, even under another name.
@@ -29,25 +28,26 @@ Stalkerware and spyware detection
 Reduce your exposure
 • Permissions to revoke, app by app, the lowest scores first.
 • Intrusive apps, and the apps you no longer open (with the optional usage access).
-• More respectful alternatives, by category.
+• More respectful alternatives, and the lighter version of an app when it scores better.
 • Web versions: replace an app with the website of the same service, installed by your browser.
 
 VYLIA Shield: a local anti-tracker VPN
 • The optional VYLIA Shield uses Android's VpnService to create a VPN on the phone itself. Only DNS requests go through it: requests for known tracking and spyware domains are refused, all others go on unchanged to your network's usual DNS.
 • It blocks trackers, not the ads apps display.
 • No remote server, no data sent to VYLIA, no log of the sites you visit: only a counter of blocked requests is kept.
-• You turn it on yourself, through Android's VPN consent dialog, from the app or from a quick settings tile, and you can pause or stop it at any time.
+• You turn it on yourself, through Android's VPN consent dialog, from the app or from a quick settings tile, and you can pause or stop it at any time. You can allow a blocked domain.
 • Private DNS is also covered, with a step-by-step guide.
 
 Track your progress
 • Your score over time, the history of installs, removals and permission changes, and an alert if your exposure rises.
 • Points and trophies for every intrusive app removed, and an image to share that never shows an app's name.
 • Optional automations: a notification with the score of each new app, and scheduled background scans.
+• A widget: your score and the state of the Shield.
 
 Privacy first
 • No account, no trackers, no audience measurement, no data collected.
 • Your apps are analysed on your phone and the results stay there. You can export, import or delete them at any time.
-• The Internet is only used when you ask for an update of the public databases. Nothing about your apps is sent.
+• The Internet is only used to update the public databases, when you ask or before a background scan you turned on. Nothing about your apps is sent.
 • Permissions used: the list of installed apps (needed to analyse them), usage access (optional), VPN (optional, for the Shield), notifications and start at boot (optional, for automations).
 • Free software, under the GNU GPL v3.
 

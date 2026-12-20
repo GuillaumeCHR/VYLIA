@@ -1,49 +1,33 @@
-# Annuaire public VYLIA
+# Classement public VYLIA
 
-Les notes VYLIA d'environ 100 apps populaires en Europe, calculées chaque semaine hors de l'appareil avec le même
-moteur que l'app (module `:scoring`), à partir des rapports publics d'[Exodus Privacy](https://exodus-privacy.eu.org/).
-Site : <https://guillaumechr.github.io/VYLIA/>.
+Les notes VYLIA des apps les plus téléchargées, calculées hors de l'appareil avec le même moteur que l'app (module
+`:scoring`), à partir des rapports publics d'[Exodus Privacy](https://exodus-privacy.eu.org/). Tableau :
+[`top-google-play.md`](top-google-play.md) ; page du site :
+<https://guillaumechr.github.io/vylia-site/fr/classement.html>.
 
-## Fonctionnement
+Un annuaire d'environ 100 apps, régénéré chaque semaine depuis l'API Exodus, était prévu. Il est abandonné : Exodus
+Privacy n'a pas accordé de clé d'API pour cet usage. Il n'a jamais été publié.
 
-1. `directory/apps.json` : la liste, maintenue à la main (paquet, nom, catégorie VYLIA, pays). Chaque app y figure aussi
-   dans `package_overrides` de `app/src/main/assets/vylia_rules_v3.json`, pour que l'app et l'annuaire utilisent la même
-   catégorie (`validate` le vérifie).
-2. `./gradlew :directory-cli:installDist` puis `directory-cli generate --date AAAA-MM-JJ` : pour chaque app, le dernier
-   rapport Exodus (`/api/search/{paquet}/details`) et la liste des traqueurs (`/api/trackers`), convertis en `AppScan` :
-   - **toutes les permissions déclarées sont considérées comme accordées** : note d'exposition maximale ;
-   - SDK cible inconnu (l'API ne le donne pas) : l'accès historique au stockage est compté ;
-   - motifs de sécurité non évalués (ils demandent l'APK) ;
-   - pas de rapport : « pas encore analysée ».
-3. `validate`, puis `guard --previous <semaine précédente>` : la publication est bloquée si plus de 10 % des apps notées
-   ont perdu leur note (panne de l'API, jeton expiré…). L'ancienne version reste alors en ligne.
-4. `site` : site statique dans `directory/out/site` (HTML, CSS, un petit script local ; aucune ressource externe).
+## Conventions de calcul
 
-La GitHub Action [`.github/workflows/directory.yml`](../.github/workflows/directory.yml) enchaîne ces étapes chaque lundi,
-publie sur GitHub Pages et garde chaque `directory.json` sur la branche `directory-data` (courbe des fiches).
+- **Toutes les permissions déclarées sont considérées comme accordées** : note d'exposition maximale.
+- SDK cible inconnu : l'accès historique au stockage est compté.
+- Motifs de sécurité non évalués (ils demandent l'APK).
+- Pas de rapport : « pas encore analysée ».
 
-Essai local, sans réseau : `directory-cli generate --date 2026-11-09 --offline --cache <dossier>` avec un cache de
-réponses Exodus (`<paquet>.json`, `_trackers.json`).
+## Recalculer les notes
 
-## API Exodus
+Quand la grille change, les notes se recalculent sans réseau, à rapports identiques : les permissions et les traqueurs
+de chaque app sont dans les fichiers `*-google-play.json`.
 
-- Clé obligatoire, demandée à api@exodus-privacy.eu.org en décrivant le projet. Exodus ne fournit pas de clé « for end
-  users products production usage » : l'accord pour cet annuaire doit être explicite avant la première publication.
-- Secret GitHub `EXODUS_API_TOKEN`, jamais dans le dépôt ni dans les journaux ; User-Agent `vylia-annuaire/1.0`.
-- Une requête toutes les 2 s (limite : 30 par seconde), `/api/trackers` une fois par exécution (limite : 3 par minute).
-- Seuls appels réseau de la génération.
+1. `./gradlew :directory-cli:installDist` ;
+2. remettre ces données dans un dossier de cache au format d'Exodus (`<paquet>.json`, `_trackers.json`) ;
+3. `directory-cli generate --date AAAA-MM-JJ --offline --apps <liste>.apps.json --cache <dossier> --out <liste>.json`,
+   avec la date des rapports et non celle du calcul ;
+4. `tools/directory/top_table.py` pour le tableau, `tools/directory/top_page.py` pour la page du site.
 
 ## Licence
 
-Les résultats de l'API Exodus sont sous [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (contenus sous
-DbCL 1.0). `directory.json` est une base dérivée : il est publié sous ODbL 1.0, avec attribution à Exodus Privacy, et
-téléchargeable depuis le site. Le code de l'outil et du site est sous GPL v3.
-
-## Revue trimestrielle de la liste
-
-Sources de la liste initiale (2026-11-09) : top 20 des téléchargements dans l'UE en 2025 (AppFigures, Euronews,
-9 février 2026) ; classements App Store 2025 de France (iPhonesoft), d'Allemagne (iphone-ticker.de), d'Espagne
-(teknofilo, Mobile World Live ; Similarweb T3 2025 pour Android), d'Italie (iPhoneItalia) et de Pologne (tabletowo,
-imagazine) ; Framna Mobile App Trends 2025 pour les Pays-Bas. Les classements Android complets par pays ne sont pas
-publics : une partie de la liste est une proposition (apps très répandues), à confirmer ou remplacer à chaque revue.
-Ce n'est pas un classement officiel. Paquets vérifiés sur Google Play le 2026-11-09.
+Les données d'Exodus Privacy sont sous [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (contenus sous
+DbCL 1.0). Les fichiers du classement sont des bases dérivées : ils sont publiés sous ODbL 1.0, avec attribution à
+Exodus Privacy. Le code de l'outil est sous GPL v3.

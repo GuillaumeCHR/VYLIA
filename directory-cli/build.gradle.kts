@@ -1,5 +1,5 @@
-// Outil de l'annuaire public : rapports Exodus → notes VYLIA (module :scoring) → directory.json → site statique.
-// Lancé chaque semaine par .github/workflows/directory.yml ; voir directory/README.md.
+// Outil du classement public : rapports Exodus → notes VYLIA (module :scoring) → directory.json → site statique.
+// Lancé à la main, sans réseau (--offline) ; voir directory/README.md.
 plugins {
     alias(libs.plugins.kotlin.jvm)
     alias(libs.plugins.kotlin.serialization)

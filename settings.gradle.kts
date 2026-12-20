@@ -26,5 +26,5 @@ include(":app")
 include(":shield")
 // Moteur de score, en Kotlin/JVM pur : partagé par l'app et par l'outil de l'annuaire public.
 include(":scoring")
-// Annuaire public des notes d'apps populaires : génération hebdomadaire hors de l'appareil (voir directory/).
+// Classement public des notes d'apps populaires : génération à la main, hors de l'appareil (voir directory/).
 include(":directory-cli")

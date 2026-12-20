@@ -18,7 +18,7 @@ chaque traqueur a sa fiche sans jargon : on apprend à juger une app par soi-mê
 > Version actuelle : **0.11.3**, sur [Google Play](https://play.google.com/store/apps/details?id=com.vylia.privacy)
 > ou en [APK](https://github.com/GuillaumeCHR/VYLIA/releases/latest) ·
 > site : [guillaumechr.github.io/vylia-site](https://guillaumechr.github.io/vylia-site/).
-> Identifiant : `com.vylia.privacy`. Android 8.0 (API 26) et plus. Anglais par défaut, français disponible dans
+> Identifiant : `com.vylia.privacy`. Android 8.0 (API 26) et plus, essayé sur Android 8.0 et 16 avant chaque version. Anglais par défaut, français disponible dans
 > Paramètres › Langue.
 
 ## Aperçu
@@ -51,7 +51,8 @@ dans l'ordre de la barre du bas :
      essentiel, aucun serveur connu…), la plus exposée d'abord : seules la désinstallation ou une alternative les
      retirent.
    - **Alternatives** : des apps plus respectueuses par catégorie du Play Store, avec leur note Google Play. Aucune ne
-     rend exactement le même service : c'est à vous de choisir.
+     rend exactement le même service : c'est à vous de choisir. Et quand elle est mieux notée que l'app installée, sa
+     **version allégée** (TikTok Lite, Galerie…), avec ce qu'on y perd et le lien vers son rapport Exodus.
    - **Préinstallées** (mode Avancé) : les apps livrées avec le téléphone (constructeur, Google, opérateur,
      partenaires), qu'on ne peut pas désinstaller sans root mais qu'on peut désactiver. Pour chacune, son origine et le
      risque à la désactiver (sans risque, à vos risques), d'après la liste d'Universal Android Debloater ; un lien vers
@@ -59,13 +60,14 @@ dans l'ordre de la barre du bas :
      d'une app système dit aussi si c'est une app préinstallée ou un composant d'Android à ne pas toucher.
 4. **Filtrer** : réduire l'exposition sans modifier vos apps.
    - **Filtrage DNS** : le **bouclier VYLIA**, un VPN local qui répond « introuvable » aux domaines des traqueurs, sur tout
-     l'appareil et y compris dans les apps que vous gardez (pause, compteur en direct, tuile des réglages rapides). Il
+     l'appareil et y compris dans les apps que vous gardez (pause, compteur en direct, tuile des réglages rapides, exceptions à ajouter depuis les blocages
+     récents si un domaine bloqué vous manque). Il
      bloque les traqueurs, pas les publicités qu'affichent les apps. Ou le **DNS privé** d'Android, avec un guide pas à pas (NextDNS
      pour bloquer les traqueurs, Quad9 sans compte).
    - **WebAPK** : remplacer une app par la version web du même service, installée par le navigateur comme une app.
      L'app native, ses permissions et les traqueurs de son code disparaissent. VYLIA repère vos apps qui ont un site
      d'après les adresses web qu'elles déclarent à Android, dans les catégories où un site peut les remplacer.
-5. **Célébrer et partager** : le score du téléphone, vos progrès, des points et des badges pour chaque app intrusive
+5. **Célébrer et partager**, en deux onglets, Récompenses et Partager : le score du téléphone, vos progrès, des points et des badges pour chaque app intrusive
    supprimée, et une image à partager (score, progrès, traqueurs, bouclier, trophées) qui ne montre jamais le nom d'une
    app.
 
@@ -197,7 +199,7 @@ Application en Kotlin et Jetpack Compose (Material 3), sans framework d'injectio
 `di/AppContainer.kt`), en quatre modules :
 
 - `:app`, l'application ;
-- `:scoring`, le moteur de score (Kotlin pur, sans Android), partagé avec l'annuaire ;
+- `:scoring`, le moteur de score (Kotlin pur, sans Android), partagé avec le classement public ;
 - `:shield`, le bouclier (VPN local de filtrage DNS, voir [`docs/shield.md`](docs/shield.md)). Sans lui
   (`SHIELD_ENABLED` à `false`), Filtrer garde le DNS privé et le WebAPK, et les scores sont ceux sans bouclier ;
 - `:directory-cli`, l'outil qui note les apps du classement public ([`directory/`](directory/)) avec le même moteur.

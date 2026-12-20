@@ -1,5 +1,21 @@
 # Outils
 
+## Avant chaque release : essai sur Android 8 et sur un Android récent
+
+```
+./gradlew :app:testDebugUnitTest :shield:testDebugUnitTest :scoring:test :directory-cli:test :app:lintDebug :app:assembleRelease
+python3 tools/release/android_smoke.py
+```
+
+`android_smoke.py` installe l'APK release (minifié, celui qui est publié) sur deux émulateurs, Android 8.0 (le plus
+ancien pris en charge) et Android 16 : lancement, cinq onglets, paramètres, bouclier allumé, traqueur bloqué, site
+normal et régie publicitaire accessibles, aucun plantage. Environ une minute. Captures et journaux dans
+`app/build/android-smoke/`. **Ne pas publier si le code de sortie n'est pas 0.** Les émulateurs sont lancés en lecture
+seule, et les téléphones branchés ne sont pas touchés.
+
+Il faut les AVD `Cesson_API26` et `Pixel_API36`, ou d'autres avec `--avd nom` (répétable). L'essai sur un vrai téléphone
+reste à faire avant de fusionner.
+
 ## Signatures de traqueurs Exodus
 
 ```

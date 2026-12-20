@@ -12,7 +12,7 @@ import kotlin.system.exitProcess
  * - `guard` : refuse la publication si trop d'apps ont perdu leur note depuis la semaine précédente ;
  * - `site` : site statique à partir de `directory.json`.
  *
- * Chemins relatifs à la racine du dépôt, valeurs par défaut adaptées à la GitHub Action.
+ * Chemins relatifs à la racine du dépôt, modifiables par les options.
  */
 fun main(args: Array<String>) {
     val command = args.firstOrNull() ?: usage()

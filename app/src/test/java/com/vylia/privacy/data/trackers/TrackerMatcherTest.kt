@@ -3,6 +3,7 @@ package com.vylia.privacy.data.trackers
 import com.vylia.privacy.domain.model.Tracker
 import com.vylia.privacy.domain.model.TrackerSignature
 import java.io.File
+import kotlin.random.Random
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -57,6 +58,25 @@ class TrackerMatcherTest {
             setOf("Google AdMob", "Sentry", "Google Firebase Analytics"),
             real.find("com.google.android.gms.ads.AdView", "io.sentry.Sentry", "com.google.firebase.analytics.FirebaseAnalytics"),
         )
+    }
+
+    @Test
+    fun `snapshot embarque - memes traqueurs qu une recherche naive de chaque signature`() {
+        val signatures = ExodusTrackerParser().parse(File("src/main/assets/exodus_trackers.json").readText())
+        val real = TrackerMatcher(signatures)
+        val literals = signatures.flatMap { s -> s.codeSignature.pattern.split('|').filter { it.isNotEmpty() }.map { it to s.tracker } }
+        val random = Random(42)
+        val names = literals.flatMap { (literal, _) ->
+            val other = literals[random.nextInt(literals.size)].first
+            val cut = random.nextInt(literal.length)
+            listOf(literal, "a.$literal.B", literal.dropLast(1), literal.drop(1), literal.take(cut) + other, literal + other, literal.replace('.', '$'), "é$literal")
+        }
+        for (name in names) {
+            val dotted = name.replace('$', '.')
+            val expected = literals.filter { (literal, _) -> literal in dotted }.mapTo(HashSet()) { it.second.id }
+            val found = real.newScan().apply { accept(name) }.result().mapTo(HashSet()) { it.id }
+            assertEquals(name, expected, found)
+        }
     }
 
     @Test

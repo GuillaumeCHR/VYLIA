@@ -6,7 +6,9 @@ import com.vylia.privacy.domain.repository.TrackerAnalyzer
 import com.vylia.privacy.domain.repository.TrackerSignatureRepository
 import java.io.File
 import java.io.RandomAccessFile
+import java.nio.ByteBuffer
 import java.nio.channels.FileChannel
+import java.util.zip.ZipEntry
 import java.util.zip.ZipFile
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -18,8 +20,10 @@ import kotlinx.coroutines.withContext
  * Méthode Exodus, exécutée localement : on liste les classes de chaque `classes*.dex` des APK
  * de l'app (base + splits), puis on y cherche les signatures de code des traqueurs.
  *
- * Mémoire : chaque DEX est copié en flux dans un fichier temporaire puis mappé en lecture seule,
- * et les noms de classes sont passés au [TrackerMatcher] au fil de l'eau, sans être accumulés.
+ * Un DEX rangé sans compression est mappé directement dans l'APK : seules les pages utiles sont lues. Un DEX compressé
+ * est décompressé dans un tampon réutilisé d'un DEX à l'autre ; au-delà de [MAX_IN_MEMORY], il passe par un fichier
+ * temporaire mappé, pour ménager le tas Java (plusieurs apps sont lues en parallèle). Les noms de classes sont passés
+ * au [TrackerMatcher] au fil de l'eau, sans être accumulés.
  */
 class DexTrackerAnalyzer(
     private val signatureRepository: TrackerSignatureRepository,
@@ -41,20 +45,24 @@ class DexTrackerAnalyzer(
 
     private suspend fun scan(apkPaths: List<String>, matcher: TrackerMatcher): List<Tracker> {
         val scan = matcher.newScan()
+        var inflated = ByteArray(0)
         for (path in apkPaths) {
-            ZipFile(path).use { zip ->
-                for (entry in zip.entries()) {
-                    if (!DEX_ENTRY.matches(entry.name)) continue
-                    currentCoroutineContext().ensureActive()
-                    val tmp = File.createTempFile("dex", ".tmp", tempDir)
-                    try {
-                        zip.getInputStream(entry).use { input -> tmp.outputStream().use { input.copyTo(it, COPY_BUFFER) } }
-                        RandomAccessFile(tmp, "r").use { file ->
-                            val dex = file.channel.map(FileChannel.MapMode.READ_ONLY, 0, file.length())
-                            DexClassNameReader.forEachClassName(dex, scan::accept)
+            RandomAccessFile(path, "r").use { apk ->
+                ZipFile(path).use { zip ->
+                    val storedOffsets by lazy(LazyThreadSafetyMode.NONE) { StoredZipEntries.dataOffsets(apk.channel) }
+                    for (entry in zip.entries()) {
+                        if (!DEX_ENTRY.matches(entry.name)) continue
+                        currentCoroutineContext().ensureActive()
+                        val storedOffset = if (entry.method == ZipEntry.STORED) storedOffsets[entry.name] else null
+                        val dex = when {
+                            storedOffset != null -> apk.channel.map(FileChannel.MapMode.READ_ONLY, storedOffset, entry.size)
+                            entry.size in 0..MAX_IN_MEMORY -> {
+                                if (inflated.size < entry.size) inflated = ByteArray(entry.size.toInt())
+                                ByteBuffer.wrap(inflated, 0, zip.readInto(entry, inflated))
+                            }
+                            else -> zip.mapThroughTempFile(entry)
                         }
-                    } finally {
-                        tmp.delete()
+                        DexClassNameReader.forEachClassName(dex, scan::accept)
                     }
                 }
             }
@@ -62,8 +70,32 @@ class DexTrackerAnalyzer(
         return scan.result()
     }
 
+    /** Décompresse [entry] au début de [target] et rend le nombre d'octets écrits. */
+    private fun ZipFile.readInto(entry: ZipEntry, target: ByteArray): Int = getInputStream(entry).use { input ->
+        val size = entry.size.toInt()
+        var length = 0
+        while (length < size) {
+            val read = input.read(target, length, size - length)
+            if (read < 0) break
+            length += read
+        }
+        length
+    }
+
+    /** Le fichier peut être supprimé aussitôt : la projection en mémoire le garde lisible. */
+    private fun ZipFile.mapThroughTempFile(entry: ZipEntry): ByteBuffer {
+        val tmp = File.createTempFile("dex", ".tmp", tempDir)
+        try {
+            getInputStream(entry).use { input -> tmp.outputStream().use { input.copyTo(it, COPY_BUFFER) } }
+            return RandomAccessFile(tmp, "r").use { it.channel.map(FileChannel.MapMode.READ_ONLY, 0, it.length()) }
+        } finally {
+            tmp.delete()
+        }
+    }
+
     private companion object {
         val DEX_ENTRY = Regex("classes\\d*\\.dex")
+        const val MAX_IN_MEMORY = 16L * 1024 * 1024
         const val COPY_BUFFER = 64 * 1024
     }
 }

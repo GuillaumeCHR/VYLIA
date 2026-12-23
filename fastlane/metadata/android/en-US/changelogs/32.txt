@@ -1,0 +1,1 @@
+Faster analysis: reading your apps to find trackers now uses about a third of the processor time it needed before, and takes less than half as long. Same trackers found, same scores.

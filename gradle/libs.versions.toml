@@ -7,7 +7,7 @@ targetSdk = "37"
 
 androidx-activity = "1.13.1"
 androidx-appcompat = "1.8.0"
-androidx-compose-bom = "2026.09.00"
+androidx-compose-bom = "2026.12.00"
 androidx-core = "1.20.0"
 androidx-lifecycle = "2.11.1"
 kotlinx-coroutines = "1.11.0"

@@ -49,8 +49,8 @@ class LighterVariantsRepository(private val context: Context) {
 
     companion object {
         private const val TAG = "LighterVariantsRepo"
-        private const val ASSET = "lighter_variants.json"
-        private const val DOWNLOADED_FILE = "downloaded_lighter_variants.json"
+        const val ASSET = "lighter_variants.json"
+        const val DOWNLOADED_FILE = "downloaded_lighter_variants.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/lighter_variants.json"
         private const val MAX_BYTES = 512L * 1024
     }

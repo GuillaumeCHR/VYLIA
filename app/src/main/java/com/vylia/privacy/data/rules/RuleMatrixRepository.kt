@@ -170,7 +170,7 @@ class RuleMatrixRepository(
         private const val TAG = "RuleMatrixRepository"
         const val BUNDLED_ASSET = "vylia_rules_v3.json"
         private const val IMPORTED_FILE_NAME = "imported_vylia_rules_v2.json"
-        private const val DOWNLOADED_FILE_NAME = "downloaded_vylia_rules_v3.json"
+        const val DOWNLOADED_FILE_NAME = "downloaded_vylia_rules_v3.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/vylia_rules_v3.json"
         fun parse(content: String): Rules = RulesLoader.parse(content)
 

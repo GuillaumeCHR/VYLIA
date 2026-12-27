@@ -59,7 +59,7 @@ class ExodusCategoryOverrides(private val context: Context) {
     companion object {
         private const val TAG = "ExodusCategories"
         const val ASSET = "exodus_category_overrides.json"
-        private const val DOWNLOADED_FILE = "downloaded_exodus_category_overrides.json"
+        const val DOWNLOADED_FILE = "downloaded_exodus_category_overrides.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/exodus_category_overrides.json"
         private const val MAX_BYTES = 512L * 1024
         private const val MIN_ENTRIES = 20

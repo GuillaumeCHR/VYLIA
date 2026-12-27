@@ -122,7 +122,7 @@ class PreinstalledRepository(private val context: Context) {
         private const val MAX_BYTES = 8L * 1024 * 1024
         const val TRANSLATIONS_ASSET = "uad_descriptions_fr.json"
         const val TRANSLATIONS_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/uad_descriptions_fr.json"
-        private const val DOWNLOADED_TRANSLATIONS = "downloaded_uad_descriptions_fr.json"
+        const val DOWNLOADED_TRANSLATIONS = "downloaded_uad_descriptions_fr.json"
         private const val TRANSLATION_LANGUAGE = "fr"
         private const val MAX_TRANSLATION_BYTES = 8L * 1024 * 1024
         /** Environ 4 900 descriptions traduites : beaucoup moins, c'est un fichier tronqué. */

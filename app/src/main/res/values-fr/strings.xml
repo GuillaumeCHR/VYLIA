@@ -410,6 +410,12 @@
     <string name="shield_filter_web_text">Traqueurs des sites, y compris ceux ouverts dans les apps, et mesure d\'audience des apps (Firebase, Amplitude, Adjust…). Gêne rarement les apps et les jeux.</string>
     <string name="shield_filter_mobile">Filtrage mobile</string>
     <string name="shield_filter_mobile_text">Réseaux de profilage des apps et des jeux (AppLovin, Unity, ironSource…) : le profil qu\'ils dressent de vous est bloqué.</string>
+    <string name="shield_more_title">Bloquer davantage</string>
+    <string name="shield_more_hint">Désactivées d\'office : chaque option peut gêner une app. Si l\'une fonctionne mal, coupez l\'option.</string>
+    <string name="shield_doh_title">Empêcher les apps de contourner le Bouclier</string>
+    <string name="shield_doh_text">Certaines apps et certains navigateurs utilisent leur propre DNS chiffré et échappent au Bouclier. Bloquer les %1$s serveurs connus les fait repasser par lui. Une app réglée pour n\'utiliser que son DNS chiffré ne se connectera plus : coupez ce réglage dans l\'app.</string>
+    <string name="shield_doh_name">DNS chiffré (contournement)</string>
+    <string name="shield_app_title">Pistage intégré : %1$s</string>
     <string name="shield_resume">Reprendre maintenant</string>
     <string name="shield_paused_until">En pause jusqu\'à %1$s : rien n\'est bloqué, puis le bouclier reprend tout seul.</string>
     <string name="shield_pause_title">Quand faire une pause ?</string>
@@ -459,6 +465,11 @@
     <string name="celebrate_progress_none">Votre évolution s\'affichera après quelques jours de scans.</string>
     <string name="celebrate_progress_stable_month">Stable depuis 30 jours</string>
     <string name="celebrate_progress_stable_start">Stable depuis votre premier scan</string>
+    <plurals name="shield_app_text">
+        <item quantity="one">%1$d domaine de journaux et de statistiques propre à l\'app, que les listes ordinaires ne couvrent pas.</item>
+        <item quantity="many">%1$d domaines de journaux et de statistiques propres à l\'app, que les listes ordinaires ne couvrent pas.</item>
+        <item quantity="other">%1$d domaines de journaux et de statistiques propres à l\'app, que les listes ordinaires ne couvrent pas.</item>
+    </plurals>
     <plurals name="shield_recent_count">
         <item quantity="one">%1$s · %2$d fois</item>
         <item quantity="many">%1$s · %2$d fois</item>
@@ -943,7 +954,7 @@
     <string name="about_license_trademarks">Les noms VYLIA et Yogi Studio, leurs logos et l\'icône de l\'application ne sont pas couverts par la licence. Le logo Exodus Privacy appartient à l\'association Exodus Privacy.</string>
     <string name="about_uad">La liste des apps préinstallées (origine, risque à la désactivation, descriptions) vient d\'Universal Android Debloater Next Generation (UAD-ng), de l\'Universal Debloater Alliance, sous GPL v3. Elle est intégrée à l\'app et mise à jour dans Paramètres › Bases de données. Ses descriptions sont traduites en français par VYLIA, sous la même licence.</string>
     <string name="about_font">Le nom VYLIA est composé en Unbounded, de The Unbounded Project Authors, sous SIL Open Font License 1.1.</string>
-    <string name="about_shield_lists">Le bouclier VYLIA filtre les requêtes DNS avec des listes publiques, intégrées à l\'app et mises à jour dans Paramètres › Bases de données : Exodus Privacy (ODbL 1.0), EasyPrivacy des auteurs d\'EasyList (GPL v3) et, si vous l\'ajoutez, la liste des traqueurs CNAME d\'AdGuard (MIT) et un extrait des listes de télémétrie des constructeurs de HaGeZi (GPL v3). Il bloque les traqueurs, pas les publicités. Les domaines bloqués sont nommés grâce à AdGuard companiesdb (CC BY-SA 4.0). VYLIA n\'est ni affiliée à ces projets ni approuvée par eux.</string>
+    <string name="about_shield_lists">Le bouclier VYLIA filtre les requêtes DNS avec des listes publiques, intégrées à l\'app et mises à jour dans Paramètres › Bases de données : Exodus Privacy (ODbL 1.0), EasyPrivacy des auteurs d\'EasyList (GPL v3) et, si vous l\'ajoutez, la liste des traqueurs CNAME d\'AdGuard (MIT) et un extrait des listes de HaGeZi (GPL v3 : télémétrie des constructeurs, pistage intégré de quelques apps, serveurs de DNS chiffré). Il bloque les traqueurs, pas les publicités. Les domaines bloqués sont nommés grâce à AdGuard companiesdb (CC BY-SA 4.0). VYLIA n\'est ni affiliée à ces projets ni approuvée par eux.</string>
     <string name="about_source">Code source : %1$s</string>
     <string name="about_source_button">Voir le code source</string>
     <string name="about_privacy_policy_button">Règles de confidentialité</string>

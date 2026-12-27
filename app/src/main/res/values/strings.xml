@@ -403,6 +403,12 @@
     <string name="shield_filter_web_text">Trackers of websites, including those opened inside apps, and audience measurement of apps (Firebase, Amplitude, Adjust…). It rarely bothers apps or games.</string>
     <string name="shield_filter_mobile">Mobile filtering</string>
     <string name="shield_filter_mobile_text">Profiling networks of apps and games (AppLovin, Unity, ironSource…): the profile they build of you is blocked.</string>
+    <string name="shield_more_title">Block more</string>
+    <string name="shield_more_hint">Off by default: each option can bother an app. If one misbehaves, turn the option off.</string>
+    <string name="shield_doh_title">Stop apps from going around the Shield</string>
+    <string name="shield_doh_text">Some apps and browsers use their own encrypted DNS and escape the Shield. Blocking the %1$s known servers sends them back through it. An app set to use only its own encrypted DNS will no longer connect: turn that setting off in the app.</string>
+    <string name="shield_doh_name">Encrypted DNS (bypass)</string>
+    <string name="shield_app_title">Built-in tracking: %1$s</string>
     <string name="shield_resume">Resume now</string>
     <string name="shield_paused_until">Paused until %1$s: nothing is blocked, then the Shield resumes by itself.</string>
     <string name="shield_pause_title">When to pause it?</string>
@@ -452,6 +458,10 @@
     <string name="celebrate_progress_none">Your progress will show after a few days of scans.</string>
     <string name="celebrate_progress_stable_month">Steady over 30 days</string>
     <string name="celebrate_progress_stable_start">Steady since your first scan</string>
+    <plurals name="shield_app_text">
+        <item quantity="one">%1$d logging and statistics domain of the app itself, which regular lists miss.</item>
+        <item quantity="other">%1$d logging and statistics domains of the app itself, which regular lists miss.</item>
+    </plurals>
     <plurals name="shield_recent_count">
         <item quantity="one">%1$s · %2$d time</item>
         <item quantity="other">%1$s · %2$d times</item>
@@ -913,7 +923,7 @@
     <string name="about_license_trademarks">The VYLIA and Yogi Studio names, their logos and the app icon are not covered by the licence. The Exodus Privacy logo belongs to the Exodus Privacy association.</string>
     <string name="about_uad">The preinstalled apps list (origin, risk of disabling, descriptions) comes from Universal Android Debloater Next Generation (UAD-ng), by the Universal Debloater Alliance, under GPL v3. It is built into the app and updated in Settings › Databases.</string>
     <string name="about_font">The VYLIA name is set in Unbounded, by The Unbounded Project Authors, under the SIL Open Font License 1.1.</string>
-    <string name="about_shield_lists">The VYLIA Shield filters DNS requests with public lists, built into the app and updated in Settings › Databases: Exodus Privacy (ODbL 1.0), EasyPrivacy by the EasyList authors (GPL v3) and, if you add it, AdGuard\'s CNAME trackers list (MIT) and an extract of HaGeZi\'s manufacturer telemetry lists (GPL v3). It blocks trackers, not ads. Blocked domains are named with AdGuard companiesdb (CC BY-SA 4.0). VYLIA is neither affiliated with nor endorsed by these projects.</string>
+    <string name="about_shield_lists">The VYLIA Shield filters DNS requests with public lists, built into the app and updated in Settings › Databases: Exodus Privacy (ODbL 1.0), EasyPrivacy by the EasyList authors (GPL v3) and, if you add it, AdGuard\'s CNAME trackers list (MIT) and an extract of HaGeZi\'s lists (GPL v3: manufacturer telemetry, built-in tracking of some apps, encrypted DNS servers). It blocks trackers, not ads. Blocked domains are named with AdGuard companiesdb (CC BY-SA 4.0). VYLIA is neither affiliated with nor endorsed by these projects.</string>
     <string name="about_source">Source code: %1$s</string>
     <string name="about_source_button">View the source code</string>
     <string name="about_privacy_policy_button">Privacy policy</string>

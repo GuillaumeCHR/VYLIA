@@ -80,6 +80,9 @@ private fun DnsFiltering(actViewModel: ActViewModel) {
     val shield by actViewModel.shield.collectAsStateWithLifecycle()
     val blocklistSize by actViewModel.blocklistSize.collectAsStateWithLifecycle()
     val otherVpn by actViewModel.otherVpn.collectAsStateWithLifecycle()
+    val dnsBypass by actViewModel.blockDnsBypass.collectAsStateWithLifecycle()
+    val trackedApps by actViewModel.trackedApps.collectAsStateWithLifecycle()
+    val blockedApps by actViewModel.blockAppTrackers.collectAsStateWithLifecycle()
     PrivateDnsTab(dnsCatalogue, dnsStatus, dnsListUpdate, actViewModel::updateDnsList, shieldOn = shield.status == ShieldStatus.ON) {
         // Sans le module :shield, le DNS privé reste seul.
         if (BuildConfig.SHIELD_ENABLED) {
@@ -98,6 +101,13 @@ private fun DnsFiltering(actViewModel: ActViewModel) {
                 company = actViewModel::company,
                 onAddException = actViewModel::addShieldException,
                 onRemoveException = actViewModel::removeShieldException,
+                more = ShieldMore(
+                    dohCount = actViewModel.dohCount,
+                    dnsBypass = dnsBypass,
+                    onDnsBypass = actViewModel::setBlockDnsBypass,
+                    apps = trackedApps.map { ShieldMore.App(it.id, it.name, it.domains.size, it.id in blockedApps) },
+                    onApp = actViewModel::setBlockAppTrackers,
+                ),
             )
         }
     }

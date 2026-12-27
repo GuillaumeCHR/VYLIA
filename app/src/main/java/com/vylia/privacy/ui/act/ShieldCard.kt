@@ -8,6 +8,7 @@ import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -40,6 +41,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -84,6 +86,8 @@ internal fun ShieldCard(
     /** « Ne plus bloquer » un domaine des derniers blocages, et « Bloquer de nouveau ». */
     onAddException: (String) -> Unit = {},
     onRemoveException: (String) -> Unit = {},
+    /** Options de l'extrait HaGeZi : DNS chiffré et pistage intégré des apps installées. */
+    more: ShieldMore? = null,
 ) {
     val context = LocalContext.current
     val format = NumberFormat.getIntegerInstance(currentLocale())
@@ -164,6 +168,7 @@ internal fun ShieldCard(
             }
 
             FiltersSection(state.filters, onFilter)
+            more?.let { MoreSection(it) }
 
             // Avertissements : ce qui empêche le bouclier de fonctionner, ou ce qu'il va remplacer.
             if (privateDns is PrivateDnsStatus.Hostname) {
@@ -289,6 +294,51 @@ private fun FiltersSection(filters: Set<ShieldFilter>, onFilter: (ShieldFilter, 
                 modifier = Modifier.semantics { contentDescription = label },
             )
         }
+    }
+}
+
+/** Ce que le Bouclier peut bloquer en plus, chaque option désactivée d'office (extrait HaGeZi). */
+data class ShieldMore(
+    val dohCount: Int,
+    val dnsBypass: Boolean,
+    val onDnsBypass: (Boolean) -> Unit,
+    /** Apps installées couvertes : identifiant, nom, nombre de domaines, bloqué ou non. */
+    val apps: List<App>,
+    val onApp: (String, Boolean) -> Unit,
+) {
+    data class App(val id: String, val name: String, val domains: Int, val blocked: Boolean)
+}
+
+@Composable
+private fun MoreSection(more: ShieldMore) {
+    val format = NumberFormat.getIntegerInstance(currentLocale())
+    HorizontalDivider(Modifier.padding(vertical = 4.dp))
+    Text(stringResource(R.string.shield_more_title), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
+    Text(stringResource(R.string.shield_more_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    if (more.dohCount > 0) {
+        OptionRow(stringResource(R.string.shield_doh_title), stringResource(R.string.shield_doh_text, format.format(more.dohCount)), more.dnsBypass, more.onDnsBypass)
+    }
+    more.apps.forEach { app ->
+        OptionRow(
+            stringResource(R.string.shield_app_title, app.name),
+            pluralStringResource(R.plurals.shield_app_text, app.domains, app.domains),
+            app.blocked,
+        ) { more.onApp(app.id, it) }
+    }
+}
+
+@Composable
+private fun OptionRow(title: String, text: String, checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        modifier = Modifier.toggleable(value = checked, role = Role.Switch, onValueChange = onChange),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(title, fontWeight = FontWeight.Bold)
+            Text(text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Switch(checked = checked, onCheckedChange = null)
     }
 }
 

@@ -187,15 +187,15 @@ class PreinstalledTranslationsSource(private val repository: com.vylia.privacy.d
 }
 
 /**
- * Télémétrie des constructeurs (extrait VYLIA des listes « native » de HaGeZi), dépôt VYLIA. Rangée avec les listes
- * du Bouclier : une mise à jour recompile sa liste. Ne change aucun score.
+ * Extrait VYLIA des listes HaGeZi (télémétrie des constructeurs, pistage intégré d'apps, DNS chiffré), dépôt VYLIA.
+ * Rangé avec les listes du Bouclier : une mise à jour recompile sa liste. Ne change aucun score.
  */
-class OemTelemetrySource(private val repository: com.vylia.privacy.data.preinstalled.OemTelemetryRepository) : DatabaseSource {
-    override val id = "oem_telemetry"
+class HageziSource(private val repository: com.vylia.privacy.data.hagezi.HageziRepository) : DatabaseSource {
+    override val id = "hagezi"
     override val group = DatabaseGroup.SHIELD
-    override val name = "Télémétrie des constructeurs (VYLIA)"
+    override val name = "Listes HaGeZi (extrait VYLIA)"
     override val attribution = "HaGeZi, extrait VYLIA · GPL v3"
-    override val checkUrl = com.vylia.privacy.data.preinstalled.OemTelemetryRepository.REMOTE_URL
+    override val checkUrl = com.vylia.privacy.data.hagezi.HageziRepository.REMOTE_URL
     override val affectsScore = false
     override fun entries(): Int = repository.size
     override suspend fun update(fetch: Fetch): Outcome = repository.update(fetch)

@@ -131,6 +131,10 @@ class AppContainer(context: Context) {
     val companiesRepository = CompaniesRepository(context)
     /** Apps préinstallées (UAD-ng) : lue à la première demande, en mode Avancé. */
     val preinstalledRepository = com.vylia.privacy.data.preinstalled.PreinstalledRepository(context)
+    /** Télémétrie du constructeur : ajoutée à la liste du Bouclier si l'utilisateur l'a demandé (Gérer › Préinstallées). */
+    val oemTelemetryRepository = com.vylia.privacy.data.preinstalled.OemTelemetryRepository(context) {
+        settingsRepository.blockOemTelemetry.value
+    }.also { shieldController.extraDomains = it::blockedDomains }
     val supportResourcesRepository = SupportResourcesRepository(context)
 
     /**
@@ -167,6 +171,7 @@ class AppContainer(context: Context) {
                 CompaniesSource(companiesRepository),
                 com.vylia.privacy.data.databases.PreinstalledSource(preinstalledRepository),
                 com.vylia.privacy.data.databases.PreinstalledTranslationsSource(preinstalledRepository),
+                com.vylia.privacy.data.databases.OemTelemetrySource(oemTelemetryRepository),
             )
         },
         http = HttpsClient(),
@@ -224,6 +229,11 @@ private fun refreshBundledDatabases(context: Context, metaStore: FileDatabaseMet
                 BundledRefresh.Entry("web_services", WebServicesRepository.ASSET, WebServicesRepository.DOWNLOADED_FILE),
                 BundledRefresh.Entry("private_dns", PrivateDnsRepository.ASSET, PrivateDnsRepository.DOWNLOADED_FILE),
                 BundledRefresh.Entry("support_resources", SupportResourcesRepository.ASSET, SupportResourcesRepository.DOWNLOADED_FILE),
+                BundledRefresh.Entry(
+                    "oem_telemetry",
+                    com.vylia.privacy.data.preinstalled.OemTelemetryRepository.ASSET,
+                    com.vylia.privacy.data.preinstalled.OemTelemetryRepository.DOWNLOADED_FILE,
+                ),
                 BundledRefresh.Entry(
                     "uad_fr",
                     com.vylia.privacy.data.preinstalled.PreinstalledRepository.TRANSLATIONS_ASSET,

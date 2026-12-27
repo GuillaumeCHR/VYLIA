@@ -37,6 +37,8 @@ class ActViewModel(
     private val databases: com.vylia.privacy.data.databases.DatabaseCenter,
     private val companies: com.vylia.privacy.data.databases.CompaniesRepository,
     private val lighterVariants: com.vylia.privacy.data.alternatives.LighterVariantsRepository,
+    private val oemTelemetry: com.vylia.privacy.data.preinstalled.OemTelemetryRepository,
+    private val settings: com.vylia.privacy.data.preferences.SettingsRepository,
 ) : ViewModel() {
 
     /** Entreprise derrière un domaine bloqué (AdGuard companiesdb), si la base a été téléchargée. */
@@ -54,6 +56,20 @@ class ActViewModel(
     init {
         // Lecture anticipée : le bouclier démarre ensuite sans attendre la liste.
         viewModelScope.launch { _blocklistSize.value = withContext(Dispatchers.IO) { runCatching { shieldController.domainCount() }.getOrNull() } }
+    }
+
+    /** Marque du téléphone dont le Bouclier peut bloquer la télémétrie ; `null` si aucune liste ne la couvre. */
+    val oemBrand: com.vylia.privacy.domain.preinstalled.OemTelemetry.Brand? get() = oemTelemetry.phoneBrand
+
+    val blockOemTelemetry: StateFlow<Boolean> = settings.blockOemTelemetry
+
+    /** Ajoute ou retire la télémétrie du constructeur de la liste du Bouclier, puis la recompile. */
+    fun setBlockOemTelemetry(enabled: Boolean) {
+        settings.setBlockOemTelemetry(enabled)
+        viewModelScope.launch {
+            runCatching { databases.rebuildShield() }
+            _blocklistSize.value = withContext(Dispatchers.IO) { runCatching { shieldController.domainCount() }.getOrNull() }
+        }
     }
 
     /** Intention d'accord VPN à lancer avant [startShield], ou `null` si l'accord est déjà donné. */
@@ -135,6 +151,8 @@ class ActViewModel(
                     container.databaseCenter,
                     container.companiesRepository,
                     container.lighterVariantsRepository,
+                    container.oemTelemetryRepository,
+                    container.settingsRepository,
                 )
             }
         }

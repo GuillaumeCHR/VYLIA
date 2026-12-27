@@ -64,6 +64,11 @@ class DatabaseCenter(
         return null
     }
 
+    /** Recompile la liste du bouclier après un changement de choix (télémétrie du constructeur). */
+    suspend fun rebuildShield() {
+        withContext(Dispatchers.Default) { shield?.rebuild() }
+    }
+
     fun clearSummary() {
         _lastSummary.value = null
     }

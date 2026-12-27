@@ -93,12 +93,13 @@ class ShieldListStore(private val context: Context) {
         enabled: List<ShieldList>,
         embedded: () -> Blocklist.Snapshot,
         exodus: List<com.vylia.privacy.domain.shield.ExodusNetworkTracker>?,
+        extra: Map<String, String> = emptyMap(),
     ): BlocklistBuilder.Result {
         val sources = enabled.mapNotNull { list -> readExtract(list)?.let { BlocklistBuilder.Source(list.filter, it) } }
         // Tant qu'une liste active d'office n'a jamais été téléchargée, la liste embarquée la remplace.
         val fallback = enabled.any { !it.proposed && !isDownloaded(it.id) }
         val named = exodus?.let(com.vylia.privacy.domain.shield.ExodusShieldDomains::named)?.takeIf { it.size >= MIN_EXODUS_DOMAINS }
-        val result = BlocklistBuilder.build(embedded(), sources, fallback, named)
+        val result = BlocklistBuilder.build(embedded(), sources, fallback, named, extra)
         val tmp = File(dir, "compiled.bin.tmp")
         try {
             tmp.outputStream().use { result.blocklist.write(it) }

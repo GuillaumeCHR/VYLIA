@@ -194,7 +194,7 @@ object RulesValidator {
     private fun checkText(text: String) {
         require(text.length <= MAX_TEXT) { "texte trop long" }
         text.firstOrNull(::isForbidden)?.let {
-            throw IllegalArgumentException("caractère interdit (U+%04X)".format(it.code))
+            throw IllegalArgumentException("caractère interdit (U+${it.code.toString(16).uppercase().padStart(4, '0')})")
         }
     }
 

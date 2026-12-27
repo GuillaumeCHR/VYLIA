@@ -1,0 +1,28 @@
+# Module partagé (:scoring) compilé et testé sur les cibles iOS : elles ne se compilent que sur macOS.
+# Sous Linux, ./gradlew :scoring:compileCommonMainKotlinMetadata vérifie seulement que le code commun est portable.
+name: Module partagé iOS
+
+on:
+  pull_request:
+    paths: ["scoring/**", "rules/ios/**", "gradle/**", "*.gradle.kts", ".github/workflows/ios-shared.yml"]
+  push:
+    branches: [main]
+    paths: ["scoring/**", "rules/ios/**", "gradle/**", "*.gradle.kts", ".github/workflows/ios-shared.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Tests sur le simulateur iOS et framework VyliaShared
+        run: ./gradlew :scoring:iosSimulatorArm64Test :scoring:linkReleaseFrameworkIosArm64 :scoring:jvmTest --no-configuration-cache

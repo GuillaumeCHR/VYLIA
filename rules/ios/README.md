@@ -10,8 +10,13 @@ Android, qui porte sur ce qu'une app **peut** faire.
 | `ios_bundle_map.json` | Identifiant de bundle → nom, catégorie VYLIA, paquet Android équivalent, domaines de l'éditeur. Table de départ, à compléter |
 | `../../tools/ios/build_ios_rules.py` | Régénère les règles à partir de `app/src/main/assets/vylia_rules_v3.json` |
 
-Moteur : `scoring/src/main/kotlin/com/vylia/privacy/domain/observed/` (analyse du NDJSON en flux, fusion des imports,
-rattachement des domaines, note). Tests : `scoring/src/test/kotlin/com/vylia/privacy/domain/observed/`, sur des rapports synthétiques uniquement.
+Moteur : `scoring/src/commonMain/kotlin/com/vylia/privacy/domain/observed/` (analyse du NDJSON en flux, fusion des imports,
+rattachement des domaines, note). Tests : `scoring/src/jvmTest/…/observed/` (cas détaillés) et `scoring/src/commonTest/…/observed/` (aussi exécuté sur
+le simulateur iOS par l'intégration continue macOS), sur des rapports synthétiques uniquement.
+
+Le module `:scoring` est en Kotlin multiplateforme : cible JVM pour Android et les outils, cibles iOS (framework
+`VyliaShared`) compilées seulement sur macOS (`.github/workflows/ios-shared.yml`). Sous Linux,
+`./gradlew :scoring:compileCommonMainKotlinMetadata` vérifie que le code commun n'utilise rien de propre à la JVM.
 
 ## Essayer sur de vrais rapports
 

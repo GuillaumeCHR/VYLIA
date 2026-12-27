@@ -904,7 +904,7 @@
     <string name="about_privacy_title">Privacy</string>
     <string name="about_privacy_headline">No data collected. Your apps are analysed on your phone only.</string>
     <string name="about_privacy_no_ads">VYLIA contains no trackers and no audience measurement tools, and sells no data.</string>
-    <string name="about_privacy_network">The Internet is only used when you ask for it: to update the tracker database (the public Exodus Privacy list), the known stalkerware database (the public Echap list), the spyware indicators (MVT\'s public files) or the list of private DNS services (published with VYLIA\'s source code). Nothing about your apps is sent.</string>
+    <string name="about_privacy_network">The Internet is only used to update the public databases in Settings › Databases, such as the Exodus Privacy tracker list: when you ask for it, and at most once a week before a background scan, if you turned that on. Nothing about your apps is sent.</string>
     <string name="about_privacy_automation">Install alerts and background scans are off by default. Once turned on, they run on the phone only, scheduled by Android.</string>
     <string name="about_privacy_self">To analyse your apps, VYLIA needs the list of installed apps (QUERY_ALL_PACKAGES): without it, there is nothing to audit. It owns this: VYLIA scores itself with the same rules as every other app, and this permission costs it points. Its page is in Scan, like the others.</string>
     <string name="about_privacy_local">Results stay on the phone. You can export, import or delete them at any time (Settings › Data management), and share your progress from Celebrate.</string>

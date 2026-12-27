@@ -55,7 +55,7 @@ class SupportResourcesRepository(private val context: Context) {
     companion object {
         private const val TAG = "SupportResources"
         const val ASSET = "support_resources.json"
-        private const val DOWNLOADED_FILE = "downloaded_support_resources.json"
+        const val DOWNLOADED_FILE = "downloaded_support_resources.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/support_resources.json"
         private const val MIN_RESOURCES = 1
     }

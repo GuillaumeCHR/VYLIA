@@ -58,11 +58,19 @@ import com.vylia.privacy.data.shield.ShieldExposureRepository
 import com.vylia.privacy.data.databases.FileDatabaseMetaStore
 import com.vylia.privacy.data.databases.HttpsClient
 import com.vylia.privacy.data.trackers.ExodusCategoryOverrides
+import com.vylia.privacy.domain.databases.BundledRefresh
 import com.vylia.privacy.domain.databases.DatabaseUpdater
 import java.io.File
 
 /** Injection de dépendances manuelle : suffisante pour la V1, sans framework supplémentaire. */
 class AppContainer(context: Context) {
+    private val databaseMetaStore = FileDatabaseMetaStore(File(context.filesDir, "databases.json"))
+
+    init {
+        // Avant que les dépôts ne lisent leurs fichiers : une copie téléchargée ne doit pas masquer les données d'une mise à jour.
+        refreshBundledDatabases(context, databaseMetaStore)
+    }
+
     val settingsRepository = SettingsRepository(context)
     val trackerUpdater = TrackerUpdater(context, settingsRepository)
     val stalkerwareRepository = StalkerwareRepository(context)
@@ -162,7 +170,7 @@ class AppContainer(context: Context) {
             )
         },
         http = HttpsClient(),
-        metaStore = FileDatabaseMetaStore(File(context.filesDir, "databases.json")),
+        metaStore = databaseMetaStore,
         tempDir = context.cacheDir,
     )
 
@@ -194,4 +202,38 @@ class AppContainer(context: Context) {
         clearBaselines = { updateBaselines.clear() },
         clearWidget = { widgetUpdater.onScore(null) },
     )
+}
+
+/** Voir [BundledRefresh] : seules les bases publiées dans le dépôt VYLIA ont une version livrée avec l'app. */
+private fun refreshBundledDatabases(context: Context, metaStore: FileDatabaseMetaStore) {
+    try {
+        val installed = context.packageManager.getPackageInfo(context.packageName, 0).lastUpdateTime
+        val dropped = BundledRefresh(File(context.filesDir, "bundled_assets.json"), context.filesDir, metaStore) { asset ->
+            context.assets.open(asset).use { it.readBytes() }
+        }.run(
+            installed,
+            listOf(
+                BundledRefresh.Entry("rules", RuleMatrixRepository.BUNDLED_ASSET, RuleMatrixRepository.DOWNLOADED_FILE_NAME),
+                BundledRefresh.Entry("exodus_categories", ExodusCategoryOverrides.ASSET, ExodusCategoryOverrides.DOWNLOADED_FILE),
+                BundledRefresh.Entry("alternatives", AlternativesRepository.ASSET, AlternativesRepository.DOWNLOADED_FILE),
+                BundledRefresh.Entry(
+                    "lighter_variants",
+                    com.vylia.privacy.data.alternatives.LighterVariantsRepository.ASSET,
+                    com.vylia.privacy.data.alternatives.LighterVariantsRepository.DOWNLOADED_FILE,
+                ),
+                BundledRefresh.Entry("web_services", WebServicesRepository.ASSET, WebServicesRepository.DOWNLOADED_FILE),
+                BundledRefresh.Entry("private_dns", PrivateDnsRepository.ASSET, PrivateDnsRepository.DOWNLOADED_FILE),
+                BundledRefresh.Entry("support_resources", SupportResourcesRepository.ASSET, SupportResourcesRepository.DOWNLOADED_FILE),
+                BundledRefresh.Entry(
+                    "uad_fr",
+                    com.vylia.privacy.data.preinstalled.PreinstalledRepository.TRANSLATIONS_ASSET,
+                    com.vylia.privacy.data.preinstalled.PreinstalledRepository.DOWNLOADED_TRANSLATIONS,
+                ),
+            ),
+        )
+        if (dropped.isNotEmpty()) android.util.Log.i("AppContainer", "Copies téléchargées remplacées par la version de l'app : $dropped")
+    } catch (e: Exception) {
+        // Au pire, les copies téléchargées restent en service, comme avant ce contrôle.
+        android.util.Log.w("AppContainer", "Contrôle des bases livrées impossible", e)
+    }
 }

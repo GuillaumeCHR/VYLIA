@@ -56,7 +56,7 @@ class AlternativesRepository(private val context: Context) {
     companion object {
         private const val TAG = "AlternativesRepository"
         const val ASSET = "alternatives.json"
-        private const val DOWNLOADED_FILE = "downloaded_alternatives.json"
+        const val DOWNLOADED_FILE = "downloaded_alternatives.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/alternatives.json"
         private const val MAX_BYTES = 2L * 1024 * 1024
         private const val MIN_GROUPS = 5

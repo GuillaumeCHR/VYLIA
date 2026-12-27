@@ -83,7 +83,7 @@ class PrivateDnsRepository(private val context: Context) {
     companion object {
         private const val TAG = "PrivateDnsRepository"
         const val ASSET = "private_dns.json"
-        private const val DOWNLOADED_FILE = "private_dns.json"
+        const val DOWNLOADED_FILE = "private_dns.json"
         /** Même fichier que l'asset, publié avec le code source (branche principale). */
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/private_dns.json"
         private val json = Json { ignoreUnknownKeys = true }

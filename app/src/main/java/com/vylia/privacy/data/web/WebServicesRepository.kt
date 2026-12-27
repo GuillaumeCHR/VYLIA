@@ -53,8 +53,8 @@ class WebServicesRepository(private val context: Context) {
 
     companion object {
         private const val TAG = "WebServicesRepository"
-        private const val ASSET = "web_services.json"
-        private const val DOWNLOADED_FILE = "downloaded_web_services.json"
+        const val ASSET = "web_services.json"
+        const val DOWNLOADED_FILE = "downloaded_web_services.json"
         const val REMOTE_URL = "https://raw.githubusercontent.com/GuillaumeCHR/VYLIA/main/app/src/main/assets/web_services.json"
         private const val MAX_BYTES = 1L * 1024 * 1024
         private const val MIN_SERVICES = 3

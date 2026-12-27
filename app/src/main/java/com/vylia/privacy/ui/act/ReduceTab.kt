@@ -18,8 +18,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.annotation.StringRes
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.text.TextAutoSize
-import androidx.compose.material3.LocalTextStyle
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.ui.unit.TextUnit
+import com.vylia.privacy.ui.components.TabLabelPadding
+import com.vylia.privacy.ui.components.commonTabFontSize
 import androidx.compose.material3.SecondaryTabRow
 import androidx.compose.material3.SecondaryScrollableTabRow
 import androidx.compose.material3.Tab
@@ -102,25 +104,26 @@ internal fun ReduceTab(
     val sections = ManageSection.visible(BuildConfig.SHIELD_ENABLED, advanced)
     val current = section.takeIf { it in sections } ?: ManageSection.PERMISSIONS
     Column {
-        val tabs: @Composable () -> Unit = {
-            sections.forEach { entry ->
+        val titles = sections.map { stringResource(it.title) }
+        val tabs: @Composable (fontSize: TextUnit) -> Unit = { fontSize ->
+            sections.forEachIndexed { index, entry ->
                 Tab(
                     selected = current == entry,
                     onClick = { onSection(entry) },
-                    text = {
-                        Text(
-                            stringResource(entry.title),
-                            maxLines = 1,
-                            softWrap = false,
-                            autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = LocalTextStyle.current.fontSize),
-                        )
-                    },
+                    text = { Text(titles[index], fontSize = fontSize, maxLines = 1, softWrap = false) },
                 )
             }
         }
         // Cinq sous-onglets (mode Avancé avec le bouclier) ne tiennent pas en largeur : la barre défile.
-        if (sections.size > 4) SecondaryScrollableTabRow(selectedTabIndex = sections.indexOf(current), edgePadding = 8.dp, tabs = tabs)
-        else SecondaryTabRow(selectedTabIndex = sections.indexOf(current), tabs = tabs)
+        if (sections.size > 4) {
+            SecondaryScrollableTabRow(selectedTabIndex = sections.indexOf(current), edgePadding = 8.dp) {
+                tabs(MaterialTheme.typography.titleSmall.fontSize)
+            }
+        } else BoxWithConstraints {
+            // Même taille pour tous les libellés : la plus grande à laquelle le plus long tient dans son onglet.
+            val fontSize = commonTabFontSize(titles, maxWidth / sections.size - TabLabelPadding * 2, MaterialTheme.typography.titleSmall)
+            SecondaryTabRow(selectedTabIndex = sections.indexOf(current)) { tabs(fontSize) }
+        }
         when (current) {
             ManageSection.PERMISSIONS -> RevocationsList(revocations)
             ManageSection.REMOVALS -> RemovalsList(removals, usage)

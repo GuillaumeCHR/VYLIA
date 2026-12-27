@@ -9,6 +9,8 @@
 /shield/build/
 /scoring/build/
 /directory-cli/build/
+/privacy-report-cli/build/
+/scoring-fixtures/build/
 /captures/
 .externalNativeBuild/
 .cxx/

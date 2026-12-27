@@ -1,5 +1,6 @@
 package com.vylia.privacy.domain.security
 
+import com.vylia.privacy.domain.shield.DomainName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
@@ -39,7 +40,6 @@ object MvtIndicators {
     private val PATH = Regex("[A-Za-z0-9._/-]{1,300}")
     private val PATTERN = Regex("""^\[\s*([\w\-]+:[\w.\-]+)\s*=\s*'([^']*)'\s*]$""")
     private val CERTIFICATE = Regex("[0-9a-f]{40}|[0-9a-f]{64}")
-    private val DOMAIN = Regex("^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$")
 
     /** Nom affiché (fiche, alerte, bouclier) : les mêmes noms courts que l'outil, sinon le nom de l'index raccourci. */
     private val SHORT_NAMES = mapOf(
@@ -71,7 +71,16 @@ object MvtIndicators {
     fun shortName(name: String): String = SHORT_NAMES[name]
         ?: Untrusted.text(name.removeSuffix(" Indicators of Compromise").removeSuffix(" Spyware"), 80)
 
-    fun isProtected(domain: String): Boolean = NEVER_BLOCK.any { domain == it || domain.endsWith(".$it") }
+    /** Le domaine ou l'un de ses parents est dans [NEVER_BLOCK] (recherche par suffixe, sans parcourir la liste). */
+    fun isProtected(domain: String): Boolean {
+        if (domain in NEVER_BLOCK) return true
+        var dot = domain.indexOf('.')
+        while (dot >= 0) {
+            if (domain.substring(dot + 1) in NEVER_BLOCK) return true
+            dot = domain.indexOf('.', dot + 1)
+        }
+        return false
+    }
 
     /** Les campagnes de `indicators.yaml` (format simple et stable, lu sans bibliothèque YAML). */
     fun parseIndex(yaml: String): List<Source> = yaml.split("\n  -\n").drop(1).take(MAX_CAMPAIGNS).mapNotNull { block ->
@@ -101,7 +110,7 @@ object MvtIndicators {
             when (match.groupValues[1]) {
                 "app:id" -> if (Untrusted.isPackage(value)) packages += value
                 "app:cert.sha1", "app:cert.sha256" -> value.lowercase().replace(":", "").takeIf(CERTIFICATE::matches)?.let { certificates += it }
-                "domain-name:value" -> value.lowercase().trimEnd('.').takeIf { DOMAIN.matches(it) && !isProtected(it) }?.let { domains += it }
+                "domain-name:value" -> value.lowercase().trimEnd('.').takeIf { DomainName.isValid(it) && !isProtected(it) }?.let { domains += it }
             }
             if (packages.size + certificates.size + domains.size >= MAX_PER_CAMPAIGN) break
         }

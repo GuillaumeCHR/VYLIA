@@ -51,7 +51,7 @@ class DexTrackerAnalyzer(
                 ZipFile(path).use { zip ->
                     val storedOffsets by lazy(LazyThreadSafetyMode.NONE) { StoredZipEntries.dataOffsets(apk.channel) }
                     for (entry in zip.entries()) {
-                        if (!DEX_ENTRY.matches(entry.name)) continue
+                        if (!isDexEntry(entry.name)) continue
                         currentCoroutineContext().ensureActive()
                         val storedOffset = if (entry.method == ZipEntry.STORED) storedOffsets[entry.name] else null
                         val dex = when {
@@ -93,9 +93,18 @@ class DexTrackerAnalyzer(
         }
     }
 
-    private companion object {
-        val DEX_ENTRY = Regex("classes\\d*\\.dex")
-        const val MAX_IN_MEMORY = 16L * 1024 * 1024
-        const val COPY_BUFFER = 64 * 1024
+    internal companion object {
+        /**
+         * `classes.dex`, `classes2.dex`… Comparaison simple plutôt qu'une expression : elle est faite pour chaque
+         * fichier de chaque APK, soit des centaines de milliers par analyse, et l'expression coûtait un dixième du
+         * processeur de l'analyse.
+         */
+        fun isDexEntry(name: String): Boolean {
+            if (!name.startsWith("classes") || !name.endsWith(".dex")) return false
+            for (i in 7 until name.length - 4) if (name[i] !in '0'..'9') return false
+            return name.length >= 11
+        }
+        private const val MAX_IN_MEMORY = 16L * 1024 * 1024
+        private const val COPY_BUFFER = 64 * 1024
     }
 }

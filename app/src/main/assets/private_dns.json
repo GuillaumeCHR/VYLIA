@@ -1,7 +1,7 @@
 {
   "format": "vylia-private-dns",
-  "version": 5,
-  "updated": "2026-11-21",
+  "version": 6,
+  "updated": "2026-12-27",
   "resolvers": [
     {
       "id": "quad9",
@@ -12,7 +12,7 @@
       "requires_account": false,
       "website": "https://quad9.net/",
       "privacy_policy": "https://quad9.net/privacy/policy/",
-      "unavailable_countries": [],
+      "unavailable_countries": ["FR", "GP", "MQ", "GF", "RE", "YT", "PM", "BL", "MF", "NC", "PF", "WF"],
       "summary": {
         "en": "Free, run by a non-profit foundation, no account or sign-up.",
         "fr": "Gratuit, géré par une fondation à but non lucratif, sans compte ni inscription."

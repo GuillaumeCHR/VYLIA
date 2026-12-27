@@ -14,8 +14,11 @@ class PrivateDnsTest {
     private val nextdns = bundled.resolvers.single { it.id == "nextdns" }
 
     @Test
-    fun `the bundled list recommends Quad9 first, then offers NextDNS`() {
-        assertEquals(listOf("quad9", "nextdns"), bundled.availableIn("FR").map { it.id })
+    fun `the bundled list recommends Quad9 first, then offers NextDNS, but not Quad9 in France`() {
+        assertEquals(listOf("quad9", "nextdns"), bundled.availableIn("BE").map { it.id })
+        // Quad9 ne répond plus aux adresses françaises depuis le 24 novembre 2026 (décision de justice), outre-mer compris.
+        assertEquals(listOf("nextdns"), bundled.availableIn("FR").map { it.id })
+        assertEquals(listOf("nextdns"), bundled.availableIn("re").map { it.id })
         assertTrue(quad9.recommended)
         assertEquals("dns.quad9.net", quad9.hostnameFor())
         assertTrue(bundled.resolvers.all { it.privacyPolicy.startsWith("https://") })

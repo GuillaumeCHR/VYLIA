@@ -6,7 +6,8 @@
 
 Chaque émulateur démarre sans fenêtre et en lecture seule : rien n'est gardé, l'AVD reste intact. Le script installe
 l'APK, lance l'app, ouvre les cinq onglets et les paramètres, allume le bouclier, vérifie qu'un nom normal se résout
-et qu'un domaine pisteur est bloqué (sans bloquer une régie publicitaire), puis cherche un plantage ou un blocage. Code de sortie 1 si un appareil échoue.
+et qu'un domaine pisteur est bloqué (sans bloquer une régie publicitaire), réinstalle l'APK comme une mise à jour et
+attend que le bouclier se rallume seul (ou, si Android le refuse, la notification qui le propose), puis cherche un plantage ou un blocage. Code de sortie 1 si un appareil échoue.
 Les téléphones branchés ne sont jamais touchés.
 """
 import argparse
@@ -189,6 +190,41 @@ class Device:
         if not ads:
             raise Failure("le bouclier bloque une régie publicitaire")
         self.check_alive()
+
+        # Mise à jour de VYLIA, app en arrière-plan : Android arrête l'app, et le bouclier avec. Il doit se rallumer seul ;
+        # là où Android refuse de démarrer le service depuis l'arrière-plan (Android 8 par exemple), une notification le
+        # propose.
+        if not self.vpn():
+            raise Failure("bouclier allumé, mais Android ne montre pas de VPN")
+        old_pid = self.shell(f"pidof {PACKAGE}")
+        self.shell("input keyevent 3")
+        install = self.adb("install", "-r", str(apk), timeout=240)
+        if install.returncode:
+            raise Failure("réinstallation refusée : " + (install.stdout + install.stderr).decode(errors="replace").strip())
+        outcome = {}
+
+        def back():
+            pid = self.shell(f"pidof {PACKAGE}")
+            if not pid or pid == old_pid:
+                return False
+            if self.vpn():
+                outcome["how"] = "bouclier rallumé"
+            elif self.restore_notification():
+                outcome["how"] = "notification pour le rallumer (démarrage refusé en arrière-plan)"
+            return bool(outcome)
+        self.wait("bouclier rallumé ou notification après la mise à jour", back, 60)
+        if PACKAGE in self.shell("dumpsys window | grep mCurrentFocus"):
+            raise Failure("l'app s'est ouverte : le bouclier doit se rallumer sans elle")
+        self.log(f"après une mise à jour : {outcome['how']}")
+        self.check_alive()
+
+    def vpn(self):
+        """Un VPN connecté : le bouclier est le seul de l'émulateur."""
+        agents = [line for line in self.shell("dumpsys connectivity").splitlines() if "NetworkAgentInfo" in line]
+        return any(re.search(r"\bVPN\b.*CONNECTED", line) for line in agents)
+
+    def restore_notification(self):
+        return f"pkg={PACKAGE} user=UserHandle{{0}} id=5 " in self.shell("dumpsys notification --noredact")
 
 
 def test(device, apk):

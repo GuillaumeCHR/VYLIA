@@ -8,7 +8,10 @@ plugins {
 
 android {
     namespace = "com.vylia.privacy"
-    compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdk {
+        // Compose 1.13 exige l'API 37.1 au moins : version mineure, d'où la forme release(…) { minorApiLevel }.
+        version = release(libs.versions.compileSdk.get().toInt()) { minorApiLevel = libs.versions.compileSdkMinor.get().toInt() }
+    }
 
     defaultConfig {
         // Bouclier (VPN local, module :shield) : à false, Se protéger et la pastille disparaissent, la barre du bas

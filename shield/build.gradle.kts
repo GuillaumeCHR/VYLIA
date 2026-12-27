@@ -8,7 +8,10 @@ plugins {
 
 android {
     namespace = "com.vylia.privacy.shield"
-    compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdk {
+        // Compose 1.13 exige l'API 37.1 au moins : version mineure, d'où la forme release(…) { minorApiLevel }.
+        version = release(libs.versions.compileSdk.get().toInt()) { minorApiLevel = libs.versions.compileSdkMinor.get().toInt() }
+    }
 
     defaultConfig {
         minSdk = libs.versions.minSdk.get().toInt()

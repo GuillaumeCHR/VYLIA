@@ -13,6 +13,8 @@ package com.vylia.privacy.domain.shield
  * - Les exceptions `@@||domaine^` de chaque liste s'appliquent à toutes les sources, sous-domaines compris, même si un
  *   domaine parent est listé ; [NEVER_BLOCK] retire aussi ses domaines des listes.
  * - Un sous-domaine d'un domaine déjà présent est retiré (la recherche se fait par suffixe).
+ * - [extra] : domaines ajoutés par l'app (télémétrie du constructeur), rangés dans « web » avec leur nom ; un domaine
+ *   déjà nommé par Exodus garde le nom d'Exodus. Les exceptions et [NEVER_BLOCK] s'appliquent à eux aussi.
  * - Les domaines non nommés de la liste embarquée ne servent que si une liste active n'a pas encore été téléchargée
  *   ([fallback]) : ils viennent des mêmes listes, dans une version plus ancienne.
  */
@@ -50,6 +52,7 @@ object BlocklistBuilder {
         sources: List<Source>,
         fallback: Boolean,
         exodus: Map<String, Pair<String, ShieldFilter>>? = null,
+        extra: Map<String, String> = emptyMap(),
     ): Result {
         val exceptions = HashSet<String>()
         sources.forEach { exceptions += it.list.exceptions }
@@ -57,7 +60,8 @@ object BlocklistBuilder {
         exceptions += NEVER_BLOCK_ADS
         fun allowed(domain: String) = domain !in exceptions && domain !in NEVER_BLOCK
 
-        val named = (exodus ?: embedded.named).filterKeys(::allowed)
+        val added = extra.filterKeys(DomainName::isValid).mapValues { it.value to ShieldFilter.WEB }
+        val named = (added + (exodus ?: embedded.named)).filterKeys(::allowed)
         val mobileAll = HashSet<String>()
         val webAll = HashSet<String>()
         named.forEach { (domain, value) -> if (value.second == ShieldFilter.MOBILE) mobileAll += domain else webAll += domain }

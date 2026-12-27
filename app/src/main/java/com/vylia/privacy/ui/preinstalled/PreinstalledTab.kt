@@ -21,6 +21,9 @@ import androidx.compose.material3.Checkbox
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Switch
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -65,7 +68,11 @@ private val OriginOrder = listOf(
  * désactivées à part, avec la commande pour les réactiver.
  */
 @Composable
-fun PreinstalledTab(apps: List<AuditedApp>, classification: Map<String, PreinstalledInfo>) {
+fun PreinstalledTab(
+    apps: List<AuditedApp>,
+    classification: Map<String, PreinstalledInfo>,
+    oemTelemetry: OemTelemetryChoice? = null,
+) {
     val context = LocalContext.current
     val resources = LocalResources.current
     var risk by rememberSaveable { mutableStateOf<DisableRisk?>(null) }
@@ -120,6 +127,7 @@ fun PreinstalledTab(apps: List<AuditedApp>, classification: Map<String, Preinsta
                 }
             }
         }
+        oemTelemetry?.let { choice -> item(key = "oem-telemetry") { OemTelemetryCard(choice) } }
         if (rows.isEmpty()) {
             item(key = "empty") { Text(stringResource(R.string.pre_tab_empty), color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
@@ -167,6 +175,44 @@ fun PreinstalledTab(apps: List<AuditedApp>, classification: Map<String, Preinsta
         }
         item(key = "source") {
             Text(stringResource(R.string.pre_source), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+/**
+ * Télémétrie du constructeur du téléphone, que le Bouclier peut bloquer. [shieldOn] : le Bouclier tourne ; sinon le
+ * choix est gardé et s'appliquera quand il sera activé.
+ */
+data class OemTelemetryChoice(
+    val brand: String,
+    val domains: Int,
+    val blocked: Boolean,
+    val shieldOn: Boolean,
+    val onBlocked: (Boolean) -> Unit,
+)
+
+@Composable
+private fun OemTelemetryCard(choice: OemTelemetryChoice) {
+    VyliaCard(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                stringResource(R.string.pre_oem_title, choice.brand),
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.semantics { heading() },
+            )
+            Text(pluralStringResource(R.plurals.pre_oem_text, choice.domains, choice.domains, choice.brand), style = MaterialTheme.typography.bodyMedium)
+            Text(stringResource(R.string.pre_oem_spared), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Row(
+                Modifier.fillMaxWidth().toggleable(value = choice.blocked, role = Role.Switch, onValueChange = choice.onBlocked),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(stringResource(R.string.pre_oem_switch), Modifier.weight(1f), fontWeight = FontWeight.Medium)
+                Switch(checked = choice.blocked, onCheckedChange = null)
+            }
+            if (choice.blocked && !choice.shieldOn) {
+                Text(stringResource(R.string.pre_oem_shield_off), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
     }
 }

@@ -40,10 +40,12 @@ import com.vylia.privacy.domain.act.ReductionAdvisor
 import com.vylia.privacy.domain.act.ShieldLeaks
 import com.vylia.privacy.domain.model.AppFilter
 import com.vylia.privacy.domain.model.PrivacyScore
+import com.vylia.privacy.BuildConfig
 import com.vylia.privacy.domain.shield.ShieldStatus
 import com.vylia.privacy.ui.components.ScoreBadge
 import com.vylia.privacy.ui.components.VyliaCard
 import com.vylia.privacy.ui.scan.ScanViewModel
+import com.vylia.privacy.ui.preinstalled.OemTelemetryChoice
 import com.vylia.privacy.ui.preinstalled.PreinstalledTab
 
 import androidx.compose.ui.text.style.TextAlign
@@ -131,7 +133,15 @@ fun ManageScreen(
                     )
                 },
                 advanced = state.advancedMode,
-                preinstalled = { PreinstalledTab(state.scannedApps, state.preinstalled) },
+                preinstalled = {
+                    val blocked by actViewModel.blockOemTelemetry.collectAsStateWithLifecycle()
+                    val shield by actViewModel.shield.collectAsStateWithLifecycle()
+                    val brand = remember { actViewModel.oemBrand }
+                    val choice = brand?.takeIf { BuildConfig.SHIELD_ENABLED }?.let {
+                        OemTelemetryChoice(it.name, it.domains.size, blocked, shield.status == ShieldStatus.ON, actViewModel::setBlockOemTelemetry)
+                    }
+                    PreinstalledTab(state.scannedApps, state.preinstalled, choice)
+                },
             )
         }
     }

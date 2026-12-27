@@ -33,6 +33,22 @@ class BlocklistBuilderTest {
     }
 
     @Test
+    fun `ajoute les domaines de l'app avec leur nom, sans passer outre les exceptions`() {
+        val extra = mapOf(
+            "metrics.oem.example.com" to "Samsung",
+            "app-measurement.example.com" to "Samsung",
+            "allowed.example.org" to "Samsung",
+            "pas un domaine" to "Samsung",
+        )
+        val list = BlocklistBuilder.build(embedded, listOf(web, mobile), fallback = false, extra = extra).blocklist
+        assertEquals(BlockMatch("metrics.oem.example.com", ShieldFilter.WEB, "Samsung"), list.match("metrics.oem.example.com"))
+        // Un domaine déjà nommé par Exodus garde son nom ; une exception reste une exception.
+        assertEquals("Firebase Analytics", list.match("app-measurement.example.com")?.trackerName)
+        assertNull(list.match("allowed.example.org"))
+        assertNull(BlocklistBuilder.build(embedded, listOf(web, mobile), fallback = false).blocklist.match("metrics.oem.example.com"))
+    }
+
+    @Test
     fun `dedoublonne les sous-domaines`() {
         val result = BlocklistBuilder.build(embedded, listOf(web, mobile), fallback = false)
         // web : tracker.example.com et app-measurement (sub.tracker retiré, admob est mobile) ; mobile : vide.

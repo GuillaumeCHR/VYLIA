@@ -913,7 +913,7 @@
     <string name="about_license_trademarks">The VYLIA and Yogi Studio names, their logos and the app icon are not covered by the licence. The Exodus Privacy logo belongs to the Exodus Privacy association.</string>
     <string name="about_uad">The preinstalled apps list (origin, risk of disabling, descriptions) comes from Universal Android Debloater Next Generation (UAD-ng), by the Universal Debloater Alliance, under GPL v3. It is built into the app and updated in Settings › Databases.</string>
     <string name="about_font">The VYLIA name is set in Unbounded, by The Unbounded Project Authors, under the SIL Open Font License 1.1.</string>
-    <string name="about_shield_lists">The VYLIA Shield filters DNS requests with public lists, built into the app and updated in Settings › Databases: Exodus Privacy (ODbL 1.0), EasyPrivacy by the EasyList authors (GPL v3) and, if you add it, AdGuard\'s CNAME trackers list (MIT). It blocks trackers, not ads. Blocked domains are named with AdGuard companiesdb (CC BY-SA 4.0). VYLIA is neither affiliated with nor endorsed by these projects.</string>
+    <string name="about_shield_lists">The VYLIA Shield filters DNS requests with public lists, built into the app and updated in Settings › Databases: Exodus Privacy (ODbL 1.0), EasyPrivacy by the EasyList authors (GPL v3) and, if you add it, AdGuard\'s CNAME trackers list (MIT) and an extract of HaGeZi\'s manufacturer telemetry lists (GPL v3). It blocks trackers, not ads. Blocked domains are named with AdGuard companiesdb (CC BY-SA 4.0). VYLIA is neither affiliated with nor endorsed by these projects.</string>
     <string name="about_source">Source code: %1$s</string>
     <string name="about_source_button">View the source code</string>
     <string name="about_privacy_policy_button">Privacy policy</string>
@@ -1346,6 +1346,14 @@
     <string name="credits_debloat">Bulky items removal</string>
     <string name="credits_debloat_name">Universal Android Debloater (UAD-ng) and its community</string>
     <string name="credits_debloat_note">They sorted thousands of preinstalled apps, from “safe to remove” to “really, don\'t”. VYLIA reads their list, on your phone.</string>
+    <string name="pre_oem_title">%1$s telemetry</string>
+    <string name="pre_oem_switch">Block with the Shield</string>
+    <string name="pre_oem_spared">System updates, your account, the store and ads are not affected.</string>
+    <string name="pre_oem_shield_off">Takes effect while the Shield is on (Filter tab).</string>
+    <plurals name="pre_oem_text">
+        <item quantity="one">Your phone\'s system sends usage statistics to %2$s. The Shield can block the %1$d domain that collects them.</item>
+        <item quantity="other">Your phone\'s system sends usage statistics to %2$s. The Shield can block the %1$d domains that collect them.</item>
+    </plurals>
     <plurals name="pre_select_copy">
         <item quantity="one">Copy the command (%1$d app)</item>
         <item quantity="other">Copy the commands (%1$d apps)</item>

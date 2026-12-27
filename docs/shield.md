@@ -73,6 +73,7 @@ Sources :
 | Exodus Privacy (`network_signature`) | ODbL | ~540 | traqueurs nommés ; depuis la base Exodus téléchargée par l'app (`ExodusShieldDomains`), catégories complétées par `exodus_category_overrides.json` |
 | EasyPrivacy | GPL v3 / CC BY-SA 3.0 | 43 351 | pistage des sites et des apps |
 | AdGuard CNAME trackers | MIT | 306 600 | **proposée** (2,4 Mo compressés) : traqueurs déguisés en sous-domaine, +10 000 domaines |
+| HaGeZi native tracker (extrait VYLIA, `oem_telemetry.json`) | GPL v3 | 4 à 71 par marque | **option, désactivée par défaut** (Gérer › Préinstallées) : télémétrie du constructeur, pour la seule marque du téléphone (Samsung, Xiaomi, Huawei, OPPO/realme/OnePlus, vivo), nommée d'après lui dans les derniers blocages ; ajoutée par l'app (`ShieldController.extraDomains`) sans passer outre les exceptions |
 
 Retirées le 2026-11-14 (listes de publicité) : AdGuard DNS filter (189 910 domaines, qui reprend EasyList), EasyList,
 AdGuard Mobile Ads et AdGuard French. Mesure sur un téléphone de 108 apps : score de l'appareil avec bouclier 83 → 79

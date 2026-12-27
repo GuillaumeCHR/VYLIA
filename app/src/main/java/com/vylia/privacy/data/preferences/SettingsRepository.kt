@@ -127,6 +127,15 @@ class SettingsRepository(context: Context) {
         _updateBeforeScan.value = enabled
     }
 
+    /** Le Bouclier bloque la télémétrie du constructeur du téléphone (Gérer › Préinstallées), désactivé d'office. */
+    private val _blockOemTelemetry = MutableStateFlow(prefs.getBoolean(KEY_BLOCK_OEM_TELEMETRY, false))
+    val blockOemTelemetry: StateFlow<Boolean> = _blockOemTelemetry.asStateFlow()
+
+    fun setBlockOemTelemetry(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_BLOCK_OEM_TELEMETRY, enabled).apply()
+        _blockOemTelemetry.value = enabled
+    }
+
     /** Ne télécharger les bases qu'en Wi-Fi (réseau non facturé), lors de la mise à jour automatique. */
     private val _updateWifiOnly = MutableStateFlow(prefs.getBoolean(KEY_UPDATE_WIFI_ONLY, true))
     val updateWifiOnly: StateFlow<Boolean> = _updateWifiOnly.asStateFlow()
@@ -174,6 +183,7 @@ class SettingsRepository(context: Context) {
     companion object {
         private const val KEY_CARD_STYLE = "card_style"
         private const val KEY_UPDATE_BEFORE_SCAN = "update_before_scan"
+        private const val KEY_BLOCK_OEM_TELEMETRY = "block_oem_telemetry"
         private const val KEY_UPDATE_WIFI_ONLY = "update_wifi_only"
         private const val KEY_LAST_AUTO_UPDATE = "last_auto_update"
         private const val KEY_INSTALL_ALERTS = "install_alerts"

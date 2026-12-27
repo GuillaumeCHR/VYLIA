@@ -943,7 +943,7 @@
     <string name="about_license_trademarks">Les noms VYLIA et Yogi Studio, leurs logos et l\'icône de l\'application ne sont pas couverts par la licence. Le logo Exodus Privacy appartient à l\'association Exodus Privacy.</string>
     <string name="about_uad">La liste des apps préinstallées (origine, risque à la désactivation, descriptions) vient d\'Universal Android Debloater Next Generation (UAD-ng), de l\'Universal Debloater Alliance, sous GPL v3. Elle est intégrée à l\'app et mise à jour dans Paramètres › Bases de données. Ses descriptions sont traduites en français par VYLIA, sous la même licence.</string>
     <string name="about_font">Le nom VYLIA est composé en Unbounded, de The Unbounded Project Authors, sous SIL Open Font License 1.1.</string>
-    <string name="about_shield_lists">Le bouclier VYLIA filtre les requêtes DNS avec des listes publiques, intégrées à l\'app et mises à jour dans Paramètres › Bases de données : Exodus Privacy (ODbL 1.0), EasyPrivacy des auteurs d\'EasyList (GPL v3) et, si vous l\'ajoutez, la liste des traqueurs CNAME d\'AdGuard (MIT). Il bloque les traqueurs, pas les publicités. Les domaines bloqués sont nommés grâce à AdGuard companiesdb (CC BY-SA 4.0). VYLIA n\'est ni affiliée à ces projets ni approuvée par eux.</string>
+    <string name="about_shield_lists">Le bouclier VYLIA filtre les requêtes DNS avec des listes publiques, intégrées à l\'app et mises à jour dans Paramètres › Bases de données : Exodus Privacy (ODbL 1.0), EasyPrivacy des auteurs d\'EasyList (GPL v3) et, si vous l\'ajoutez, la liste des traqueurs CNAME d\'AdGuard (MIT) et un extrait des listes de télémétrie des constructeurs de HaGeZi (GPL v3). Il bloque les traqueurs, pas les publicités. Les domaines bloqués sont nommés grâce à AdGuard companiesdb (CC BY-SA 4.0). VYLIA n\'est ni affiliée à ces projets ni approuvée par eux.</string>
     <string name="about_source">Code source : %1$s</string>
     <string name="about_source_button">Voir le code source</string>
     <string name="about_privacy_policy_button">Règles de confidentialité</string>
@@ -1398,6 +1398,15 @@
     <string name="credits_debloat">Déménagement des encombrants</string>
     <string name="credits_debloat_name">Universal Android Debloater (UAD-ng) et sa communauté</string>
     <string name="credits_debloat_note">Ont classé des milliers d\'apps préinstallées, de « sans risque » à « surtout pas ». VYLIA lit leur liste, sur votre téléphone.</string>
+    <string name="pre_oem_title">Télémétrie %1$s</string>
+    <string name="pre_oem_switch">Bloquer avec le Bouclier</string>
+    <string name="pre_oem_spared">Les mises à jour du système, votre compte, la boutique et les publicités ne sont pas touchés.</string>
+    <string name="pre_oem_shield_off">S\'applique quand le Bouclier est activé (onglet Filtrer).</string>
+    <plurals name="pre_oem_text">
+        <item quantity="one">Le système de votre téléphone envoie des statistiques d\'usage à %2$s. Le Bouclier peut bloquer le domaine qui les recueille (%1$d).</item>
+        <item quantity="many">Le système de votre téléphone envoie des statistiques d\'usage à %2$s. Le Bouclier peut bloquer les %1$d domaines qui les recueillent.</item>
+        <item quantity="other">Le système de votre téléphone envoie des statistiques d\'usage à %2$s. Le Bouclier peut bloquer les %1$d domaines qui les recueillent.</item>
+    </plurals>
     <plurals name="pre_select_copy">
         <item quantity="one">Copier la commande (%1$d app)</item>
         <item quantity="many">Copier les commandes (%1$d apps)</item>

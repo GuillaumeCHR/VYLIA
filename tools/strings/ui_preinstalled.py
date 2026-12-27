@@ -122,8 +122,17 @@ S = [
   "Universal Android Debloater (UAD-ng) et sa communauté"),
  ("credits_debloat_note", "They sorted thousands of preinstalled apps, from “safe to remove” to “really, don't”. VYLIA reads their list, on your phone.",
   "Ont classé des milliers d'apps préinstallées, de « sans risque » à « surtout pas ». VYLIA lit leur liste, sur votre téléphone."),
+ ("pre_oem_title", "%1$s telemetry",
+  "Télémétrie %1$s"),
+ ("pre_oem_switch", "Block with the Shield",
+  "Bloquer avec le Bouclier"),
+ ("pre_oem_spared", "System updates, your account, the store and ads are not affected.",
+  "Les mises à jour du système, votre compte, la boutique et les publicités ne sont pas touchés."),
+ ("pre_oem_shield_off", "Takes effect while the Shield is on (Filter tab).",
+  "S'applique quand le Bouclier est activé (onglet Filtrer)."),
 ]
 
 P = [
+ ("pre_oem_text", ("Your phone's system sends usage statistics to %2$s. The Shield can block the %1$d domain that collects them.", "Your phone's system sends usage statistics to %2$s. The Shield can block the %1$d domains that collect them."), ("Le système de votre téléphone envoie des statistiques d'usage à %2$s. Le Bouclier peut bloquer le domaine qui les recueille (%1$d).", "Le système de votre téléphone envoie des statistiques d'usage à %2$s. Le Bouclier peut bloquer les %1$d domaines qui les recueillent.")),
  ("pre_select_copy", ("Copy the command (%1$d app)", "Copy the commands (%1$d apps)"), ("Copier la commande (%1$d app)", "Copier les commandes (%1$d apps)")),
 ]

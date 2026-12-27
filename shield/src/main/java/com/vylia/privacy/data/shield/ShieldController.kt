@@ -235,6 +235,13 @@ class ShieldController(
     private var spywareDomains: Map<String, String>? = null
 
     /**
+     * Domaines que l'app ajoute à la liste, avec le nom affiché à chaque blocage (télémétrie du constructeur, si
+     * l'utilisateur l'a demandé). Lus à chaque [rebuild] : changer le choix demande une recompilation.
+     */
+    @Volatile
+    var extraDomains: () -> Map<String, String> = { emptyMap() }
+
+    /**
      * Domaines de logiciels espions téléchargés par l'app (indicateurs MVT), à la place de ceux de la liste embarquée ;
      * `null` revient à la liste embarquée. Pris en compte tout de suite, même bouclier actif.
      */
@@ -250,7 +257,7 @@ class ShieldController(
      * traqueurs nommés ; `null` garde ceux de la liste embarquée. Renvoie le nombre de domaines. Appel bloquant.
      */
     fun rebuild(exodus: List<com.vylia.privacy.domain.shield.ExodusNetworkTracker>? = null): Int {
-        val result = lists.compile(enabledLists(), { embeddedSnapshot() }, exodus)
+        val result = lists.compile(enabledLists(), { embeddedSnapshot() }, exodus, extraDomains())
         val size = result.web + result.mobile
         prefs.edit().putInt(KEY_SIZE, size).apply()
         synchronized(this) { if (blocklist != null) blocklist = base() }

@@ -74,6 +74,15 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/vylia_widget_info" />
         </receiver>
+        <!-- Mise à jour de VYLIA : rallume le bouclier s'il était allumé. Android seul envoie cette annonce. -->
+        <receiver
+            android:name=".ui.notifications.PackageReplacedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
         <!-- Bouton du bouclier du widget : non exporté, seul le PendingIntent de VYLIA l'atteint. -->
         <receiver
             android:name=".ui.widget.WidgetShieldReceiver"

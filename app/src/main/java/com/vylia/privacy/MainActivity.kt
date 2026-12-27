@@ -18,6 +18,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.vylia.privacy.ui.notifications.ShieldRestoreNotification
 import com.vylia.privacy.ui.scan.ScanViewModel
 import com.vylia.privacy.ui.settings.AppLanguage
 import com.vylia.privacy.ui.main.MainScreen
@@ -31,6 +32,11 @@ class MainActivity : AppCompatActivity() {
         val settings = (application as VyliaApplication).container.settingsRepository
         AppLanguage.applyDefault(settings)
         enableEdgeToEdge()
+        if (savedInstanceState == null && BuildConfig.SHIELD_ENABLED) {
+            // Bouclier arrêté sans que l'utilisateur le coupe (mise à jour de VYLIA, app arrêtée par Android) : rallumé.
+            (application as VyliaApplication).container.shieldController.restore()
+            ShieldRestoreNotification.cancel(this)
+        }
         setContent {
             val cardStyle by settings.cardStyle.collectAsStateWithLifecycle()
             VyliaTheme { CompositionLocalProvider(LocalCardStyle provides cardStyle) {

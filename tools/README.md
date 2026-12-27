@@ -9,7 +9,7 @@ python3 tools/release/android_smoke.py
 
 `android_smoke.py` installe l'APK release (minifié, celui qui est publié) sur deux émulateurs, Android 8.0 (le plus
 ancien pris en charge) et Android 16 : lancement, cinq onglets, paramètres, bouclier allumé, traqueur bloqué, site
-normal et régie publicitaire accessibles, aucun plantage. Environ une minute. Captures et journaux dans
+normal et régie publicitaire accessibles, bouclier rallumé seul après une mise à jour (ou notification si Android le refuse), aucun plantage. Environ une minute. Captures et journaux dans
 `app/build/android-smoke/`. **Ne pas publier si le code de sortie n'est pas 0.** Les émulateurs sont lancés en lecture
 seule, et les téléphones branchés ne sont pas touchés.
 

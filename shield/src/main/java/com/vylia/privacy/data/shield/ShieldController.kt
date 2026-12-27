@@ -49,6 +49,21 @@ sealed interface ShieldTapResult {
     data class ShowBypass(val bypass: ShieldBypass) : ShieldTapResult
 }
 
+/** Résultat de [ShieldController.restore]. */
+enum class ShieldRestore {
+    /** Éteint par l'utilisateur, ou jamais allumé : rien à faire. */
+    NOT_WANTED,
+
+    /** Déjà allumé ou en cours d'allumage. */
+    RUNNING,
+
+    /** Rallumé. */
+    STARTED,
+
+    /** À rallumer, mais il faut l'utilisateur : accord VPN, autre VPN, ou démarrage refusé en arrière-plan. */
+    NEEDS_USER,
+}
+
 /**
  * Point d'entrée du Bouclier VYLIA pour l'interface et pour [ShieldVpnService] (même processus) : état en direct,
  * compteur de requêtes bloquées, liste de blocage chargée une seule fois.
@@ -277,7 +292,9 @@ class ShieldController(
         context.startService(Intent(context, ShieldVpnService::class.java).setAction(ShieldVpnService.ACTION_START))
     }
 
+    /** Arrêt demandé par l'utilisateur : le bouclier ne sera plus rallumé de lui-même. */
     fun stop() {
+        setWanted(false)
         context.startService(Intent(context, ShieldVpnService::class.java).setAction(ShieldVpnService.ACTION_STOP))
     }
 
@@ -340,7 +357,37 @@ class ShieldController(
     /** Lu par le VPN à chaque requête. */
     internal fun isPaused(): Boolean = _state.value.isPaused(System.currentTimeMillis())
 
+    /**
+     * Rallume le bouclier s'il était allumé et qu'il s'est arrêté sans que l'utilisateur le coupe : mise à jour de
+     * VYLIA (Android arrête l'app sans prévenir le service), ou app arrêtée par Android. Un autre VPN qui a pris la place
+     * ou un arrêt demandé l'en empêchent.
+     */
+    fun restore(): ShieldRestore {
+        if (!prefs.getBoolean(KEY_WANTED, false)) return ShieldRestore.NOT_WANTED
+        val status = _state.value.status
+        if (status == ShieldStatus.ON || status == ShieldStatus.STARTING) return ShieldRestore.RUNNING
+        if (consentIntent() != null || otherVpnActive()) return ShieldRestore.NEEDS_USER
+        return try {
+            start()
+            ShieldRestore.STARTED
+        } catch (_: IllegalStateException) {
+            // Android refuse parfois de démarrer un service depuis l'arrière-plan.
+            _state.update { it.copy(status = status) }
+            ShieldRestore.NEEDS_USER
+        }
+    }
+
+    private fun setWanted(wanted: Boolean) {
+        if (prefs.getBoolean(KEY_WANTED, false) != wanted) prefs.edit().putBoolean(KEY_WANTED, wanted).apply()
+    }
+
     internal fun onStatus(status: ShieldStatus) {
+        // Allumé : à rallumer après une mise à jour. Évincé par un autre VPN, ou coupé dans les réglages d'Android : non.
+        when (status) {
+            ShieldStatus.ON -> setWanted(true)
+            ShieldStatus.REVOKED -> setWanted(false)
+            else -> Unit
+        }
         _state.update {
             when {
                 status == ShieldStatus.ON && it.status != ShieldStatus.ON -> it.copy(status = status, blockedSession = 0, pausedUntil = null)
@@ -396,6 +443,7 @@ class ShieldController(
         private const val KEY_LIST = "list_"
         private const val KEY_EXCEPTIONS = "exceptions"
         private const val KEY_SIZE = "domain_count"
+        private const val KEY_WANTED = "wanted_on"
         /** Le total est écrit toutes les [SAVE_EVERY] requêtes bloquées, et à l'arrêt du bouclier. */
         private const val SAVE_EVERY = 25
     }

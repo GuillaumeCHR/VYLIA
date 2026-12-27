@@ -397,6 +397,10 @@
     <string name="shield_other_vpn">Un autre VPN est actif : activer le bouclier le remplacera.</string>
     <string name="shield_limits">Limites : les apps qui chiffrent elles-mêmes leur DNS (certains navigateurs) échappent au bouclier, et bloquer un traqueur peut parfois casser une fonction : si une app se comporte mal, désactivez le bouclier.</string>
     <string name="shield_always_on">Pour qu\'il reste actif après un redémarrage, activez « VPN permanent » pour VYLIA dans les réglages VPN d\'Android, mais laissez « Bloquer les connexions sans VPN » décoché : le bouclier ne transporte que le DNS, cette option couperait Internet.</string>
+    <string name="notif_channel_shield">Bouclier</string>
+    <string name="notif_channel_shield_description">Quand le bouclier n\'a pas pu se rallumer seul après une mise à jour de VYLIA.</string>
+    <string name="notif_shield_stopped_title">Bouclier arrêté par la mise à jour</string>
+    <string name="notif_shield_stopped_text">Touchez pour le rallumer.</string>
     <string name="shield_vpn_settings">Réglages VPN</string>
     <string name="shield_pause">Pause %1$d min</string>
     <string name="shield_pause_shorter">Pause plus courte</string>

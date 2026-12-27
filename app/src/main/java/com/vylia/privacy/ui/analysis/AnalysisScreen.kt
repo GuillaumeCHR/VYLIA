@@ -47,6 +47,7 @@ import androidx.compose.ui.res.stringResource
 import com.vylia.privacy.R
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ShowChart
+import androidx.compose.material.icons.filled.Dashboard
 import com.vylia.privacy.ui.components.categoryName
 import com.vylia.privacy.ui.components.currentLocale
 import com.vylia.privacy.ui.components.formatted
@@ -86,9 +87,14 @@ fun AnalysisScreen(
         style = MaterialTheme.typography.headlineMedium,
         modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp),
     )
-    // Deux vues : l'état actuel de l'appareil, et son suivi dans le temps (icône de graphique).
+    // Deux vues : l'état actuel de l'appareil (icône de tableau de bord), et son suivi dans le temps (icône de graphique).
     PrimaryTabRow(selectedTabIndex = tab.ordinal) {
-        Tab(selected = tab == AnalyzeSection.OVERVIEW, onClick = { onTab(AnalyzeSection.OVERVIEW) }, text = { Text(stringResource(R.string.analysis_tab_overview)) })
+        Tab(
+            selected = tab == AnalyzeSection.OVERVIEW,
+            onClick = { onTab(AnalyzeSection.OVERVIEW) },
+            text = { Text(stringResource(R.string.analysis_tab_overview)) },
+            icon = { Icon(Icons.Default.Dashboard, contentDescription = null) },
+        )
         Tab(
             selected = tab == AnalyzeSection.TRACKING,
             onClick = { onTab(AnalyzeSection.TRACKING) },

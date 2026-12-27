@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -63,7 +64,12 @@ fun CelebrateScreen(
     Column(modifier = modifier.fillMaxSize()) {
         ActHeader(R.string.celebrate_title, null)
         PrimaryTabRow(selectedTabIndex = if (sharing) 1 else 0) {
-            Tab(selected = !sharing, onClick = { sharing = false }, text = { Text(stringResource(R.string.celebrate_tab_rewards)) })
+            Tab(
+                selected = !sharing,
+                onClick = { sharing = false },
+                text = { Text(stringResource(R.string.celebrate_tab_rewards)) },
+                icon = { Icon(Icons.Default.EmojiEvents, contentDescription = null) },
+            )
             Tab(
                 selected = sharing,
                 onClick = { sharing = true },

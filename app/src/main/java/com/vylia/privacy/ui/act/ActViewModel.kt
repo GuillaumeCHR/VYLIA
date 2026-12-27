@@ -37,7 +37,7 @@ class ActViewModel(
     private val databases: com.vylia.privacy.data.databases.DatabaseCenter,
     private val companies: com.vylia.privacy.data.databases.CompaniesRepository,
     private val lighterVariants: com.vylia.privacy.data.alternatives.LighterVariantsRepository,
-    private val oemTelemetry: com.vylia.privacy.data.preinstalled.OemTelemetryRepository,
+    private val hagezi: com.vylia.privacy.data.hagezi.HageziRepository,
     private val settings: com.vylia.privacy.data.preferences.SettingsRepository,
 ) : ViewModel() {
 
@@ -59,13 +59,42 @@ class ActViewModel(
     }
 
     /** Marque du téléphone dont le Bouclier peut bloquer la télémétrie ; `null` si aucune liste ne la couvre. */
-    val oemBrand: com.vylia.privacy.domain.preinstalled.OemTelemetry.Brand? get() = oemTelemetry.phoneBrand
+    val oemBrand: com.vylia.privacy.domain.hagezi.HageziExtract.Brand? get() = hagezi.phoneBrand
 
     val blockOemTelemetry: StateFlow<Boolean> = settings.blockOemTelemetry
 
     /** Ajoute ou retire la télémétrie du constructeur de la liste du Bouclier, puis la recompile. */
     fun setBlockOemTelemetry(enabled: Boolean) {
         settings.setBlockOemTelemetry(enabled)
+        rebuildShield()
+    }
+
+    /** Nombre de serveurs de DNS chiffré que le Bouclier peut bloquer. */
+    val dohCount: Int get() = hagezi.extract.doh.size
+
+    val blockDnsBypass: StateFlow<Boolean> = settings.blockDnsBypass
+
+    fun setBlockDnsBypass(enabled: Boolean) {
+        settings.setBlockDnsBypass(enabled)
+        rebuildShield()
+    }
+
+    /** Apps installées dont le Bouclier peut bloquer le pistage intégré. */
+    private val _trackedApps = MutableStateFlow<List<com.vylia.privacy.domain.hagezi.HageziExtract.App>>(emptyList())
+    val trackedApps: StateFlow<List<com.vylia.privacy.domain.hagezi.HageziExtract.App>> = _trackedApps.asStateFlow()
+
+    val blockAppTrackers: StateFlow<Set<String>> = settings.blockAppTrackers
+
+    fun setBlockAppTrackers(id: String, enabled: Boolean) {
+        settings.setBlockAppTrackers(id, enabled)
+        rebuildShield()
+    }
+
+    /** Serveur DNS privé lors de la dernière compilation : s'il change, le serveur épargné change aussi. */
+    private var compiledPrivateDns: String? = privateDns.configuredHostname()
+
+    private fun rebuildShield() {
+        compiledPrivateDns = privateDns.configuredHostname()
         viewModelScope.launch {
             runCatching { databases.rebuildShield() }
             _blocklistSize.value = withContext(Dispatchers.IO) { runCatching { shieldController.domainCount() }.getOrNull() }
@@ -93,6 +122,9 @@ class ActViewModel(
 
     fun refreshShieldContext() {
         _otherVpn.value = shieldController.otherVpnActive()
+        viewModelScope.launch { _trackedApps.value = withContext(Dispatchers.IO) { runCatching { hagezi.installedApps() }.getOrDefault(emptyList()) } }
+        // Au retour des réglages, le DNS privé a pu changer : son serveur ne doit jamais rester bloqué.
+        if (settings.blockDnsBypass.value && privateDns.configuredHostname() != compiledPrivateDns) rebuildShield()
     }
 
     val dnsCatalogue: StateFlow<PrivateDnsCatalogue> = privateDns.catalogue
@@ -151,7 +183,7 @@ class ActViewModel(
                     container.databaseCenter,
                     container.companiesRepository,
                     container.lighterVariantsRepository,
-                    container.oemTelemetryRepository,
+                    container.hageziRepository,
                     container.settingsRepository,
                 )
             }

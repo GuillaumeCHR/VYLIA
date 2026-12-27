@@ -81,18 +81,23 @@ le fichier embarqué et celui qu'elle télécharge avec le même code (`UadList.
 le script vérifie seulement qu'il s'agit bien de la liste (au moins 4 000 paquets). Après mise à jour :
 `./gradlew testDebugUnitTest` (`PreinstalledTest` lit la liste embarquée).
 
-## Télémétrie des constructeurs (HaGeZi, extrait)
+## Listes HaGeZi (extrait VYLIA)
 
 ```
-python3 tools/update_oem_telemetry.py              # télécharge les listes native.<marque> de HaGeZi
-python3 tools/update_oem_telemetry.py --from DIR   # à partir de listes déjà téléchargées
+python3 tools/update_hagezi_extract.py              # télécharge les listes de HaGeZi
+python3 tools/update_hagezi_extract.py --from DIR   # à partir de listes déjà téléchargées (native.<nom>.txt, doh.txt)
 ```
 
-Tire des listes « native tracker » de [HaGeZi](https://github.com/hagezi/dns-blocklists) (GPL v3) un **extrait
-prudent** dans `app/src/main/assets/oem_telemetry.json` : seulement les domaines de statistiques, de journaux et de
-pistage, jamais ceux des mises à jour, du compte, de la boutique, des notifications ou des publicités (le bouclier
-bloque des traqueurs, pas des publicités). Le script échoue si une liste paraît tronquée. Relire le résultat avant de
-commiter, puis `./gradlew testDebugUnitTest` (`OemTelemetryTest` lit le fichier embarqué).
+Tire des listes de [HaGeZi](https://github.com/hagezi/dns-blocklists) (GPL v3) `app/src/main/assets/hagezi_extract.json`,
+en trois parties, chacune proposée en option désactivée par défaut :
+- **constructeurs** (listes « native » par marque) et **apps** (TikTok/CapCut, Amazon) : un **extrait prudent**,
+  seulement les domaines de statistiques, de journaux et de pistage de l'éditeur, jamais ceux des mises à jour, du
+  compte, de la boutique, des notifications, de la configuration ou de la publicité (le bouclier bloque des traqueurs,
+  pas des publicités) ;
+- **DNS chiffré** (liste « doh ») : reprise entière, sauf les serveurs du catalogue DNS privé de VYLIA.
+
+Le script échoue si une liste paraît tronquée. Relire le résultat avant de commiter, puis `./gradlew testDebugUnitTest`
+(`HageziExtractTest` lit le fichier embarqué).
 
 ### Traductions françaises des descriptions
 

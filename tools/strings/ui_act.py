@@ -186,6 +186,14 @@ S = [
  ("shield_filter_mobile", "Mobile filtering", "Filtrage mobile"),
  ("shield_filter_mobile_text", "Profiling networks of apps and games (AppLovin, Unity, ironSource…): the profile they build of you is blocked.",
   "Réseaux de profilage des apps et des jeux (AppLovin, Unity, ironSource…) : le profil qu'ils dressent de vous est bloqué."),
+ ("shield_more_title", "Block more", "Bloquer davantage"),
+ ("shield_more_hint", "Off by default: each option can bother an app. If one misbehaves, turn the option off.",
+  "Désactivées d'office : chaque option peut gêner une app. Si l'une fonctionne mal, coupez l'option."),
+ ("shield_doh_title", "Stop apps from going around the Shield", "Empêcher les apps de contourner le Bouclier"),
+ ("shield_doh_text", "Some apps and browsers use their own encrypted DNS and escape the Shield. Blocking the %1$s known servers sends them back through it. An app set to use only its own encrypted DNS will no longer connect: turn that setting off in the app.",
+  "Certaines apps et certains navigateurs utilisent leur propre DNS chiffré et échappent au Bouclier. Bloquer les %1$s serveurs connus les fait repasser par lui. Une app réglée pour n'utiliser que son DNS chiffré ne se connectera plus : coupez ce réglage dans l'app."),
+ ("shield_doh_name", "Encrypted DNS (bypass)", "DNS chiffré (contournement)"),
+ ("shield_app_title", "Built-in tracking: %1$s", "Pistage intégré : %1$s"),
  ("shield_resume", "Resume now", "Reprendre maintenant"),
  ("shield_paused_until", "Paused until %1$s: nothing is blocked, then the Shield resumes by itself.", "En pause jusqu'à %1$s : rien n'est bloqué, puis le bouclier reprend tout seul."),
  ("shield_pause_title", "When to pause it?", "Quand faire une pause ?"),
@@ -244,6 +252,7 @@ S = [
 ]
 
 P = [
+ ("shield_app_text", ("%1$d logging and statistics domain of the app itself, which regular lists miss.", "%1$d logging and statistics domains of the app itself, which regular lists miss."), ("%1$d domaine de journaux et de statistiques propre à l'app, que les listes ordinaires ne couvrent pas.", "%1$d domaines de journaux et de statistiques propres à l'app, que les listes ordinaires ne couvrent pas.")),
  ("shield_recent_count", ("%1$s · %2$d time", "%1$s · %2$d times"), ("%1$s · %2$d fois", "%1$s · %2$d fois")),
  ("lite_trackers", ("%1$d tracker instead of %2$d", "%1$d trackers instead of %2$d"), ("%1$d traqueur au lieu de %2$d", "%1$d traqueurs au lieu de %2$d")),
  ("reduce_revoke_title", ("Revoke %1$d permission", "Revoke %1$d permissions"), ("Retirer %1$d permission", "Retirer %1$d permissions")),

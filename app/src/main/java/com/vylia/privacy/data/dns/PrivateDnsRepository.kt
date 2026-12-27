@@ -64,6 +64,17 @@ class PrivateDnsRepository(private val context: Context) {
         }
     }
 
+    /**
+     * Le serveur DNS privé réglé sur le téléphone, quel que soit le réseau (le VPN du Bouclier n'en porte pas) ;
+     * `null` s'il n'y en a pas.
+     */
+    @Suppress("DEPRECATION")
+    fun configuredHostname(): String? {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) return null
+        val connectivity = context.getSystemService(ConnectivityManager::class.java) ?: return null
+        return connectivity.allNetworks.firstNotNullOfOrNull { connectivity.getLinkProperties(it)?.privateDnsServerName }
+    }
+
     private fun load(): PrivateDnsCatalogue {
         val bundled = bundled()
         if (downloaded.exists()) {

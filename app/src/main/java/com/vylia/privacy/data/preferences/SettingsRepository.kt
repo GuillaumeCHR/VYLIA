@@ -136,6 +136,25 @@ class SettingsRepository(context: Context) {
         _blockOemTelemetry.value = enabled
     }
 
+    /** Le Bouclier bloque les serveurs de DNS chiffré par lesquels une app le contourne (Filtrer), désactivé d'office. */
+    private val _blockDnsBypass = MutableStateFlow(prefs.getBoolean(KEY_BLOCK_DNS_BYPASS, false))
+    val blockDnsBypass: StateFlow<Boolean> = _blockDnsBypass.asStateFlow()
+
+    fun setBlockDnsBypass(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_BLOCK_DNS_BYPASS, enabled).apply()
+        _blockDnsBypass.value = enabled
+    }
+
+    /** Apps dont le Bouclier bloque le pistage intégré (identifiants de l'extrait HaGeZi, Filtrer), aucune d'office. */
+    private val _blockAppTrackers = MutableStateFlow(prefs.getStringSet(KEY_BLOCK_APP_TRACKERS, null)?.toSet().orEmpty())
+    val blockAppTrackers: StateFlow<Set<String>> = _blockAppTrackers.asStateFlow()
+
+    fun setBlockAppTrackers(id: String, enabled: Boolean) {
+        val next = if (enabled) _blockAppTrackers.value + id else _blockAppTrackers.value - id
+        prefs.edit().putStringSet(KEY_BLOCK_APP_TRACKERS, next).apply()
+        _blockAppTrackers.value = next
+    }
+
     /** Ne télécharger les bases qu'en Wi-Fi (réseau non facturé), lors de la mise à jour automatique. */
     private val _updateWifiOnly = MutableStateFlow(prefs.getBoolean(KEY_UPDATE_WIFI_ONLY, true))
     val updateWifiOnly: StateFlow<Boolean> = _updateWifiOnly.asStateFlow()
@@ -184,6 +203,8 @@ class SettingsRepository(context: Context) {
         private const val KEY_CARD_STYLE = "card_style"
         private const val KEY_UPDATE_BEFORE_SCAN = "update_before_scan"
         private const val KEY_BLOCK_OEM_TELEMETRY = "block_oem_telemetry"
+        private const val KEY_BLOCK_DNS_BYPASS = "block_dns_bypass"
+        private const val KEY_BLOCK_APP_TRACKERS = "block_app_trackers"
         private const val KEY_UPDATE_WIFI_ONLY = "update_wifi_only"
         private const val KEY_LAST_AUTO_UPDATE = "last_auto_update"
         private const val KEY_INSTALL_ALERTS = "install_alerts"

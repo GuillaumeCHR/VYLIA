@@ -82,11 +82,11 @@ object AdblockListParser {
                 continue
             }
             HOSTS.matchEntire(rule)?.let { domains += it.groupValues[1]; continue }
-            if (Blocklist.DOMAIN.matches(rule)) { domains += rule; continue }
+            if (DomainName.isValid(rule)) { domains += rule; continue }
             other++
         }
 
-        val valid = domains.filterTo(HashSet()) { Blocklist.DOMAIN.matches(it) && it !in cancelled }
+        val valid = domains.filterTo(HashSet()) { DomainName.isValid(it) && it !in cancelled }
         val checksumValid = checksum?.let { want ->
             val withoutTrailing = (md5.clone() as MessageDigest).digest()
             val withTrailing = md5.apply { update('\n'.code.toByte()) }.digest()
@@ -94,7 +94,7 @@ object AdblockListParser {
         }
         return ParsedList(
             domains = valid,
-            exceptions = exceptions.filterTo(HashSet()) { Blocklist.DOMAIN.matches(it) },
+            exceptions = exceptions.filterTo(HashSet()) { DomainName.isValid(it) },
             ignoredCosmetic = cosmetic,
             ignoredModifiers = modifiers,
             ignoredOther = other,

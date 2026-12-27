@@ -1,5 +1,6 @@
 package com.vylia.privacy.data.shield
 
+import com.vylia.privacy.domain.shield.DomainName
 import android.content.Context
 import android.util.Log
 import com.vylia.privacy.domain.shield.AdblockListParser
@@ -142,8 +143,8 @@ class ShieldListStore(private val context: Context) {
             }
             // Revalidé : l'extrait a pu être écrit par une version moins stricte.
             com.vylia.privacy.domain.shield.ParsedList(
-                domains.filterTo(HashSet()) { Blocklist.DOMAIN.matches(it) },
-                exceptions.filterTo(HashSet()) { Blocklist.DOMAIN.matches(it) },
+                domains.filterTo(HashSet()) { DomainName.isValid(it) },
+                exceptions.filterTo(HashSet()) { DomainName.isValid(it) },
                 0, 0, 0, null, null,
             )
         } catch (e: Exception) {

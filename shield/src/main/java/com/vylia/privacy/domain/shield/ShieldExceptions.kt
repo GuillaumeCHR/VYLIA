@@ -28,7 +28,7 @@ class ShieldExceptions private constructor(val domains: Set<String>) {
     /** Avec [domain] en plus ; inchangé si le domaine est invalide ou si la limite est atteinte. */
     operator fun plus(domain: String): ShieldExceptions {
         val name = domain.trimEnd('.').lowercase()
-        if (!Blocklist.DOMAIN.matches(name) || domains.size >= MAX) return this
+        if (!DomainName.isValid(name) || domains.size >= MAX) return this
         return ShieldExceptions(domains + name)
     }
 

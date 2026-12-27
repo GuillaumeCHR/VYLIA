@@ -62,7 +62,7 @@ class Blocklist(
         web,
         mobile,
         names,
-        domains.entries.asSequence().filter { DOMAIN.matches(it.key) }.take(MAX_SPYWARE)
+        domains.entries.asSequence().filter { DomainName.isValid(it.key) }.take(MAX_SPYWARE)
             .associate { it.key to visibleText(it.value, 100) },
         allow,
     )
@@ -131,7 +131,6 @@ class Blocklist(
         private const val MAX_NAMES = 50_000
         private const val MAGIC = 0x5659424c // « VYBL »
         private const val FORMAT = 2
-        internal val DOMAIN = Regex("^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$")
         private val json = Json { ignoreUnknownKeys = true }
 
         /** Lit `shield_blocklist.json` (voir tools/update_shield_blocklist.py) ; les entrées invalides sont ignorées. */
@@ -151,20 +150,20 @@ class Blocklist(
                 group?.trackers?.forEach { (name, domains) ->
                     val tracker = visibleText(name, 100)
                     domains.forEach {
-                        if (budget > 0 && DOMAIN.matches(it) && rules.put(it, tracker) == null) {
+                        if (budget > 0 && DomainName.isValid(it) && rules.put(it, tracker) == null) {
                             budget--
                             if (filter != null) named.putIfAbsent(it, tracker to filter)
                         }
                     }
                 }
-                group?.domains?.forEach { if (budget > 0 && DOMAIN.matches(it) && !rules.containsKey(it)) { rules[it] = null; budget-- } }
+                group?.domains?.forEach { if (budget > 0 && DomainName.isValid(it) && !rules.containsKey(it)) { rules[it] = null; budget-- } }
                 return rules
             }
             // Les logiciels espions d'abord : le budget de règles ne doit jamais les écarter.
             val spyware = rules(file.groups["spyware"], null)
             val mobile = rules(file.groups["mobile"], ShieldFilter.MOBILE)
             val web = rules(file.groups["web"], ShieldFilter.WEB)
-            val allow = file.groups["allow"]?.domains.orEmpty().asSequence().filter { DOMAIN.matches(it) }.take(MAX_SPYWARE).toSet()
+            val allow = file.groups["allow"]?.domains.orEmpty().asSequence().filter { DomainName.isValid(it) }.take(MAX_SPYWARE).toSet()
             return Snapshot(named, web.keys, mobile.keys, spyware, allow)
         }
 

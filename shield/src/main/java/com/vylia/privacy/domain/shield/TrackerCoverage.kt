@@ -63,4 +63,4 @@ object TrackerCoverages {
  */
 internal fun signatureDomain(part: String): String? =
     part.replace("\\.", ".").replace("\\-", "-").lowercase().removePrefix(".*").removePrefix(".")
-        .takeIf { Blocklist.DOMAIN.matches(it) }
+        .takeIf { DomainName.isValid(it) }

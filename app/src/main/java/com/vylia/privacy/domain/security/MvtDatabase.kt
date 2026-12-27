@@ -1,5 +1,6 @@
 package com.vylia.privacy.domain.security
 
+import com.vylia.privacy.domain.shield.DomainName
 import com.vylia.privacy.domain.scoring.IocDatabase
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -19,7 +20,6 @@ object MvtDatabase {
     private const val MAX_DOMAINS = 50_000
     private val CERTIFICATE = Regex("[0-9a-f]{40}|[0-9a-f]{64}")
     private val COMMIT = Regex("[0-9a-f]{7,40}")
-    private val DOMAIN = Regex("^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$")
 
     @Serializable
     private data class File(val commit: String = "", val campaigns: List<MvtIndicators.Campaign> = emptyList())
@@ -46,7 +46,7 @@ object MvtDatabase {
                 campaign.certificates.take(MAX_PER_CAMPAIGN).map { it.lowercase() }.filter(CERTIFICATE::matches)
                     .count { certificates.putIfAbsent(it, name) == null }
             val blocked = campaign.domains.take(MAX_PER_CAMPAIGN).map { it.lowercase() }
-                .filter { DOMAIN.matches(it) && !MvtIndicators.isProtected(it) && domains.size < MAX_DOMAINS }
+                .filter { DomainName.isValid(it) && !MvtIndicators.isProtected(it) && domains.size < MAX_DOMAINS }
                 .count { domains.putIfAbsent(it, name) == null }
             if (added > 0 || blocked > 0) total++
             added > 0

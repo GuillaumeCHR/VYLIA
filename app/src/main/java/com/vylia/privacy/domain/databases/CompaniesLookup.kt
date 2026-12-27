@@ -1,5 +1,6 @@
 package com.vylia.privacy.domain.databases
 
+import com.vylia.privacy.domain.shield.DomainName
 import com.vylia.privacy.domain.security.Untrusted
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -60,7 +61,6 @@ class CompaniesLookup(private val byDomain: Map<String, Company>) {
     companion object {
         val EMPTY = CompaniesLookup(emptyMap())
         private const val MAX_DOMAINS = 50_000
-        private val DOMAIN = Regex("^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$")
         private val json = Json { ignoreUnknownKeys = true }
 
         fun category(key: String?): CompanyCategory = when (key) {
@@ -79,7 +79,7 @@ class CompaniesLookup(private val byDomain: Map<String, Company>) {
             val byDomain = HashMap<String, Company>()
             trackers.trackerDomains.entries.asSequence().take(MAX_DOMAINS).forEach { (rawDomain, trackerId) ->
                 val domain = rawDomain.lowercase()
-                if (!DOMAIN.matches(domain)) return@forEach
+                if (!DomainName.isValid(domain)) return@forEach
                 val tracker = trackers.trackers[trackerId] ?: return@forEach
                 val name = tracker.companyId?.let { companies[it]?.name }?.takeIf { it.isNotBlank() } ?: tracker.name
                 if (name.isBlank()) return@forEach
@@ -94,7 +94,7 @@ class CompaniesLookup(private val byDomain: Map<String, Company>) {
             val byDomain = HashMap<String, Company>()
             lines.take(MAX_DOMAINS).forEach { line ->
                 val parts = line.split('\t')
-                if (parts.size != 3 || !DOMAIN.matches(parts[0])) return@forEach
+                if (parts.size != 3 || !DomainName.isValid(parts[0])) return@forEach
                 val category = CompanyCategory.entries.firstOrNull { it.name == parts[2] } ?: CompanyCategory.THIRD_PARTY
                 byDomain[parts[0]] = Company(Untrusted.text(parts[1], 60), category)
             }

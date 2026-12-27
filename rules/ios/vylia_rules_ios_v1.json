@@ -1,0 +1,477 @@
+{
+ "version": "ios-1.0",
+ "platform": "ios",
+ "generated_from": "vylia_rules_v3.json 3.0",
+ "scoring": {
+  "base": 100,
+  "access_cap": 60,
+  "tracker_cap": 60,
+  "context_multipliers": {
+   "allowed": 0.0,
+   "tolerated": 0.4,
+   "unexpected": 1.0,
+   "forbidden": 1.6
+  },
+  "grades": [
+   {
+    "min": 85,
+    "grade": "A"
+   },
+   {
+    "min": 70,
+    "grade": "B"
+   },
+   {
+    "min": 50,
+    "grade": "C"
+   },
+   {
+    "min": 30,
+    "grade": "D"
+   },
+   {
+    "min": 0,
+    "grade": "E"
+   }
+  ],
+  "low_coverage_suffix": "?"
+ },
+ "access_weights": {
+  "contacts": 10,
+  "microphone": 10,
+  "screenRecording": 10,
+  "location": 8,
+  "camera": 4,
+  "photos": 3,
+  "mediaLibrary": 2
+ },
+ "tracker_rules": {
+  "category_weights": {
+   "Advertisement": 12,
+   "Profiling": 10,
+   "Location": 10,
+   "Identification": 6,
+   "Analytics": 5,
+   "Crash reporting": 2
+  },
+  "default_weight": 5,
+  "companiesdb_categories": {
+   "advertising": "Advertisement",
+   "pornvertising": "Advertisement",
+   "site_analytics": "Analytics",
+   "mobile_analytics": "Analytics",
+   "telemetry": "Analytics",
+   "social_media": "Profiling"
+  }
+ },
+ "coverage": {
+  "window_days": 30,
+  "min_report_days": 5,
+  "min_active_days": 3
+ },
+ "categories": {
+  "DEFAULT": {
+   "display_name": "Non catégorisée",
+   "allowed": [],
+   "tolerated": [],
+   "forbidden": []
+  },
+  "NAVIGATION": {
+   "display_name": "Navigation & Cartographie",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "contacts",
+    "microphone"
+   ],
+   "forbidden": []
+  },
+  "TRANSPORT": {
+   "display_name": "Transports & Mobilité",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "camera",
+    "photos"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ]
+  },
+  "VEHICLE": {
+   "display_name": "Véhicule connecté",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "contacts",
+    "microphone",
+    "camera"
+   ],
+   "forbidden": []
+  },
+  "WEATHER": {
+   "display_name": "Météo",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [],
+   "forbidden": [
+    "contacts",
+    "microphone",
+    "camera"
+   ],
+   "notes": {
+    "location": "Sur Android : précise tolérée, approximative autorisée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "UTILITY": {
+   "display_name": "Outils simples",
+   "allowed": [],
+   "tolerated": [
+    "camera"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone",
+    "location"
+   ]
+  },
+  "MESSAGING": {
+   "display_name": "Messagerie & Appels",
+   "allowed": [
+    "contacts",
+    "microphone",
+    "camera",
+    "photos",
+    "mediaLibrary"
+   ],
+   "tolerated": [
+    "location",
+    "screenRecording"
+   ],
+   "forbidden": []
+  },
+  "EMAIL": {
+   "display_name": "E-mail",
+   "allowed": [
+    "contacts",
+    "camera",
+    "photos",
+    "mediaLibrary"
+   ],
+   "tolerated": [
+    "microphone"
+   ],
+   "forbidden": []
+  },
+  "SOCIAL": {
+   "display_name": "Réseaux sociaux",
+   "allowed": [
+    "microphone",
+    "camera",
+    "photos",
+    "mediaLibrary"
+   ],
+   "tolerated": [
+    "contacts",
+    "location",
+    "screenRecording"
+   ],
+   "forbidden": []
+  },
+  "MEDIA_PLAYER": {
+   "display_name": "Audio, vidéo & streaming",
+   "allowed": [
+    "mediaLibrary"
+   ],
+   "tolerated": [
+    "microphone",
+    "location",
+    "photos",
+    "screenRecording"
+   ],
+   "forbidden": [
+    "contacts",
+    "camera"
+   ],
+   "notes": {
+    "location": "Sur Android : précise interdite, approximative tolérée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "NEWS_READING": {
+   "display_name": "Presse & Lecture",
+   "allowed": [],
+   "tolerated": [
+    "location",
+    "photos"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone",
+    "camera"
+   ],
+   "notes": {
+    "location": "Sur Android : précise interdite, approximative tolérée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "ECOMMERCE": {
+   "display_name": "E-commerce & Achats",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "location"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ]
+  },
+  "FINANCE_ACCOUNTS": {
+   "display_name": "Banque, paiement & comptes clients",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "contacts",
+    "location"
+   ],
+   "forbidden": [
+    "microphone"
+   ]
+  },
+  "HEALTH_ADMIN": {
+   "display_name": "Santé (administratif, RDV, assurance)",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "microphone",
+    "location"
+   ],
+   "forbidden": [
+    "contacts"
+   ]
+  },
+  "PUBLIC_SERVICES": {
+   "display_name": "Services publics",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "location"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ]
+  },
+  "WEARABLE_COMPANION": {
+   "display_name": "Compagnon de montre / objet connecté",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "contacts",
+    "camera"
+   ],
+   "forbidden": [
+    "microphone"
+   ]
+  },
+  "FITNESS": {
+   "display_name": "Sport & Fitness",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "contacts",
+    "camera",
+    "photos"
+   ],
+   "forbidden": [
+    "microphone"
+   ]
+  },
+  "SECURITY_AUTH": {
+   "display_name": "Sécurité, authentification & identité",
+   "allowed": [
+    "camera"
+   ],
+   "tolerated": [
+    "photos"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone",
+    "location"
+   ]
+  },
+  "BROWSER": {
+   "display_name": "Navigateur web",
+   "allowed": [],
+   "tolerated": [
+    "microphone",
+    "location",
+    "camera",
+    "photos"
+   ],
+   "forbidden": [
+    "contacts"
+   ]
+  },
+  "AI_ASSISTANT": {
+   "display_name": "Assistants IA",
+   "allowed": [
+    "microphone",
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "contacts",
+    "location",
+    "screenRecording"
+   ],
+   "forbidden": []
+  },
+  "PRODUCTIVITY_CLOUD": {
+   "display_name": "Bureautique, cloud & dev",
+   "allowed": [
+    "camera",
+    "photos",
+    "mediaLibrary"
+   ],
+   "tolerated": [
+    "contacts",
+    "microphone",
+    "screenRecording"
+   ],
+   "forbidden": []
+  },
+  "PHOTO_VIDEO": {
+   "display_name": "Photo, vidéo & galeries",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "microphone",
+    "location",
+    "screenRecording"
+   ],
+   "forbidden": [
+    "contacts"
+   ]
+  },
+  "TRAVEL_LEISURE": {
+   "display_name": "Voyage, sorties & événements",
+   "allowed": [
+    "location"
+   ],
+   "tolerated": [
+    "camera",
+    "photos"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ]
+  },
+  "GAME": {
+   "display_name": "Jeux",
+   "allowed": [],
+   "tolerated": [
+    "microphone",
+    "screenRecording"
+   ],
+   "forbidden": [
+    "contacts",
+    "location",
+    "camera"
+   ]
+  },
+  "ACCESSIBILITY": {
+   "display_name": "Accessibilité",
+   "allowed": [
+    "microphone"
+   ],
+   "tolerated": [
+    "contacts",
+    "camera",
+    "screenRecording"
+   ],
+   "forbidden": []
+  },
+  "EDUCATION_FAMILY": {
+   "display_name": "Scolarité, famille & découverte",
+   "allowed": [
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "location",
+    "screenRecording"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ],
+   "notes": {
+    "location": "Sur Android : précise inattendue, approximative tolérée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "HEALTH_TRACKING": {
+   "display_name": "Suivi de santé (cycle, glycémie, tension)",
+   "allowed": [],
+   "tolerated": [
+    "location",
+    "camera",
+    "photos"
+   ],
+   "forbidden": [
+    "contacts",
+    "microphone"
+   ],
+   "notes": {
+    "location": "Sur Android : précise interdite, approximative tolérée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "DATING": {
+   "display_name": "Rencontres",
+   "allowed": [
+    "location",
+    "camera",
+    "photos"
+   ],
+   "tolerated": [
+    "microphone"
+   ],
+   "forbidden": [
+    "contacts"
+   ],
+   "notes": {
+    "location": "Sur Android : précise tolérée, approximative autorisée. Le rapport ne dit pas laquelle : statut le plus clément retenu."
+   }
+  },
+  "KEYBOARD": {
+   "display_name": "Claviers",
+   "allowed": [],
+   "tolerated": [
+    "contacts",
+    "microphone"
+   ],
+   "forbidden": [
+    "location",
+    "camera"
+   ]
+  }
+ }
+}

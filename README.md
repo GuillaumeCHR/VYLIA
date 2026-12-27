@@ -199,7 +199,8 @@ Application en Kotlin et Jetpack Compose (Material 3), sans framework d'injectio
 `di/AppContainer.kt`), en quatre modules :
 
 - `:app`, l'application ;
-- `:scoring`, le moteur de score (Kotlin pur, sans Android), partagé avec le classement public ;
+- `:scoring`, le moteur de score (Kotlin multiplateforme, sans Android), partagé avec le classement public et la future
+  app iOS ; `:scoring-fixtures`, ses apps de référence ;
 - `:shield`, le bouclier (VPN local de filtrage DNS, voir [`docs/shield.md`](docs/shield.md)). Sans lui
   (`SHIELD_ENABLED` à `false`), Filtrer garde le DNS privé et le WebAPK, et les scores sont ceux sans bouclier ;
 - `:directory-cli`, l'outil qui note les apps du classement public ([`directory/`](directory/)) avec le même moteur.

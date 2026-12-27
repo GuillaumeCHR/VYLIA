@@ -3,7 +3,7 @@
 ## Avant chaque release : essai sur Android 8 et sur un Android récent
 
 ```
-./gradlew :app:testDebugUnitTest :shield:testDebugUnitTest :scoring:test :directory-cli:test :app:lintDebug :app:assembleRelease
+./gradlew :app:testDebugUnitTest :shield:testDebugUnitTest :scoring:jvmTest :scoring-fixtures:test :directory-cli:test :app:lintDebug :app:assembleRelease
 python3 tools/release/android_smoke.py
 ```
 

@@ -1,0 +1,297 @@
+{
+ "_about": "Identifiant de bundle iOS → nom, catégorie VYLIA (rules/ios/vylia_rules_ios_v1.json), paquet Android équivalent, domaines de l'éditeur. Table de départ : identifiants à confirmer sur de vrais rapports.",
+ "apps": {
+  "com.apple.mobilesafari": {
+   "name": "Safari",
+   "category": "BROWSER"
+  },
+  "com.apple.MobileSMS": {
+   "name": "Messages",
+   "category": "MESSAGING"
+  },
+  "com.apple.mobilemail": {
+   "name": "Mail",
+   "category": "EMAIL"
+  },
+  "com.apple.Maps": {
+   "name": "Plans",
+   "category": "NAVIGATION"
+  },
+  "com.apple.weather": {
+   "name": "Météo",
+   "category": "WEATHER"
+  },
+  "com.apple.camera": {
+   "name": "Appareil photo",
+   "category": "PHOTO_VIDEO"
+  },
+  "com.apple.mobileslideshow": {
+   "name": "Photos",
+   "category": "PHOTO_VIDEO"
+  },
+  "com.apple.Health": {
+   "name": "Santé",
+   "category": "HEALTH_TRACKING"
+  },
+  "net.whatsapp.WhatsApp": {
+   "name": "WhatsApp",
+   "category": "MESSAGING",
+   "android": "com.whatsapp",
+   "publisher_domains": [
+    "whatsapp.net",
+    "whatsapp.com"
+   ]
+  },
+  "org.whispersystems.signal": {
+   "name": "Signal",
+   "category": "MESSAGING",
+   "android": "org.thoughtcrime.securesms",
+   "publisher_domains": [
+    "signal.org"
+   ]
+  },
+  "ph.telegra.Telegraph": {
+   "name": "Telegram",
+   "category": "MESSAGING",
+   "android": "org.telegram.messenger",
+   "publisher_domains": [
+    "telegram.org"
+   ]
+  },
+  "com.facebook.Messenger": {
+   "name": "Messenger",
+   "category": "MESSAGING",
+   "android": "com.facebook.orca",
+   "publisher_domains": [
+    "facebook.com",
+    "fbcdn.net",
+    "messenger.com"
+   ]
+  },
+  "us.zoom.videomeetings": {
+   "name": "Zoom",
+   "category": "MESSAGING",
+   "android": "us.zoom.videomeetings",
+   "publisher_domains": [
+    "zoom.us"
+   ]
+  },
+  "com.burbn.instagram": {
+   "name": "Instagram",
+   "category": "SOCIAL",
+   "android": "com.instagram.android",
+   "publisher_domains": [
+    "instagram.com",
+    "cdninstagram.com",
+    "facebook.com",
+    "fbcdn.net"
+   ]
+  },
+  "com.facebook.Facebook": {
+   "name": "Facebook",
+   "category": "SOCIAL",
+   "android": "com.facebook.katana",
+   "publisher_domains": [
+    "facebook.com",
+    "facebook.net",
+    "fbcdn.net"
+   ]
+  },
+  "com.zhiliaoapp.musically": {
+   "name": "TikTok",
+   "category": "SOCIAL",
+   "android": "com.zhiliaoapp.musically",
+   "publisher_domains": [
+    "tiktok.com",
+    "tiktokv.com",
+    "tiktokcdn.com"
+   ]
+  },
+  "com.atebits.Tweetie2": {
+   "name": "X",
+   "category": "SOCIAL",
+   "android": "com.twitter.android",
+   "publisher_domains": [
+    "x.com",
+    "twitter.com",
+    "twimg.com"
+   ]
+  },
+  "com.toyopagroup.picaboo": {
+   "name": "Snapchat",
+   "category": "SOCIAL",
+   "android": "com.snapchat.android",
+   "publisher_domains": [
+    "snapchat.com",
+    "sc-cdn.net"
+   ]
+  },
+  "com.linkedin.LinkedIn": {
+   "name": "LinkedIn",
+   "category": "SOCIAL",
+   "android": "com.linkedin.android",
+   "publisher_domains": [
+    "linkedin.com",
+    "licdn.com"
+   ]
+  },
+  "com.reddit.Reddit": {
+   "name": "Reddit",
+   "category": "SOCIAL",
+   "android": "com.reddit.frontpage",
+   "publisher_domains": [
+    "reddit.com",
+    "redditmedia.com",
+    "redd.it"
+   ]
+  },
+  "com.spotify.client": {
+   "name": "Spotify",
+   "category": "MEDIA_PLAYER",
+   "android": "com.spotify.music",
+   "publisher_domains": [
+    "spotify.com",
+    "scdn.co",
+    "spotifycdn.com"
+   ]
+  },
+  "com.google.ios.youtube": {
+   "name": "YouTube",
+   "category": "MEDIA_PLAYER",
+   "android": "com.google.android.youtube",
+   "publisher_domains": [
+    "youtube.com",
+    "googlevideo.com",
+    "ytimg.com"
+   ]
+  },
+  "com.netflix.Netflix": {
+   "name": "Netflix",
+   "category": "MEDIA_PLAYER",
+   "android": "com.netflix.mediaclient",
+   "publisher_domains": [
+    "netflix.com",
+    "nflxvideo.net",
+    "nflxext.com",
+    "nflximg.net"
+   ]
+  },
+  "com.google.Maps": {
+   "name": "Google Maps",
+   "category": "NAVIGATION",
+   "android": "com.google.android.apps.maps"
+  },
+  "com.waze.iphone": {
+   "name": "Waze",
+   "category": "NAVIGATION",
+   "android": "com.waze",
+   "publisher_domains": [
+    "waze.com"
+   ]
+  },
+  "com.google.chrome.ios": {
+   "name": "Chrome",
+   "category": "BROWSER",
+   "android": "com.android.chrome"
+  },
+  "org.mozilla.ios.Firefox": {
+   "name": "Firefox",
+   "category": "BROWSER",
+   "android": "org.mozilla.firefox"
+  },
+  "com.duckduckgo.mobile.ios": {
+   "name": "DuckDuckGo",
+   "category": "BROWSER",
+   "android": "com.duckduckgo.mobile.android"
+  },
+  "com.google.Gmail": {
+   "name": "Gmail",
+   "category": "EMAIL",
+   "android": "com.google.android.gm"
+  },
+  "com.microsoft.Office.Outlook": {
+   "name": "Outlook",
+   "category": "EMAIL",
+   "android": "com.microsoft.office.outlook"
+  },
+  "com.amazon.Amazon": {
+   "name": "Amazon",
+   "category": "ECOMMERCE",
+   "android": "com.amazon.mShop.android.shopping"
+  },
+  "com.ubercab.UberClient": {
+   "name": "Uber",
+   "category": "TRANSPORT",
+   "android": "com.ubercab",
+   "publisher_domains": [
+    "uber.com"
+   ]
+  },
+  "com.paypal.PPClient": {
+   "name": "PayPal",
+   "category": "FINANCE_ACCOUNTS",
+   "android": "com.paypal.android.p2pmobile",
+   "publisher_domains": [
+    "paypal.com",
+    "paypalobjects.com"
+   ]
+  },
+  "com.openai.chat": {
+   "name": "ChatGPT",
+   "category": "AI_ASSISTANT",
+   "android": "com.openai.chatgpt",
+   "publisher_domains": [
+    "openai.com",
+    "chatgpt.com",
+    "oaistatic.com"
+   ]
+  },
+  "com.google.photos": {
+   "name": "Google Photos",
+   "category": "PHOTO_VIDEO",
+   "android": "com.google.android.apps.photos"
+  },
+  "com.strava.stravaride": {
+   "name": "Strava",
+   "category": "FITNESS",
+   "android": "com.strava",
+   "publisher_domains": [
+    "strava.com"
+   ]
+  },
+  "com.weather.TWC": {
+   "name": "The Weather Channel",
+   "category": "WEATHER",
+   "android": "com.weather.Weather",
+   "publisher_domains": [
+    "weather.com"
+   ]
+  },
+  "com.getdropbox.Dropbox": {
+   "name": "Dropbox",
+   "category": "PRODUCTIVITY_CLOUD",
+   "android": "com.dropbox.android",
+   "publisher_domains": [
+    "dropbox.com",
+    "dropboxapi.com"
+   ]
+  },
+  "com.duolingo.DuolingoMobile": {
+   "name": "Duolingo",
+   "category": "EDUCATION_FAMILY",
+   "android": "com.duolingo",
+   "publisher_domains": [
+    "duolingo.com"
+   ]
+  },
+  "com.cardify.tinder": {
+   "name": "Tinder",
+   "category": "DATING",
+   "android": "com.tinder",
+   "publisher_domains": [
+    "tinder.com",
+    "gotinder.com"
+   ]
+  }
+ }
+}

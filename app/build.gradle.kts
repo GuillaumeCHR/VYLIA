@@ -81,7 +81,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit4)
-    testImplementation(testFixtures(project(":scoring")))
+    testImplementation(project(":scoring-fixtures"))
     testImplementation(libs.kotlinx.coroutines.test)
 }
 

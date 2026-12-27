@@ -24,7 +24,7 @@ dependencies {
     implementation(project(":scoring"))
     implementation(libs.kotlinx.serialization.json)
     testImplementation(libs.junit4)
-    testImplementation(testFixtures(project(":scoring")))
+    testImplementation(project(":scoring-fixtures"))
 }
 
 tasks.test {

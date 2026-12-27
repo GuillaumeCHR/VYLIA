@@ -1,0 +1,1 @@
+The Shield now turns itself back on after a VYLIA update (on Android 8 to 11, a notification offers to turn it back on). This works from the next update on: after this one, turn it on once more. A full analysis uses about a quarter less processor time, and opening the app about a third less. Databases shipped with a new version are no longer hidden by an older downloaded copy.

@@ -257,6 +257,14 @@ Outils du dépôt : voir [`tools/README.md`](tools/README.md). Feuille de route 
 VYLIA est un logiciel libre, sous licence [GNU GPL v3](LICENSE) ou toute version ultérieure : vous pouvez l'étudier,
 le modifier et le redistribuer selon ses termes. Il est fourni sans aucune garantie.
 
+Une autorisation complémentaire ([LICENSE-EXCEPTION.md](LICENSE-EXCEPTION.md), article 7 de la GPL v3) permet de le
+diffuser par un magasin d'applications, comme l'App Store d'Apple, dont les conditions ajoutent des restrictions que
+la GPL interdirait sinon. Elle impose que le code source de la version diffusée reste accessible à tous. Elle ne
+s'applique pas aux composants et données de tiers, qui gardent leur licence.
+
+Contribuer, c'est accepter que sa contribution soit diffusée sous la GPL v3 ou ultérieure **et** sous cette
+autorisation.
+
 Les noms VYLIA et Yogi Studio, leurs logos et l'icône de l'application ne sont pas couverts par la licence.
 
 ## Contact

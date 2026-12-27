@@ -438,7 +438,7 @@ class PrivacyScorer(
         return ShieldedScore(score, letterOf(score), trackerPenalty, coverage, uncappedScore = raw)
     }
 
-    private fun letterOf(score: Int): String = rules.scoring.grades.sortedByDescending { it.min }.first { score >= it.min }.grade
+    private fun letterOf(score: Int): String = ScoreMath.letter(score, rules.scoring.grades)
 
     fun score(scan: AppScan): ScoreResult {
         val result = scoreWithoutShield(scan)

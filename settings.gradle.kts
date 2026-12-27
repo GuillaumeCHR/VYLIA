@@ -28,3 +28,5 @@ include(":shield")
 include(":scoring")
 // Classement public des notes d'apps populaires : génération à la main, hors de l'appareil (voir directory/).
 include(":directory-cli")
+// Prototype de la note iOS : rapports de confidentialité d'iOS → notes, sur le poste de dev (rules/ios/).
+include(":privacy-report-cli")

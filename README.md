@@ -28,6 +28,10 @@ chaque traqueur a sa fiche sans jargon : on apprend à juger une app par soi-mê
 | <img src="docs/screenshots/aide-fonctionnement.png" width="200" alt="Aide, onglet Fonctionnement : votre surface d'exposition et les étapes Identifier, Réduire, Filtrer"> | <img src="docs/screenshots/filtrer.png" width="200" alt="Filtrer, onglet Filtrage DNS : bouclier VYLIA et DNS privé, deux façons de réduire le traçage"> | <img src="docs/screenshots/alternatives.png" width="200" alt="Gérer, onglet Alternatives : apps plus respectueuses par catégorie, avec leur note Google Play"> | <img src="docs/screenshots/celebrer.png" width="200" alt="Célébrer et partager : score des apps, points de confidentialité et badges"> |
 | Comment fonctionne VYLIA | Filtrer | Alternatives | Célébrer et partager |
 
+VYLIA est gratuite et le restera. Si elle vous rend service, vous pouvez aider à payer les frais :
+
+<a href="https://ko-fi.com/yogistudioapps"><img src="docs/bouton-cafe-fr.png" width="212" alt="Offrir un café sur Ko-fi"></a>
+
 ## Comment ça marche
 
 Chaque app installée peut accéder à une partie de votre vie : position, contacts, micro, photos, et beaucoup

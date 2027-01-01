@@ -22,6 +22,10 @@ sealed interface PrivateDnsStatus {
     /** Android 8 : le DNS privé n'existe qu'à partir d'Android 9. */
     data object Unsupported : PrivateDnsStatus
     data object NoNetwork : PrivateDnsStatus
+    /**
+     * Requêtes en clair : DNS privé désactivé, ou mode automatique sur un réseau qui ne propose pas le chiffrement.
+     * Android ne dit pas lequel des deux réglages est choisi.
+     */
     data object Off : PrivateDnsStatus
     /** Mode automatique : chiffré quand le réseau le permet, sans service choisi. */
     data object Automatic : PrivateDnsStatus

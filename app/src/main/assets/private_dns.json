@@ -1,7 +1,7 @@
 {
   "format": "vylia-private-dns",
-  "version": 6,
-  "updated": "2026-12-27",
+  "version": 7,
+  "updated": "2027-01-01",
   "resolvers": [
     {
       "id": "quad9",
@@ -21,12 +21,41 @@
         "en": [
           "Encrypts your DNS requests (DNS-over-TLS and DNS-over-HTTPS).",
           "Blocks known malicious domains (malware, phishing).",
-          "Does not block trackers: it hides your requests from your Internet provider, but lets trackers through. To block them, turn on the VYLIA Shield instead: the two do not add up, the Shield sees nothing while a private DNS is set."
+          "Does not block trackers: it hides your requests from your provider, but lets trackers through. For that, use the VYLIA Shield instead: it sees nothing while a private DNS is set."
         ],
         "fr": [
           "Chiffre vos requêtes DNS (DNS-over-TLS et DNS-over-HTTPS).",
           "Bloque les domaines malveillants connus (virus, hameçonnage).",
-          "Ne bloque pas les traqueurs : il cache vos requêtes à votre fournisseur d'accès, mais laisse passer les traqueurs. Pour les bloquer, activez plutôt le Bouclier VYLIA : les deux ne se cumulent pas, le Bouclier ne voit rien quand un DNS privé est réglé."
+          "Ne bloque pas les traqueurs : il cache vos requêtes à votre opérateur, mais les laisse passer. Pour cela, activez plutôt le Bouclier VYLIA : il ne voit rien quand un DNS privé est réglé."
+        ]
+      }
+    },
+    {
+      "id": "apnn",
+      "name": "APNN",
+      "recommended": true,
+      "available": true,
+      "hostname": "dns.apnn.fr",
+      "requires_account": false,
+      "website": "https://apnn.fr/",
+      "privacy_policy": "https://apnn.fr/politique-confidentialite/",
+      "unavailable_countries": [],
+      "summary": {
+        "en": "Free, run by a French non-profit association, no account and no logs. In beta.",
+        "fr": "Gratuit, géré par une association française, sans compte ni journaux. En bêta."
+      },
+      "points": {
+        "en": [
+          "Encrypts your DNS requests (DNS-over-TLS and DNS-over-HTTPS).",
+          "Blocks trackers, manufacturer telemetry and malicious domains.",
+          "In beta: if the service stops, the Internet no longer works until you turn private DNS off. Remember where the setting is.",
+          "The VYLIA Shield sees nothing while a private DNS is set: here, APNN does the filtering instead."
+        ],
+        "fr": [
+          "Chiffre vos requêtes DNS (DNS-over-TLS et DNS-over-HTTPS).",
+          "Bloque les traqueurs, la télémétrie des fabricants et les domaines malveillants.",
+          "En bêta : si le service s'arrête, Internet ne marche plus tant que vous n'avez pas désactivé le DNS privé. Retenez où se trouve le réglage.",
+          "Le Bouclier VYLIA ne voit rien quand un DNS privé est réglé : ici, c'est l'APNN qui filtre à sa place."
         ]
       }
     },

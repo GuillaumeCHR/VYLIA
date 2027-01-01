@@ -15,7 +15,7 @@ Règles (affichées aussi dans l'app, onglet Alternatives › « Comment cette l
      Play Store quand la fiche existe, sinon F-Droid.
   6. Trois apps par catégorie au plus (deux quand il n'y en a pas plus).
   7. Remplacements choisis à la main (REPLACEMENTS), avec leur raison : une app que le classement F-Droid ne peut pas
-     proposer (absente de F-Droid) prend la place d'une autre.
+     proposer (absente de F-Droid, ou trop récente) prend la place d'une autre.
   8. Ajouts choisis à la main (ADDITIONS), avec leur raison : une app ajoutée après la sélection, en plus des trois.
   9. Note affichée : les étoiles de la fiche Google Play (tools/alternatives/play_ratings.json, relevé par
      fetch_play_ratings.py) ; rien si l'app n'est pas sur Google Play ou sans note. Les likes AlternativeTo servent
@@ -95,6 +95,14 @@ REPLACEMENTS = {
         "name": "Bluesky", "package": "xyz.blueskyweb.app", "play": "xyz.blueskyweb.app", "open_source": True, "cost": "Free",
         "pitch": {"en": "Open social network (AT Protocol), chronological or custom feeds.",
                   "fr": "Réseau social ouvert (protocole AT), fil chronologique ou personnalisé."},
+    },
+    # NouTube à la place de NewPipe : YouTube et YouTube Music sans compte Google, avec lecture en arrière-plan ; F-Droid
+    # seulement, trop récente pour le classement. Essayée et préférée par le mainteneur (2027-01-01).
+    "NewPipe": {
+        "name": "NouTube", "package": "jp.nonbili.noutube", "fdroid": "jp.nonbili.noutube", "open_source": True,
+        "cost": "Free",
+        "pitch": {"en": "YouTube and YouTube Music without a Google account, with background playback.",
+                  "fr": "YouTube et YouTube Music sans compte Google, avec lecture en arrière-plan."},
     },
 }
 # Ajouts choisis à la main, après la sélection et en plus d'elle (règle 8) : famille → apps, avec leur raison.

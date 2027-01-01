@@ -12,16 +12,28 @@ class PrivateDnsTest {
     private val bundled = PrivateDnsRepository.parse(File("src/main/assets/private_dns.json").readText())
     private val quad9 = bundled.resolvers.single { it.id == "quad9" }
     private val nextdns = bundled.resolvers.single { it.id == "nextdns" }
+    private val apnn = bundled.resolvers.single { it.id == "apnn" }
 
     @Test
-    fun `the bundled list recommends Quad9 first, then offers NextDNS, but not Quad9 in France`() {
-        assertEquals(listOf("quad9", "nextdns"), bundled.availableIn("BE").map { it.id })
+    fun `the bundled list recommends Quad9 and APNN first, then offers NextDNS, but not Quad9 in France`() {
+        assertEquals(listOf("quad9", "apnn", "nextdns"), bundled.availableIn("BE").map { it.id })
         // Quad9 ne répond plus aux adresses françaises depuis le 24 novembre 2026 (décision de justice), outre-mer compris.
-        assertEquals(listOf("nextdns"), bundled.availableIn("FR").map { it.id })
-        assertEquals(listOf("nextdns"), bundled.availableIn("re").map { it.id })
+        // L'APNN, association française, le remplace en tête.
+        assertEquals(listOf("apnn", "nextdns"), bundled.availableIn("FR").map { it.id })
+        assertEquals(listOf("apnn", "nextdns"), bundled.availableIn("re").map { it.id })
         assertTrue(quad9.recommended)
+        assertTrue(apnn.recommended)
         assertEquals("dns.quad9.net", quad9.hostnameFor())
+        assertEquals("dns.apnn.fr", apnn.hostnameFor())
         assertTrue(bundled.resolvers.all { it.privacyPolicy.startsWith("https://") })
+    }
+
+    @Test
+    fun `the bundled texts fit without being cut`() {
+        // Le contrôle coupe le résumé à 300 caractères et chaque point à 200 : une phrase tronquée ne veut plus rien dire.
+        val raw = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }
+            .decodeFromString<PrivateDnsCatalogue>(File("src/main/assets/private_dns.json").readText())
+        assertEquals(raw.resolvers, bundled.resolvers)
     }
 
     @Test

@@ -47,13 +47,13 @@
       "points": {
         "en": [
           "Encrypts your DNS requests (DNS-over-TLS and DNS-over-HTTPS).",
-          "Blocks trackers, manufacturer telemetry and malicious domains, and also ads: there is no unfiltered version.",
+          "Blocks trackers, manufacturer telemetry and malicious domains.",
           "In beta: if the service stops, the Internet no longer works until you turn private DNS off. Remember where the setting is.",
           "The VYLIA Shield sees nothing while a private DNS is set: here, APNN does the filtering instead."
         ],
         "fr": [
           "Chiffre vos requêtes DNS (DNS-over-TLS et DNS-over-HTTPS).",
-          "Bloque les traqueurs, la télémétrie des fabricants et les domaines malveillants, et aussi les publicités : il n'existe pas de version sans filtrage.",
+          "Bloque les traqueurs, la télémétrie des fabricants et les domaines malveillants.",
           "En bêta : si le service s'arrête, Internet ne marche plus tant que vous n'avez pas désactivé le DNS privé. Retenez où se trouve le réglage.",
           "Le Bouclier VYLIA ne voit rien quand un DNS privé est réglé : ici, c'est l'APNN qui filtre à sa place."
         ]

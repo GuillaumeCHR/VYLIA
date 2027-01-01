@@ -283,7 +283,7 @@
     <string name="dns_status_title">DNS privé sur ce téléphone</string>
     <string name="dns_status_unsupported">Indisponible : le DNS privé demande Android 9 ou plus récent.</string>
     <string name="dns_status_no_network">Pas de connexion pour le moment : l\'état s\'affichera une fois connecté.</string>
-    <string name="dns_status_off">Désactivé : vos requêtes DNS passent en clair par votre fournisseur d\'accès.</string>
+    <string name="dns_status_off">Non chiffré : vos requêtes DNS passent en clair par votre fournisseur d\'accès. C\'est le cas avec le DNS privé désactivé, et en mode Automatique quand votre réseau ne propose pas le chiffrement.</string>
     <string name="dns_status_automatic">Automatique : chiffré seulement quand votre réseau le permet, sans service choisi.</string>
     <string name="dns_status_hostname">Actif, avec %1$s</string>
     <string name="dns_status_shield">Bouclier VYLIA : vos requêtes DNS sont filtrées sur le téléphone, puis celles qui sont autorisées partent en clair vers le DNS de votre réseau.</string>

@@ -276,7 +276,7 @@
     <string name="dns_status_title">Private DNS on this phone</string>
     <string name="dns_status_unsupported">Not available: private DNS requires Android 9 or later.</string>
     <string name="dns_status_no_network">No network connection right now: the status will show once you are connected.</string>
-    <string name="dns_status_off">Off: your DNS requests go through your Internet provider unencrypted.</string>
+    <string name="dns_status_off">Not encrypted: your DNS requests go through your Internet provider in the clear. That is the case with private DNS off, and with Automatic when your network does not offer encryption.</string>
     <string name="dns_status_automatic">Automatic: encrypted only when your network allows it, with no service chosen.</string>
     <string name="dns_status_hostname">Active, with %1$s</string>
     <string name="dns_status_shield">VYLIA Shield: your DNS requests are filtered on the phone, then the allowed ones go unencrypted to your network\'s DNS.</string>

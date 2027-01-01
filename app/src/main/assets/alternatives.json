@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "last_update": "2026-11-13",
+  "last_update": "2027-01-01",
   "description": "Alternatives par catégorie du Play Store, choisies par tools/alternatives/build_catalogue.py depuis le classement AlternativeTo (filtre F-Droid). fdroid / play : identifiant sur le magasin, absent s'il n'y est pas.",
   "groups": [
     {
@@ -66,8 +66,8 @@
       "alternatives": [
         {"name": "VLC Media Player", "package": "org.videolan.vlc", "fdroid": "org.videolan.vlc", "play": "org.videolan.vlc", "open_source": true, "cost": "Free", "rating": 4.0,
          "pitch": {"en": "Plays almost any video or audio file, open source.", "fr": "Lit presque tous les fichiers vidéo et audio, libre."}},
-        {"name": "NewPipe", "package": "org.schabi.newpipe", "fdroid": "org.schabi.newpipe", "open_source": true, "cost": "Free",
-         "pitch": {"en": "Watch YouTube without a Google account, with downloads.", "fr": "YouTube sans compte Google, avec téléchargement."}},
+        {"name": "NouTube", "package": "jp.nonbili.noutube", "fdroid": "jp.nonbili.noutube", "open_source": true, "cost": "Free",
+         "pitch": {"en": "YouTube and YouTube Music without a Google account, with background playback.", "fr": "YouTube et YouTube Music sans compte Google, avec lecture en arrière-plan."}},
         {"name": "PeerTube", "package": "org.framasoft.peertube", "fdroid": "org.framasoft.peertube", "play": "org.framasoft.peertube", "open_source": true, "cost": "Free", "rating": 4.0,
          "pitch": {"en": "Decentralised video platform, run by independent hosts.", "fr": "Plateforme vidéo décentralisée, portée par des hébergeurs indépendants."}}
       ]

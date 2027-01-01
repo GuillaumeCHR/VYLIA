@@ -68,7 +68,7 @@ import java.text.NumberFormat
  * Alternatives : l'utilisateur choisit lui-même. Une courte introduction (une alternative ne rend pas exactement le même
  * service ; la version web est une autre solution), un menu des catégories du Play Store, deux ou trois apps (avec leur
  * logo et leur note Google Play) pour la catégorie choisie, et en deux phrases la façon dont la liste est construite.
- * Les alternatives déjà installées sont repérées.
+ * Les alternatives déjà installées sont repérées. Les versions allégées des apps installées viennent en fin de page.
  */
 @Composable
 internal fun AlternativesTab(allApps: List<AuditedApp>, catalogue: AlternativeCatalogue, lighter: LighterVariants, onOpenWebApk: () -> Unit) {
@@ -80,14 +80,6 @@ internal fun AlternativesTab(allApps: List<AuditedApp>, catalogue: AlternativeCa
 
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item { Intro(onOpenWebApk) }
-        // Versions allégées : seulement quand une app installée en a une mieux notée.
-        if (suggestions.isNotEmpty()) {
-            item(key = "lite-intro") { LighterIntro() }
-            items(suggestions, key = { "lite-${it.app.app.packageName}" }) { LighterCard(it, language) }
-            item(key = "lite-note") {
-                Text(stringResource(R.string.lite_note), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-        }
         item(key = "menu") { CategoryMenu(catalogue.groups, selected, language) { selectedId = it.id } }
         if (selected != null) {
             items(selected.alternatives, key = { "${selected.id}-${it.packageName}" }) { alt ->
@@ -95,6 +87,15 @@ internal fun AlternativesTab(allApps: List<AuditedApp>, catalogue: AlternativeCa
             }
         }
         item { MethodNote() }
+        // Versions allégées, en fin de page (moins importantes que les alternatives) : seulement quand une app
+        // installée en a une mieux notée.
+        if (suggestions.isNotEmpty()) {
+            item(key = "lite-intro") { LighterIntro() }
+            items(suggestions, key = { "lite-${it.app.app.packageName}" }) { LighterCard(it, language) }
+            item(key = "lite-note") {
+                Text(stringResource(R.string.lite_note), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
     }
 }
 
